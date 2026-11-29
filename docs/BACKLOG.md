@@ -40,3 +40,11 @@ Every item stays inside section C's allowed files; none touches anything on C's 
 **Where:** `README.md`, "Run locally". Add one line with the `.venv/bin/python` form.
 
 **Done when:** both forms are shown and no other README line changes.
+
+## 5. README: the two scan commands have no macOS or Linux form (done (iter 2026-11-29))
+
+**Who notices:** anyone running a scan outside Windows. Item 4 added the `.venv/bin/python` form for the tests only; the offline and live scan commands under "Run locally" still use `.venv\Scripts\python` alone (noted in the 2026-11-28 review of PR #11).
+
+**Where:** `README.md`, "Run locally". Add the `.venv/bin/python` form under each scan command.
+
+**Done when:** both scan commands show both forms and no other README line changes.
