@@ -1,5 +1,10 @@
 [
  {
+  "date": "2026-11-30",
+  "path": "data/history/2026-11-30.csv",
+  "rows": 34
+ },
+ {
   "date": "2026-11-29",
   "path": "data/history/2026-11-29.csv",
   "rows": 41

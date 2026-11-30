@@ -1,0 +1,449 @@
+{
+ "id": "2026-11-30_seattle_2027-01-30_mon-off",
+ "scan_date": "2026-11-30",
+ "created": "2026-11-30T11:22:02+00:00",
+ "mode": "dry-run",
+ "stage": "candidate",
+ "status": "awaiting_pass3",
+ "drop_reason": null,
+ "is_hit": false,
+ "city": "seattle",
+ "city_name": "Seattle",
+ "window_id": "2027-01-30_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-01-30",
+  "check_out": "2027-01-31",
+  "nights": 1
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "SEA",
+   "dep": "2027-01-30T09:00:00-06:00",
+   "arr": "2027-01-30T08:52:00-08:00",
+   "airlines": [
+    "AS"
+   ],
+   "flight_numbers": [
+    "AS 1460"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 112,
+   "price_cad_2pax": 448
+  },
+  "back": {
+   "from": "SEA",
+   "to": "YYC",
+   "dep": "2027-01-31T17:52:00-08:00",
+   "arr": "2027-01-31T21:30:00-06:00",
+   "airlines": [
+    "AS"
+   ],
+   "flight_numbers": [
+    "AS 1448"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 98,
+   "price_cad_2pax": 327
+  },
+  "cad_2pax": 775,
+  "price_pp": 388
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 593,
+  "good": 630,
+  "typical": 650,
+  "confidence": "medium",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 1527.12,
+ "transfers_cad": 16,
+ "conv_pts": 10,
+ "hours_on_ground": 18.5,
+ "airport_to_core_min": 40,
+ "weather": {
+  "score": 5.1,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 18.5,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   0
+  ],
+  "layover_min": 0,
+  "airport_to_core_min": 40,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "non-stop both ways (10)",
+   "airport 40 min from downtown",
+   "no car needed",
+   "lands 08:52"
+  ],
+  "city_name": "Seattle",
+  "rank": 8,
+  "nights": 1,
+  "weather": {
+   "score": 5.133333333333334,
+   "source": "normals",
+   "highs": [
+    8.4,
+    8.4,
+    9.9
+   ],
+   "precip": [
+    60.0,
+    60.0,
+    50.0
+   ],
+   "months": [
+    "January",
+    "February"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 593,
+   "good": 630,
+   "typical": 650
+  }
+ },
+ "pass1": {
+  "score": 84,
+  "components": {
+   "price": 45.0,
+   "time": 11.94,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 5.13
+  },
+  "lodging_cad": 162.4,
+  "lodging_source": "estimate",
+  "total_cad": 953.4,
+  "share": 0.6243,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $953 for two, 62% of what this route normally costs (~$1,527)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 11.94,
+    "max": 20,
+    "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:52"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Seattle, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 5.13,
+    "max": 10,
+    "input": "January/February normals: highs 8\u201310 \u00b0C, rain on 17 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "Crowne Plaza Seattle-Downtown by IHG",
+    "link": "https://www.ihg.com/crowneplaza/hotels/us/en/seattle/seadt/hoteldetail?cm_mmc=GoogleMaps-_-CP-_-US-_-SEADT",
+    "total": 114.0,
+    "currency": "USD",
+    "total_cad": 159.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 97,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 0.2,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 84,
+    "trip_total_cad": 950.6
+   },
+   {
+    "kind": "hotel",
+    "name": "citizenM Seattle South Lake",
+    "link": "https://www.marriott.com/en-us/hotels/seazs-citizenm-seattle-south-lake/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 117.0,
+    "currency": "USD",
+    "total_cad": 163.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 98,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "2:00 PM",
+    "trip_score": 84,
+    "trip_total_cad": 954.8
+   },
+   {
+    "kind": "hotel",
+    "name": "citizenM Seattle Pioneer Square",
+    "link": "https://www.marriott.com/en-us/hotels/seazp-citizenm-seattle-pioneer-square/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 117.0,
+    "currency": "USD",
+    "total_cad": 163.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 98,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 0.5,
+    "fringe": false,
+    "deal": "15% less than usual",
+    "deal_label": "Deal",
+    "detail": "2:00 PM",
+    "trip_score": 84,
+    "trip_total_cad": 954.8
+   },
+   {
+    "kind": "rental",
+    "name": "The Boylston Hotel Capitol Hill",
+    "link": "",
+    "total": 135.0,
+    "currency": "USD",
+    "total_cad": 189.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 116,
+    "rating": 4.6,
+    "stars": null,
+    "km": 1.1,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Sleeps 2, 1 bedroom",
+    "trip_score": 84,
+    "trip_total_cad": 980.0
+   },
+   {
+    "kind": "rental",
+    "name": "Belltown Inn - Queen Room",
+    "link": "",
+    "total": 148.0,
+    "currency": "USD",
+    "total_cad": 207.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 148,
+    "rating": 5.0,
+    "stars": null,
+    "km": 1.4,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 84,
+    "trip_total_cad": 998.2
+   },
+   {
+    "kind": "hotel",
+    "name": "Renaissance Seattle Hotel",
+    "link": "https://www.marriott.com/en-us/hotels/seasm-renaissance-seattle-hotel/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 150.0,
+    "currency": "USD",
+    "total_cad": 210.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 128,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 0.1,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 84,
+    "trip_total_cad": 1001.0
+   },
+   {
+    "kind": "hotel",
+    "name": "Hotel Sorrento",
+    "link": "http://hotelsorrento.com/?utm_source=google&utm_medium=organic&utm_campaign=business_listing",
+    "total": 151.0,
+    "currency": "USD",
+    "total_cad": 211.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 128,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 0.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 84,
+    "trip_total_cad": 1002.4
+   },
+   {
+    "kind": "rental",
+    "name": "Cozy 1-bedroom hotel suite in serene Seattle with AC.",
+    "link": "",
+    "total": 152.0,
+    "currency": "USD",
+    "total_cad": 212.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 132,
+    "rating": 4.5,
+    "stars": null,
+    "km": 0.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 84,
+    "trip_total_cad": 1003.8
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 45.0,
+   "time": 11.94,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 5.13
+  },
+  "score": 84,
+  "total_cad": 950.6,
+  "share": 0.6225,
+  "lodging_cad": 159.6,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $951 for two, 62% of what this route normally costs (~$1,527)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 11.94,
+    "max": 20,
+    "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:52 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Seattle, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 5.13,
+    "max": 10,
+    "input": "January/February normals: highs 8\u201310 \u00b0C, rain on 17 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Crowne Plaza Seattle-Downtown by IHG, hotel, $160 a night all-in, total $160"
+   }
+  ]
+ },
+ "pass3": null,
+ "final_score": null,
+ "score": 84,
+ "total_cad": 950.6,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 45.0,
+   "max": 45,
+   "input": "complete trip $951 for two, 62% of what this route normally costs (~$1,527)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 11.94,
+   "max": 20,
+   "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 10.0,
+   "max": 10,
+   "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:52 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 12.0,
+   "max": 15,
+   "input": "Seattle, rank 8/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 5.13,
+   "max": 10,
+   "input": "January/February normals: highs 8\u201310 \u00b0C, rain on 17 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "Crowne Plaza Seattle-Downtown by IHG, hotel, $160 a night all-in, total $160"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20SEA%20from%20YYC%20on%202027-01-30%20through%202027-01-31",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Downtown%20Seattle%2C%20Seattle%202027-01-30%20to%202027-01-31",
+  "airbnb": "https://www.airbnb.ca/s/Downtown%20Seattle%2C%20Seattle/homes?checkin=2027-01-30&checkout=2027-01-31&adults=2"
+ }
+}

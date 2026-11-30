@@ -1,182 +1,38 @@
 {
- "scan_date": "2026-11-29",
- "scan_ts": "2026-11-29T10:18:23+00:00",
+ "scan_date": "2026-11-30",
+ "scan_ts": "2026-11-30T10:18:12+00:00",
  "mode": "dry-run",
  "best_by_city": [
   {
-   "city": "new_york",
-   "city_name": "New York",
-   "airport": "EWR",
-   "window_id": "2027-03-06_mon-off",
+   "city": "seattle",
+   "city_name": "Seattle",
+   "airport": "SEA",
+   "window_id": "2027-01-29_fri-off",
    "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2027-03-06T01:20:00-06:00",
-    "out_arr": "2027-03-06T10:24:00-05:00",
-    "back_dep": "2027-03-08T06:36:00-05:00",
-    "back_arr": "2027-03-08T14:44:00-06:00",
-    "check_in": "2027-03-06",
-    "check_out": "2027-03-08",
-    "nights": 2
-   },
-   "airlines": "AC+AA",
-   "flights_cad_2pax": 1487,
-   "price_pp": 744,
-   "ladder": "good",
-   "lodging_cad": 422,
-   "total_cad": 2001,
-   "typical_cad": 2504,
-   "share": 0.7992,
-   "score": 68,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 20.2,
-   "hours_on_ground": 19.7,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 31.78,
-     "max": 45,
-     "input": "complete trip $2,001 for two, 80% of what this route normally costs (~$2,504)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 12.71,
-     "max": 20,
-     "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 2.0,
-     "max": 10,
-     "input": "one stop each way, 158-min layover (2) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 10:24"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 15.0,
-     "max": 15,
-     "input": "New York, rank 10/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 6.43,
-     "max": 10,
-     "input": "March normals: highs 10 \u00b0C, rain on 11 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "denver",
-   "city_name": "Denver",
-   "airport": "DEN",
-   "window_id": "2027-02-26_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-02-26T09:00:00-06:00",
-    "out_arr": "2027-02-26T13:40:00-07:00",
-    "back_dep": "2027-02-27T15:04:00-07:00",
-    "back_arr": "2027-02-27T21:30:00-06:00",
-    "check_in": "2027-02-26",
-    "check_out": "2027-02-27",
+    "out_dep": "2027-01-29T09:00:00-06:00",
+    "out_arr": "2027-01-29T08:52:00-08:00",
+    "back_dep": "2027-01-30T17:52:00-08:00",
+    "back_arr": "2027-01-30T21:30:00-06:00",
+    "check_in": "2027-01-29",
+    "check_out": "2027-01-30",
     "nights": 1
    },
    "airlines": "AS",
-   "flights_cad_2pax": 1257,
-   "price_pp": 628,
+   "flights_cad_2pax": 772,
+   "price_pp": 386,
    "ladder": "exceptional",
-   "lodging_cad": 187,
-   "total_cad": 1500,
-   "typical_cad": 1994,
-   "share": 0.7522,
-   "score": 67,
-   "candidate": false,
-   "pass": 1,
+   "lodging_cad": 162,
+   "total_cad": 950,
+   "typical_cad": 1527,
+   "share": 0.6223,
+   "score": 84,
+   "candidate": true,
+   "pass": 2,
    "final_score": null,
-   "candidate_id": null,
-   "history_pct": 1.6,
-   "hours_on_ground": 10.9,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 38.03,
-     "max": 45,
-     "input": "complete trip $1,500 for two, 75% of what this route normally costs (~$1,994)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 7.03,
-     "max": 20,
-     "input": "11 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 5.0,
-     "max": 10,
-     "input": "one stop each way, 63-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 13:40"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 10.5,
-     "max": 15,
-     "input": "Denver, rank 7/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 6.87,
-     "max": 10,
-     "input": "February normals: highs 8 \u00b0C, rain on 5 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "vancouver",
-   "city_name": "Vancouver",
-   "airport": "YVR",
-   "window_id": "2027-03-05_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-03-05T00:05:00-06:00",
-    "out_arr": "2027-03-05T00:50:00-07:00",
-    "back_dep": "2027-03-07T08:55:00-07:00",
-    "back_arr": "2027-03-07T11:25:00-06:00",
-    "check_in": "2027-03-04",
-    "check_out": "2027-03-07",
-    "nights": 3
-   },
-   "airlines": "F8",
-   "flights_cad_2pax": 598,
-   "price_pp": 299,
-   "ladder": "typical",
-   "lodging_cad": 604,
-   "total_cad": 1242,
-   "typical_cad": 1468,
-   "share": 0.8465,
-   "score": 65,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 47.1,
-   "hours_on_ground": 21.6,
+   "candidate_id": "2026-11-30_seattle_2027-01-29_fri-off",
+   "history_pct": 0.0,
+   "hours_on_ground": 18.5,
    "stops": [
     0,
     0
@@ -185,671 +41,95 @@
     {
      "key": "price",
      "label": "Price",
-     "points": 25.47,
+     "points": 45.0,
      "max": 45,
-     "input": "complete trip $1,242 for two, 85% of what this route normally costs (~$1,468)"
+     "input": "complete trip $950 for two, 62% of what this route normally costs (~$1,527)"
     },
     {
      "key": "time",
      "label": "Time there",
-     "points": 13.92,
+     "points": 11.94,
      "max": 20,
-     "input": "22 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+     "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
     },
     {
      "key": "convenience",
      "label": "Convenience",
-     "points": 8.0,
+     "points": 10.0,
      "max": 10,
-     "input": "non-stop both ways (10) \u00b7 airport 25 min from downtown \u00b7 no car needed \u00b7 lands 00:50 (\u22122)"
+     "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:52"
     },
     {
      "key": "city",
      "label": "City",
      "points": 12.0,
      "max": 15,
-     "input": "Vancouver, rank 8/10"
+     "input": "Seattle, rank 8/10"
     },
     {
      "key": "weather",
      "label": "Weather",
-     "points": 5.43,
+     "points": 4.8,
      "max": 10,
-     "input": "March normals: highs 10 \u00b0C, rain on 18 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "las_vegas",
-   "city_name": "Las Vegas",
-   "airport": "LAS",
-   "window_id": "2027-01-29_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-01-29T11:55:00-06:00",
-    "out_arr": "2027-01-29T16:08:00-08:00",
-    "back_dep": "2027-01-31T05:45:00-08:00",
-    "back_arr": "2027-01-31T13:26:00-06:00",
-    "check_in": "2027-01-29",
-    "check_out": "2027-01-31",
-    "nights": 2
-   },
-   "airlines": "AC+UA",
-   "flights_cad_2pax": 1081,
-   "price_pp": 540,
-   "ladder": "good",
-   "lodging_cad": 487,
-   "total_cad": 1640,
-   "typical_cad": 1966,
-   "share": 0.8345,
-   "score": 60,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 31.8,
-   "hours_on_ground": 13.1,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 27.07,
-     "max": 45,
-     "input": "complete trip $1,640 for two, 83% of what this route normally costs (~$1,966)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 8.46,
-     "max": 20,
-     "input": "13 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 5.0,
-     "max": 10,
-     "input": "one stop each way, 98-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 16:08"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 10.5,
-     "max": 15,
-     "input": "Las Vegas, rank 7/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 9.37,
-     "max": 10,
-     "input": "January normals: highs 15 \u00b0C, rain on 3 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "san_diego",
-   "city_name": "San Diego",
-   "airport": "SAN",
-   "window_id": "2027-03-05_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-03-04T19:55:00-06:00",
-    "out_arr": "2027-03-04T23:16:00-08:00",
-    "back_dep": "2027-03-06T19:47:00-08:00",
-    "back_arr": "2027-03-07T13:26:00-06:00",
-    "check_in": "2027-03-04",
-    "check_out": "2027-03-06",
-    "nights": 2
-   },
-   "airlines": "WS+DL+UA",
-   "flights_cad_2pax": 1291,
-   "price_pp": 646,
-   "ladder": "typical",
-   "lodging_cad": 471,
-   "total_cad": 1802,
-   "typical_cad": 2083,
-   "share": 0.8649,
-   "score": 58,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 37.3,
-   "hours_on_ground": 20.0,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 22.51,
-     "max": 45,
-     "input": "complete trip $1,802 for two, 86% of what this route normally costs (~$2,083)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 12.91,
-     "max": 20,
-     "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 2.0,
-     "max": 10,
-     "input": "one stop each way, 662-min layover (2) \u00b7 airport 15 min from downtown \u00b7 no car needed \u00b7 lands 23:16"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 12.0,
-     "max": 15,
-     "input": "San Diego, rank 8/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 9.0,
-     "max": 10,
-     "input": "March normals: highs 20 \u00b0C, rain on 6 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "boston",
-   "city_name": "Boston",
-   "airport": "BOS",
-   "window_id": "2027-02-05_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-02-05T01:45:00-06:00",
-    "out_arr": "2027-02-05T09:48:00-05:00",
-    "back_dep": "2027-02-07T06:18:00-05:00",
-    "back_arr": "2027-02-07T13:54:00-06:00",
-    "check_in": "2027-02-05",
-    "check_out": "2027-02-07",
-    "nights": 2
-   },
-   "airlines": "AC+AA",
-   "flights_cad_2pax": 1567,
-   "price_pp": 784,
-   "ladder": "good",
-   "lodging_cad": 390,
-   "total_cad": 1969,
-   "typical_cad": 2256,
-   "share": 0.8728,
-   "score": 56,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 27.7,
-   "hours_on_ground": 20.0,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 21.2,
-     "max": 45,
-     "input": "complete trip $1,969 for two, 87% of what this route normally costs (~$2,256)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 12.9,
-     "max": 20,
-     "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 5.0,
-     "max": 10,
-     "input": "one stop each way, 80-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 09:48"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 12.0,
-     "max": 15,
-     "input": "Boston, rank 8/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 4.53,
-     "max": 10,
-     "input": "February normals: highs 4 \u00b0C, rain on 10 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "palm_springs",
-   "city_name": "Palm Springs",
-   "airport": "PSP",
-   "window_id": "2027-03-06_mon-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-03-05T20:30:00-06:00",
-    "out_arr": "2027-03-06T11:21:00-08:00",
-    "back_dep": "2027-03-07T17:00:00-08:00",
-    "back_arr": "2027-03-07T22:15:00-06:00",
-    "check_in": "2027-03-06",
-    "check_out": "2027-03-07",
-    "nights": 1
-   },
-   "airlines": "AC+WS",
-   "flights_cad_2pax": 1222,
-   "price_pp": 611,
-   "ladder": "good",
-   "lodging_cad": 455,
-   "total_cad": 1725,
-   "typical_cad": 2005,
-   "share": 0.8603,
-   "score": 54,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 32.0,
-   "hours_on_ground": 15.1,
-   "stops": [
-    1,
-    0
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 23.29,
-     "max": 45,
-     "input": "complete trip $1,725 for two, 86% of what this route normally costs (~$2,005)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 9.77,
-     "max": 20,
-     "input": "15 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 2.0,
-     "max": 10,
-     "input": "one stop, 715-min layover (2) \u00b7 airport 10 min from downtown \u00b7 no car needed \u00b7 lands 11:21"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 9.0,
-     "max": 15,
-     "input": "Palm Springs, rank 6/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 9.67,
-     "max": 10,
-     "input": "March normals: highs 27 \u00b0C, rain on 2 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "portland",
-   "city_name": "Portland",
-   "airport": "PDX",
-   "window_id": "2027-01-30_mon-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-01-30T09:00:00-06:00",
-    "out_arr": "2027-01-30T11:26:00-08:00",
-    "back_dep": "2027-01-31T16:03:00-08:00",
-    "back_arr": "2027-01-31T21:30:00-06:00",
-    "check_in": "2027-01-30",
-    "check_out": "2027-01-31",
-    "nights": 1
-   },
-   "airlines": "AS",
-   "flights_cad_2pax": 1117,
-   "price_pp": 558,
-   "ladder": "exceptional",
-   "lodging_cad": 138,
-   "total_cad": 1271,
-   "typical_cad": 1463,
-   "share": 0.8689,
-   "score": 52,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 5.6,
-   "hours_on_ground": 14.1,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 21.84,
-     "max": 45,
-     "input": "complete trip $1,271 for two, 87% of what this route normally costs (~$1,463)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 9.11,
-     "max": 20,
-     "input": "14 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 5.0,
-     "max": 10,
-     "input": "one stop each way, 101-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 11:26"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 10.5,
-     "max": 15,
-     "input": "Portland, rank 7/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 5.27,
-     "max": 10,
-     "input": "January/February normals: highs 9\u201311 \u00b0C, rain on 17 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "washington_dc",
-   "city_name": "Washington DC",
-   "airport": "IAD",
-   "window_id": "2027-01-29_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-01-29T07:00:00-06:00",
-    "out_arr": "2027-01-29T16:18:00-05:00",
-    "back_dep": "2027-01-30T17:45:00-05:00",
-    "back_arr": "2027-01-31T00:50:00-06:00",
-    "check_in": "2027-01-29",
-    "check_out": "2027-01-30",
-    "nights": 1
-   },
-   "airlines": "AA+UA+AC",
-   "flights_cad_2pax": 1336,
-   "price_pp": 668,
-   "ladder": "good",
-   "lodging_cad": 171,
-   "total_cad": 1523,
-   "typical_cad": 1757,
-   "share": 0.8664,
-   "score": 52,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 25.6,
-   "hours_on_ground": 10.9,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 22.27,
-     "max": 45,
-     "input": "complete trip $1,523 for two, 87% of what this route normally costs (~$1,757)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 7.06,
-     "max": 20,
-     "input": "11 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 5.0,
-     "max": 10,
-     "input": "one stop each way, 93-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 16:18"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 12.0,
-     "max": 15,
-     "input": "Washington DC, rank 8/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 5.6,
-     "max": 10,
-     "input": "January normals: highs 7 \u00b0C, rain on 10 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "chicago",
-   "city_name": "Chicago",
-   "airport": "ORD",
-   "window_id": "2027-02-05_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-02-05T07:15:00-06:00",
-    "out_arr": "2027-02-05T18:09:00-06:00",
-    "back_dep": "2027-02-06T16:25:00-06:00",
-    "back_arr": "2027-02-07T00:06:00-06:00",
-    "check_in": "2027-02-05",
-    "check_out": "2027-02-06",
-    "nights": 1
-   },
-   "airlines": "DL+AC",
-   "flights_cad_2pax": 1100,
-   "price_pp": 550,
-   "ladder": "good",
-   "lodging_cad": 130,
-   "total_cad": 1258,
-   "typical_cad": 1499,
-   "share": 0.8394,
-   "score": 51,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 15.7,
-   "hours_on_ground": 7.8,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 26.42,
-     "max": 45,
-     "input": "complete trip $1,258 for two, 84% of what this route normally costs (~$1,499)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 5.01,
-     "max": 20,
-     "input": "8 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 2.0,
-     "max": 10,
-     "input": "one stop each way, 308-min layover (2) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 18:09"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 13.5,
-     "max": 15,
-     "input": "Chicago, rank 9/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 4.07,
-     "max": 10,
-     "input": "February normals: highs 2 \u00b0C, rain on 9 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "new_orleans",
-   "city_name": "New Orleans",
-   "airport": "MSY",
-   "window_id": "2027-01-23_mon-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-01-23T01:25:00-06:00",
-    "out_arr": "2027-01-23T09:08:00-06:00",
-    "back_dep": "2027-01-24T13:36:00-06:00",
-    "back_arr": "2027-01-25T00:23:00-06:00",
-    "check_in": "2027-01-23",
-    "check_out": "2027-01-24",
-    "nights": 1
-   },
-   "airlines": "WS+DL",
-   "flights_cad_2pax": 1916,
-   "price_pp": 958,
-   "ladder": "good",
-   "lodging_cad": 276,
-   "total_cad": 2292,
-   "typical_cad": 2580,
-   "share": 0.8886,
-   "score": 51,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 12.7,
-   "hours_on_ground": 14.0,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 18.57,
-     "max": 45,
-     "input": "complete trip $2,292 for two, 89% of what this route normally costs (~$2,580)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 9.01,
-     "max": 20,
-     "input": "14 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 2.0,
-     "max": 10,
-     "input": "one stop each way, 272-min layover (2) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 09:08"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 13.5,
-     "max": 15,
-     "input": "New Orleans, rank 9/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 8.33,
-     "max": 10,
-     "input": "January normals: highs 17 \u00b0C, rain on 10 of 30 days"
+     "input": "January normals: highs 8 \u00b0C, rain on 18 of 30 days"
     }
    ]
   },
   {
    "city": "toronto",
    "city_name": "Toronto",
-   "airport": "YTZ/YYZ",
-   "window_id": "2027-01-23_mon-off",
+   "airport": "YYZ",
+   "window_id": "2027-01-30_mon-off",
    "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2027-01-23T01:45:00-06:00",
-    "out_arr": "2027-01-23T10:11:00-05:00",
-    "back_dep": "2027-01-24T21:05:00-05:00",
-    "back_arr": "2027-01-25T00:45:00-06:00",
-    "check_in": "2027-01-23",
-    "check_out": "2027-01-24",
+    "out_dep": "2027-01-30T01:45:00-06:00",
+    "out_arr": "2027-01-30T06:40:00-05:00",
+    "back_dep": "2027-01-31T21:05:00-05:00",
+    "back_arr": "2027-02-01T00:45:00-06:00",
+    "check_in": "2027-01-30",
+    "check_out": "2027-01-31",
     "nights": 1
    },
-   "airlines": "AC+F8",
-   "flights_cad_2pax": 944,
-   "price_pp": 472,
-   "ladder": "typical",
+   "airlines": "F8",
+   "flights_cad_2pax": 728,
+   "price_pp": 364,
+   "ladder": "exceptional",
    "lodging_cad": 155,
-   "total_cad": 1151,
+   "total_cad": 935,
    "typical_cad": 1279,
-   "share": 0.9001,
-   "score": 49,
-   "candidate": false,
-   "pass": 1,
+   "share": 0.7312,
+   "score": 81,
+   "candidate": true,
+   "pass": 2,
    "final_score": null,
-   "candidate_id": null,
-   "history_pct": 42.9,
-   "hours_on_ground": 20.4,
+   "candidate_id": "2026-11-30_toronto_2027-01-30_mon-off",
+   "history_pct": 1.0,
+   "hours_on_ground": 23.9,
    "stops": [
-    1,
+    0,
     0
    ],
    "breakdown": [
     {
      "key": "price",
      "label": "Price",
-     "points": 16.65,
+     "points": 40.84,
      "max": 45,
-     "input": "complete trip $1,151 for two, 90% of what this route normally costs (~$1,279)"
+     "input": "complete trip $935 for two, 73% of what this route normally costs (~$1,279)"
     },
     {
      "key": "time",
      "label": "Time there",
-     "points": 13.16,
+     "points": 15.43,
      "max": 20,
-     "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+     "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
     },
     {
      "key": "convenience",
      "label": "Convenience",
-     "points": 5.0,
+     "points": 10.0,
      "max": 10,
-     "input": "one stop, 95-min layover (5) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 10:11"
+     "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40"
     },
     {
      "key": "city",
@@ -861,9 +141,9 @@
     {
      "key": "weather",
      "label": "Weather",
-     "points": 2.1,
+     "points": 2.44,
      "max": 10,
-     "input": "January normals: highs \u22121 \u00b0C, rain on 16 of 30 days"
+     "input": "January/February normals: highs \u22121\u20130 \u00b0C, rain on 15 of 30 days"
     }
    ]
   },
@@ -871,57 +151,57 @@
    "city": "montreal",
    "city_name": "Montreal",
    "airport": "YUL",
-   "window_id": "2027-01-15_fri-off",
+   "window_id": "2027-01-22_fri-off",
    "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2027-01-14T22:10:00-06:00",
-    "out_arr": "2027-01-15T07:10:00-05:00",
-    "back_dep": "2027-01-16T20:55:00-05:00",
-    "back_arr": "2027-01-17T00:50:00-06:00",
-    "check_in": "2027-01-15",
-    "check_out": "2027-01-16",
-    "nights": 1
+    "out_dep": "2027-01-22T01:45:00-06:00",
+    "out_arr": "2027-01-22T07:10:00-05:00",
+    "back_dep": "2027-01-24T08:30:00-05:00",
+    "back_arr": "2027-01-24T12:08:00-06:00",
+    "check_in": "2027-01-22",
+    "check_out": "2027-01-24",
+    "nights": 2
    },
    "airlines": "AC",
-   "flights_cad_2pax": 1164,
-   "price_pp": 582,
-   "ladder": "typical",
-   "lodging_cad": 150,
-   "total_cad": 1358,
-   "typical_cad": 1492,
-   "share": 0.9102,
-   "score": 46,
-   "candidate": false,
+   "flights_cad_2pax": 972,
+   "price_pp": 486,
+   "ladder": "exceptional",
+   "lodging_cad": 299,
+   "total_cad": 1315,
+   "typical_cad": 1687,
+   "share": 0.7795,
+   "score": 74,
+   "candidate": true,
    "pass": 1,
    "final_score": null,
    "candidate_id": null,
-   "history_pct": 33.1,
-   "hours_on_ground": 23.2,
+   "history_pct": 0.0,
+   "hours_on_ground": 24.8,
    "stops": [
-    1,
+    0,
     0
    ],
    "breakdown": [
     {
      "key": "price",
      "label": "Price",
-     "points": 14.97,
+     "points": 34.4,
      "max": 45,
-     "input": "complete trip $1,358 for two, 91% of what this route normally costs (~$1,492)"
+     "input": "complete trip $1,315 for two, 78% of what this route normally costs (~$1,687)"
     },
     {
      "key": "time",
      "label": "Time there",
-     "points": 15.0,
+     "points": 16.02,
      "max": 20,
-     "input": "23 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+     "input": "25 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
     },
     {
      "key": "convenience",
      "label": "Convenience",
-     "points": 2.0,
+     "points": 10.0,
      "max": 10,
-     "input": "one stop, 163-min layover (2) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 07:10"
+     "input": "non-stop both ways (10) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 07:10"
     },
     {
      "key": "city",
@@ -940,612 +220,34 @@
    ]
   },
   {
-   "city": "mexico_city",
-   "city_name": "Mexico City",
-   "airport": "MEX",
-   "window_id": "2027-01-29_fri-off",
+   "city": "denver",
+   "city_name": "Denver",
+   "airport": "DEN",
+   "window_id": "2027-01-23_mon-off",
    "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2027-01-28T20:15:00-06:00",
-    "out_arr": "2027-01-29T05:15:00-06:00",
-    "back_dep": "2027-01-31T05:40:00-06:00",
-    "back_arr": "2027-01-31T14:03:00-06:00",
-    "check_in": "2027-01-29",
-    "check_out": "2027-01-31",
+    "out_dep": "2027-01-23T07:00:00-06:00",
+    "out_arr": "2027-01-23T08:40:00-07:00",
+    "back_dep": "2027-01-25T11:38:00-07:00",
+    "back_arr": "2027-01-25T15:21:00-06:00",
+    "check_in": "2027-01-23",
+    "check_out": "2027-01-25",
     "nights": 2
    },
-   "airlines": "WS+AM+UA",
-   "flights_cad_2pax": 2375,
-   "price_pp": 1188,
-   "ladder": "above",
-   "lodging_cad": 183,
-   "total_cad": 2598,
-   "typical_cad": 2449,
-   "share": 1.0608,
-   "score": 41,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 64.4,
-   "hours_on_ground": 23.9,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": -2.03,
-     "max": 45,
-     "input": "complete trip $2,598 for two, 106% of what this route normally costs (~$2,449)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 15.43,
-     "max": 20,
-     "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 5.0,
-     "max": 10,
-     "input": "one stop each way, 105-min layover (5) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 05:15"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 13.5,
-     "max": 15,
-     "input": "Mexico City, rank 9/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 9.5,
-     "max": 10,
-     "input": "January normals: highs 22 \u00b0C, rain on 3 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "nashville",
-   "city_name": "Nashville",
-   "airport": "BNA",
-   "window_id": "2027-03-05_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-03-05T01:25:00-06:00",
-    "out_arr": "2027-03-05T08:21:00-06:00",
-    "back_dep": "2027-03-06T07:50:00-06:00",
-    "back_arr": "2027-03-06T17:53:00-06:00",
-    "check_in": "2027-03-05",
-    "check_out": "2027-03-06",
-    "nights": 1
-   },
-   "airlines": "WS+DL+AC",
-   "flights_cad_2pax": 1256,
-   "price_pp": 628,
-   "ladder": "typical",
-   "lodging_cad": 171,
-   "total_cad": 1499,
-   "typical_cad": 1617,
-   "share": 0.9265,
-   "score": 39,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 37.9,
-   "hours_on_ground": 9.0,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 12.25,
-     "max": 45,
-     "input": "complete trip $1,499 for two, 93% of what this route normally costs (~$1,617)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 5.8,
-     "max": 20,
-     "input": "9 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 2.0,
-     "max": 10,
-     "input": "one stop each way, 219-min layover (2) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 08:21"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 10.5,
-     "max": 15,
-     "input": "Nashville, rank 7/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 8.0,
-     "max": 10,
-     "input": "March normals: highs 17 \u00b0C, rain on 12 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "seattle",
-   "city_name": "Seattle",
-   "airport": "SEA",
-   "window_id": "2027-03-05_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-03-04T23:55:00-06:00",
-    "out_arr": "2027-03-05T09:30:00-08:00",
-    "back_dep": "2027-03-06T17:52:00-08:00",
-    "back_arr": "2027-03-06T21:30:00-06:00",
-    "check_in": "2027-03-05",
-    "check_out": "2027-03-06",
-    "nights": 1
-   },
-   "airlines": "WS+AS",
-   "flights_cad_2pax": 1373,
-   "price_pp": 686,
-   "ladder": "above",
-   "lodging_cad": 162,
-   "total_cad": 1551,
-   "typical_cad": 1527,
-   "share": 1.0159,
-   "score": 31,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 75.8,
-   "hours_on_ground": 17.9,
-   "stops": [
-    1,
-    0
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": -0.53,
-     "max": 45,
-     "input": "complete trip $1,551 for two, 102% of what this route normally costs (~$1,527)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 11.53,
-     "max": 20,
-     "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 2.0,
-     "max": 10,
-     "input": "one stop, 530-min layover (2) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 09:30"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 12.0,
-     "max": 15,
-     "input": "Seattle, rank 8/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 6.3,
-     "max": 10,
-     "input": "March normals: highs 12 \u00b0C, rain on 17 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "austin",
-   "city_name": "Austin",
-   "airport": "AUS",
-   "window_id": "2027-03-05_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-03-05T08:00:00-06:00",
-    "out_arr": "2027-03-05T14:49:00-06:00",
-    "back_dep": "2027-03-06T15:38:00-06:00",
-    "back_arr": "2027-03-06T22:54:00-06:00",
-    "check_in": "2027-03-05",
-    "check_out": "2027-03-06",
-    "nights": 1
-   },
-   "airlines": "AA",
-   "flights_cad_2pax": 1749,
-   "price_pp": 874,
-   "ladder": "above",
-   "lodging_cad": 195,
-   "total_cad": 2016,
-   "typical_cad": 1682,
-   "share": 1.1986,
-   "score": 24,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 77.5,
-   "hours_on_ground": 10.3,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": -6.62,
-     "max": 45,
-     "input": "complete trip $2,016 for two, 120% of what this route normally costs (~$1,682)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 6.66,
-     "max": 20,
-     "input": "10 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 5.0,
-     "max": 10,
-     "input": "one stop each way, 113-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 14:49"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 10.5,
-     "max": 15,
-     "input": "Austin, rank 7/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 8.67,
-     "max": 10,
-     "input": "March normals: highs 24 \u00b0C, rain on 8 of 30 days"
-    }
-   ]
-  }
- ],
- "windows": [
-  {
-   "city": "new_york",
-   "city_name": "New York",
-   "airport": "EWR",
-   "window_id": "2027-03-06_mon-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-03-06T01:20:00-06:00",
-    "out_arr": "2027-03-06T10:24:00-05:00",
-    "back_dep": "2027-03-08T06:36:00-05:00",
-    "back_arr": "2027-03-08T14:44:00-06:00",
-    "check_in": "2027-03-06",
-    "check_out": "2027-03-08",
-    "nights": 2
-   },
-   "airlines": "AC+AA",
-   "flights_cad_2pax": 1487,
-   "price_pp": 744,
+   "airlines": "UA",
+   "flights_cad_2pax": 1494,
+   "price_pp": 747,
    "ladder": "good",
-   "lodging_cad": 422,
-   "total_cad": 2001,
-   "typical_cad": 2504,
-   "share": 0.7992,
+   "lodging_cad": 374,
+   "total_cad": 1924,
+   "typical_cad": 2243,
+   "share": 0.8574,
    "score": 68,
    "candidate": false,
    "pass": 1,
    "final_score": null,
    "candidate_id": null,
-   "history_pct": 20.2,
-   "hours_on_ground": 19.7,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 31.78,
-     "max": 45,
-     "input": "complete trip $2,001 for two, 80% of what this route normally costs (~$2,504)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 12.71,
-     "max": 20,
-     "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 2.0,
-     "max": 10,
-     "input": "one stop each way, 158-min layover (2) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 10:24"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 15.0,
-     "max": 15,
-     "input": "New York, rank 10/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 6.43,
-     "max": 10,
-     "input": "March normals: highs 10 \u00b0C, rain on 11 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "denver",
-   "city_name": "Denver",
-   "airport": "DEN",
-   "window_id": "2027-02-26_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-02-26T09:00:00-06:00",
-    "out_arr": "2027-02-26T13:40:00-07:00",
-    "back_dep": "2027-02-27T15:04:00-07:00",
-    "back_arr": "2027-02-27T21:30:00-06:00",
-    "check_in": "2027-02-26",
-    "check_out": "2027-02-27",
-    "nights": 1
-   },
-   "airlines": "AS",
-   "flights_cad_2pax": 1257,
-   "price_pp": 628,
-   "ladder": "exceptional",
-   "lodging_cad": 187,
-   "total_cad": 1500,
-   "typical_cad": 1994,
-   "share": 0.7522,
-   "score": 67,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 1.6,
-   "hours_on_ground": 10.9,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 38.03,
-     "max": 45,
-     "input": "complete trip $1,500 for two, 75% of what this route normally costs (~$1,994)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 7.03,
-     "max": 20,
-     "input": "11 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 5.0,
-     "max": 10,
-     "input": "one stop each way, 63-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 13:40"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 10.5,
-     "max": 15,
-     "input": "Denver, rank 7/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 6.87,
-     "max": 10,
-     "input": "February normals: highs 8 \u00b0C, rain on 5 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "vancouver",
-   "city_name": "Vancouver",
-   "airport": "YVR",
-   "window_id": "2027-03-05_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-03-05T00:05:00-06:00",
-    "out_arr": "2027-03-05T00:50:00-07:00",
-    "back_dep": "2027-03-07T08:55:00-07:00",
-    "back_arr": "2027-03-07T11:25:00-06:00",
-    "check_in": "2027-03-04",
-    "check_out": "2027-03-07",
-    "nights": 3
-   },
-   "airlines": "F8",
-   "flights_cad_2pax": 598,
-   "price_pp": 299,
-   "ladder": "typical",
-   "lodging_cad": 604,
-   "total_cad": 1242,
-   "typical_cad": 1468,
-   "share": 0.8465,
-   "score": 65,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 47.1,
-   "hours_on_ground": 21.6,
-   "stops": [
-    0,
-    0
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 25.47,
-     "max": 45,
-     "input": "complete trip $1,242 for two, 85% of what this route normally costs (~$1,468)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 13.92,
-     "max": 20,
-     "input": "22 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 8.0,
-     "max": 10,
-     "input": "non-stop both ways (10) \u00b7 airport 25 min from downtown \u00b7 no car needed \u00b7 lands 00:50 (\u22122)"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 12.0,
-     "max": 15,
-     "input": "Vancouver, rank 8/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 5.43,
-     "max": 10,
-     "input": "March normals: highs 10 \u00b0C, rain on 18 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "vancouver",
-   "city_name": "Vancouver",
-   "airport": "YVR",
-   "window_id": "2027-03-06_mon-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-03-05T22:00:00-06:00",
-    "out_arr": "2027-03-05T22:45:00-07:00",
-    "back_dep": "2027-03-08T07:00:00-07:00",
-    "back_arr": "2027-03-08T09:30:00-06:00",
-    "check_in": "2027-03-05",
-    "check_out": "2027-03-08",
-    "nights": 3
-   },
-   "airlines": "WS+F8",
-   "flights_cad_2pax": 636,
-   "price_pp": 318,
-   "ladder": "above",
-   "lodging_cad": 604,
-   "total_cad": 1280,
-   "typical_cad": 1468,
-   "share": 0.8724,
-   "score": 63,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 63.7,
-   "hours_on_ground": 21.8,
-   "stops": [
-    0,
-    0
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 21.27,
-     "max": 45,
-     "input": "complete trip $1,280 for two, 87% of what this route normally costs (~$1,468)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 14.03,
-     "max": 20,
-     "input": "22 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 10.0,
-     "max": 10,
-     "input": "non-stop both ways (10) \u00b7 airport 25 min from downtown \u00b7 no car needed \u00b7 lands 22:45"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 12.0,
-     "max": 15,
-     "input": "Vancouver, rank 8/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 5.43,
-     "max": 10,
-     "input": "March normals: highs 10 \u00b0C, rain on 18 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "denver",
-   "city_name": "Denver",
-   "airport": "DEN",
-   "window_id": "2027-02-27_mon-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-02-27T07:00:00-06:00",
-    "out_arr": "2027-02-27T08:36:00-07:00",
-    "back_dep": "2027-03-01T11:38:00-07:00",
-    "back_arr": "2027-03-01T15:21:00-06:00",
-    "check_in": "2027-02-27",
-    "check_out": "2027-03-01",
-    "nights": 2
-   },
-   "airlines": "UA",
-   "flights_cad_2pax": 1575,
-   "price_pp": 788,
-   "ladder": "good",
-   "lodging_cad": 374,
-   "total_cad": 2005,
-   "typical_cad": 2245,
-   "share": 0.8927,
-   "score": 63,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 40.8,
+   "history_pct": 29.9,
    "hours_on_ground": 26.5,
    "stops": [
     0,
@@ -1555,14 +257,14 @@
     {
      "key": "price",
      "label": "Price",
-     "points": 17.88,
+     "points": 23.77,
      "max": 45,
-     "input": "complete trip $2,005 for two, 89% of what this route normally costs (~$2,245)"
+     "input": "complete trip $1,924 for two, 86% of what this route normally costs (~$2,243)"
     },
     {
      "key": "time",
      "label": "Time there",
-     "points": 17.12,
+     "points": 17.08,
      "max": 20,
      "input": "26 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
     },
@@ -1571,7 +273,7 @@
      "label": "Convenience",
      "points": 10.0,
      "max": 10,
-     "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:36"
+     "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:40"
     },
     {
      "key": "city",
@@ -1583,42 +285,114 @@
     {
      "key": "weather",
      "label": "Weather",
-     "points": 7.32,
+     "points": 6.73,
      "max": 10,
-     "input": "February/March normals: highs 8\u201313 \u00b0C, rain on 5 of 30 days"
+     "input": "January normals: highs 7 \u00b0C, rain on 4 of 30 days"
     }
    ]
   },
   {
-   "city": "las_vegas",
-   "city_name": "Las Vegas",
-   "airport": "LAS",
-   "window_id": "2027-01-29_fri-off",
+   "city": "chicago",
+   "city_name": "Chicago",
+   "airport": "ORD",
+   "window_id": "2027-01-23_mon-off",
    "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2027-01-29T11:55:00-06:00",
-    "out_arr": "2027-01-29T16:08:00-08:00",
-    "back_dep": "2027-01-31T05:45:00-08:00",
-    "back_arr": "2027-01-31T13:26:00-06:00",
-    "check_in": "2027-01-29",
-    "check_out": "2027-01-31",
+    "out_dep": "2027-01-23T01:20:00-06:00",
+    "out_arr": "2027-01-23T09:08:00-06:00",
+    "back_dep": "2027-01-25T09:42:00-06:00",
+    "back_arr": "2027-01-25T13:46:00-06:00",
+    "check_in": "2027-01-23",
+    "check_out": "2027-01-25",
     "nights": 2
    },
-   "airlines": "AC+UA",
-   "flights_cad_2pax": 1081,
-   "price_pp": 540,
+   "airlines": "AC+AA",
+   "flights_cad_2pax": 1120,
+   "price_pp": 560,
    "ladder": "good",
-   "lodging_cad": 487,
-   "total_cad": 1640,
-   "typical_cad": 1966,
-   "share": 0.8345,
-   "score": 60,
+   "lodging_cad": 260,
+   "total_cad": 1408,
+   "typical_cad": 1677,
+   "share": 0.8394,
+   "score": 63,
    "candidate": false,
    "pass": 1,
    "final_score": null,
    "candidate_id": null,
-   "history_pct": 31.8,
-   "hours_on_ground": 13.1,
+   "history_pct": 20.1,
+   "hours_on_ground": 24.1,
+   "stops": [
+    1,
+    0
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 26.42,
+     "max": 45,
+     "input": "complete trip $1,408 for two, 84% of what this route normally costs (~$1,677)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 15.53,
+     "max": 20,
+     "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 5.0,
+     "max": 10,
+     "input": "one stop, 110-min layover (5) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 09:08"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 13.5,
+     "max": 15,
+     "input": "Chicago, rank 9/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 2.97,
+     "max": 10,
+     "input": "January normals: highs \u22121 \u00b0C, rain on 11 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "boston",
+   "city_name": "Boston",
+   "airport": "BOS",
+   "window_id": "2027-01-22_fri-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-22T01:45:00-06:00",
+    "out_arr": "2027-01-22T09:48:00-05:00",
+    "back_dep": "2027-01-24T06:18:00-05:00",
+    "back_arr": "2027-01-24T13:54:00-06:00",
+    "check_in": "2027-01-22",
+    "check_out": "2027-01-24",
+    "nights": 2
+   },
+   "airlines": "AC+AA",
+   "flights_cad_2pax": 1451,
+   "price_pp": 726,
+   "ladder": "exceptional",
+   "lodging_cad": 390,
+   "total_cad": 1853,
+   "typical_cad": 2256,
+   "share": 0.8214,
+   "score": 63,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 8.7,
+   "hours_on_ground": 20.0,
    "stops": [
     1,
     1
@@ -1627,16 +401,88 @@
     {
      "key": "price",
      "label": "Price",
-     "points": 27.07,
+     "points": 28.82,
      "max": 45,
-     "input": "complete trip $1,640 for two, 83% of what this route normally costs (~$1,966)"
+     "input": "complete trip $1,853 for two, 82% of what this route normally costs (~$2,256)"
     },
     {
      "key": "time",
      "label": "Time there",
-     "points": 8.46,
+     "points": 12.9,
      "max": 20,
-     "input": "13 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+     "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 5.0,
+     "max": 10,
+     "input": "one stop each way, 80-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 09:48"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 12.0,
+     "max": 15,
+     "input": "Boston, rank 8/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 3.9,
+     "max": 10,
+     "input": "January normals: highs 2 \u00b0C, rain on 11 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "las_vegas",
+   "city_name": "Las Vegas",
+   "airport": "LAS",
+   "window_id": "2027-01-15_fri-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-15T11:55:00-06:00",
+    "out_arr": "2027-01-15T16:08:00-08:00",
+    "back_dep": "2027-01-16T14:55:00-08:00",
+    "back_arr": "2027-01-16T22:53:00-06:00",
+    "check_in": "2027-01-15",
+    "check_out": "2027-01-16",
+    "nights": 1
+   },
+   "airlines": "AC+UA",
+   "flights_cad_2pax": 997,
+   "price_pp": 498,
+   "ladder": "good",
+   "lodging_cad": 244,
+   "total_cad": 1313,
+   "typical_cad": 1641,
+   "share": 0.8,
+   "score": 62,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 18.2,
+   "hours_on_ground": 8.3,
+   "stops": [
+    1,
+    1
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 31.67,
+     "max": 45,
+     "input": "complete trip $1,313 for two, 80% of what this route normally costs (~$1,641)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 5.34,
+     "max": 20,
+     "input": "8 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
     },
     {
      "key": "convenience",
@@ -1665,32 +511,32 @@
    "city": "san_diego",
    "city_name": "San Diego",
    "airport": "SAN",
-   "window_id": "2027-03-05_fri-off",
+   "window_id": "2027-01-29_fri-off",
    "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2027-03-04T19:55:00-06:00",
-    "out_arr": "2027-03-04T23:16:00-08:00",
-    "back_dep": "2027-03-06T19:47:00-08:00",
-    "back_arr": "2027-03-07T13:26:00-06:00",
-    "check_in": "2027-03-04",
-    "check_out": "2027-03-06",
-    "nights": 2
+    "out_dep": "2027-01-29T10:40:00-06:00",
+    "out_arr": "2027-01-29T14:55:00-08:00",
+    "back_dep": "2027-01-30T16:45:00-08:00",
+    "back_arr": "2027-01-31T09:58:00-06:00",
+    "check_in": "2027-01-29",
+    "check_out": "2027-01-30",
+    "nights": 1
    },
-   "airlines": "WS+DL+UA",
-   "flights_cad_2pax": 1291,
-   "price_pp": 646,
-   "ladder": "typical",
-   "lodging_cad": 471,
-   "total_cad": 1802,
-   "typical_cad": 2083,
-   "share": 0.8649,
-   "score": 58,
+   "airlines": "UA+AC",
+   "flights_cad_2pax": 1164,
+   "price_pp": 582,
+   "ladder": "good",
+   "lodging_cad": 235,
+   "total_cad": 1439,
+   "typical_cad": 1753,
+   "share": 0.8213,
+   "score": 59,
    "candidate": false,
    "pass": 1,
    "final_score": null,
    "candidate_id": null,
-   "history_pct": 37.3,
-   "hours_on_ground": 20.0,
+   "history_pct": 13.1,
+   "hours_on_ground": 11.3,
    "stops": [
     1,
     1
@@ -1699,23 +545,23 @@
     {
      "key": "price",
      "label": "Price",
-     "points": 22.51,
+     "points": 28.83,
      "max": 45,
-     "input": "complete trip $1,802 for two, 86% of what this route normally costs (~$2,083)"
+     "input": "complete trip $1,439 for two, 82% of what this route normally costs (~$1,753)"
     },
     {
      "key": "time",
      "label": "Time there",
-     "points": 12.91,
+     "points": 7.31,
      "max": 20,
-     "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+     "input": "11 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
     },
     {
      "key": "convenience",
      "label": "Convenience",
      "points": 2.0,
      "max": 10,
-     "input": "one stop each way, 662-min layover (2) \u00b7 airport 15 min from downtown \u00b7 no car needed \u00b7 lands 23:16"
+     "input": "one stop each way, 628-min layover (2) \u00b7 airport 15 min from downtown \u00b7 no car needed \u00b7 lands 14:55"
     },
     {
      "key": "city",
@@ -1727,330 +573,114 @@
     {
      "key": "weather",
      "label": "Weather",
-     "points": 9.0,
+     "points": 8.83,
      "max": 10,
-     "input": "March normals: highs 20 \u00b0C, rain on 6 of 30 days"
+     "input": "January normals: highs 20 \u00b0C, rain on 7 of 30 days"
     }
    ]
   },
   {
-   "city": "boston",
-   "city_name": "Boston",
-   "airport": "BOS",
-   "window_id": "2027-02-05_fri-off",
+   "city": "vancouver",
+   "city_name": "Vancouver",
+   "airport": "YVR",
+   "window_id": "2027-02-19_fri-off",
    "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2027-02-05T01:45:00-06:00",
-    "out_arr": "2027-02-05T09:48:00-05:00",
-    "back_dep": "2027-02-07T06:18:00-05:00",
-    "back_arr": "2027-02-07T13:54:00-06:00",
-    "check_in": "2027-02-05",
-    "check_out": "2027-02-07",
+    "out_dep": "2027-02-19T00:05:00-06:00",
+    "out_arr": "2027-02-19T00:50:00-07:00",
+    "back_dep": "2027-02-20T18:55:00-07:00",
+    "back_arr": "2027-02-20T21:25:00-06:00",
+    "check_in": "2027-02-18",
+    "check_out": "2027-02-20",
     "nights": 2
    },
-   "airlines": "AC+AA",
-   "flights_cad_2pax": 1567,
-   "price_pp": 784,
-   "ladder": "good",
-   "lodging_cad": 390,
-   "total_cad": 1969,
-   "typical_cad": 2256,
-   "share": 0.8728,
-   "score": 56,
+   "airlines": "F8",
+   "flights_cad_2pax": 598,
+   "price_pp": 299,
+   "ladder": "typical",
+   "lodging_cad": 403,
+   "total_cad": 1041,
+   "typical_cad": 1197,
+   "share": 0.8695,
+   "score": 58,
    "candidate": false,
    "pass": 1,
    "final_score": null,
    "candidate_id": null,
-   "history_pct": 27.7,
-   "hours_on_ground": 20.0,
+   "history_pct": 47.2,
+   "hours_on_ground": 17.6,
    "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 21.2,
-     "max": 45,
-     "input": "complete trip $1,969 for two, 87% of what this route normally costs (~$2,256)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 12.9,
-     "max": 20,
-     "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 5.0,
-     "max": 10,
-     "input": "one stop each way, 80-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 09:48"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 12.0,
-     "max": 15,
-     "input": "Boston, rank 8/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 4.53,
-     "max": 10,
-     "input": "February normals: highs 4 \u00b0C, rain on 10 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "palm_springs",
-   "city_name": "Palm Springs",
-   "airport": "PSP",
-   "window_id": "2027-03-06_mon-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-03-05T20:30:00-06:00",
-    "out_arr": "2027-03-06T11:21:00-08:00",
-    "back_dep": "2027-03-07T17:00:00-08:00",
-    "back_arr": "2027-03-07T22:15:00-06:00",
-    "check_in": "2027-03-06",
-    "check_out": "2027-03-07",
-    "nights": 1
-   },
-   "airlines": "AC+WS",
-   "flights_cad_2pax": 1222,
-   "price_pp": 611,
-   "ladder": "good",
-   "lodging_cad": 455,
-   "total_cad": 1725,
-   "typical_cad": 2005,
-   "share": 0.8603,
-   "score": 54,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 32.0,
-   "hours_on_ground": 15.1,
-   "stops": [
-    1,
+    0,
     0
    ],
    "breakdown": [
     {
      "key": "price",
      "label": "Price",
-     "points": 23.29,
+     "points": 21.75,
      "max": 45,
-     "input": "complete trip $1,725 for two, 86% of what this route normally costs (~$2,005)"
+     "input": "complete trip $1,041 for two, 87% of what this route normally costs (~$1,197)"
     },
     {
      "key": "time",
      "label": "Time there",
-     "points": 9.77,
+     "points": 11.34,
      "max": 20,
-     "input": "15 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+     "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
     },
     {
      "key": "convenience",
      "label": "Convenience",
-     "points": 2.0,
+     "points": 8.0,
      "max": 10,
-     "input": "one stop, 715-min layover (2) \u00b7 airport 10 min from downtown \u00b7 no car needed \u00b7 lands 11:21"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 9.0,
-     "max": 15,
-     "input": "Palm Springs, rank 6/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 9.67,
-     "max": 10,
-     "input": "March normals: highs 27 \u00b0C, rain on 2 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "portland",
-   "city_name": "Portland",
-   "airport": "PDX",
-   "window_id": "2027-01-30_mon-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-01-30T09:00:00-06:00",
-    "out_arr": "2027-01-30T11:26:00-08:00",
-    "back_dep": "2027-01-31T16:03:00-08:00",
-    "back_arr": "2027-01-31T21:30:00-06:00",
-    "check_in": "2027-01-30",
-    "check_out": "2027-01-31",
-    "nights": 1
-   },
-   "airlines": "AS",
-   "flights_cad_2pax": 1117,
-   "price_pp": 558,
-   "ladder": "exceptional",
-   "lodging_cad": 138,
-   "total_cad": 1271,
-   "typical_cad": 1463,
-   "share": 0.8689,
-   "score": 52,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 5.6,
-   "hours_on_ground": 14.1,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 21.84,
-     "max": 45,
-     "input": "complete trip $1,271 for two, 87% of what this route normally costs (~$1,463)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 9.11,
-     "max": 20,
-     "input": "14 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 5.0,
-     "max": 10,
-     "input": "one stop each way, 101-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 11:26"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 10.5,
-     "max": 15,
-     "input": "Portland, rank 7/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 5.27,
-     "max": 10,
-     "input": "January/February normals: highs 9\u201311 \u00b0C, rain on 17 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "washington_dc",
-   "city_name": "Washington DC",
-   "airport": "IAD",
-   "window_id": "2027-01-29_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-01-29T07:00:00-06:00",
-    "out_arr": "2027-01-29T16:18:00-05:00",
-    "back_dep": "2027-01-30T17:45:00-05:00",
-    "back_arr": "2027-01-31T00:50:00-06:00",
-    "check_in": "2027-01-29",
-    "check_out": "2027-01-30",
-    "nights": 1
-   },
-   "airlines": "AA+UA+AC",
-   "flights_cad_2pax": 1336,
-   "price_pp": 668,
-   "ladder": "good",
-   "lodging_cad": 171,
-   "total_cad": 1523,
-   "typical_cad": 1757,
-   "share": 0.8664,
-   "score": 52,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 25.6,
-   "hours_on_ground": 10.9,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 22.27,
-     "max": 45,
-     "input": "complete trip $1,523 for two, 87% of what this route normally costs (~$1,757)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 7.06,
-     "max": 20,
-     "input": "11 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 5.0,
-     "max": 10,
-     "input": "one stop each way, 93-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 16:18"
+     "input": "non-stop both ways (10) \u00b7 airport 25 min from downtown \u00b7 no car needed \u00b7 lands 00:50 (\u22122)"
     },
     {
      "key": "city",
      "label": "City",
      "points": 12.0,
      "max": 15,
-     "input": "Washington DC, rank 8/10"
+     "input": "Vancouver, rank 8/10"
     },
     {
      "key": "weather",
      "label": "Weather",
-     "points": 5.6,
+     "points": 5.23,
      "max": 10,
-     "input": "January normals: highs 7 \u00b0C, rain on 10 of 30 days"
+     "input": "February normals: highs 8 \u00b0C, rain on 15 of 30 days"
     }
    ]
   },
   {
-   "city": "chicago",
-   "city_name": "Chicago",
-   "airport": "ORD",
-   "window_id": "2027-02-05_fri-off",
+   "city": "nashville",
+   "city_name": "Nashville",
+   "airport": "BNA",
+   "window_id": "2027-01-29_fri-off",
    "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2027-02-05T07:15:00-06:00",
-    "out_arr": "2027-02-05T18:09:00-06:00",
-    "back_dep": "2027-02-06T16:25:00-06:00",
-    "back_arr": "2027-02-07T00:06:00-06:00",
-    "check_in": "2027-02-05",
-    "check_out": "2027-02-06",
+    "out_dep": "2027-01-29T08:45:00-06:00",
+    "out_arr": "2027-01-29T17:23:00-06:00",
+    "back_dep": "2027-01-30T16:00:00-06:00",
+    "back_arr": "2027-01-30T22:53:00-06:00",
+    "check_in": "2027-01-29",
+    "check_out": "2027-01-30",
     "nights": 1
    },
-   "airlines": "DL+AC",
-   "flights_cad_2pax": 1100,
-   "price_pp": 550,
-   "ladder": "good",
-   "lodging_cad": 130,
-   "total_cad": 1258,
-   "typical_cad": 1499,
-   "share": 0.8394,
-   "score": 51,
+   "airlines": "DL+UA",
+   "flights_cad_2pax": 1073,
+   "price_pp": 536,
+   "ladder": "exceptional",
+   "lodging_cad": 171,
+   "total_cad": 1316,
+   "typical_cad": 1615,
+   "share": 0.8144,
+   "score": 54,
    "candidate": false,
    "pass": 1,
    "final_score": null,
    "candidate_id": null,
-   "history_pct": 15.7,
-   "hours_on_ground": 7.8,
+   "history_pct": 7.7,
+   "hours_on_ground": 8.1,
    "stops": [
     1,
     1
@@ -2059,14 +689,14 @@
     {
      "key": "price",
      "label": "Price",
-     "points": 26.42,
+     "points": 29.75,
      "max": 45,
-     "input": "complete trip $1,258 for two, 84% of what this route normally costs (~$1,499)"
+     "input": "complete trip $1,316 for two, 81% of what this route normally costs (~$1,615)"
     },
     {
      "key": "time",
      "label": "Time there",
-     "points": 5.01,
+     "points": 5.24,
      "max": 20,
      "input": "8 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
     },
@@ -2075,21 +705,21 @@
      "label": "Convenience",
      "points": 2.0,
      "max": 10,
-     "input": "one stop each way, 308-min layover (2) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 18:09"
+     "input": "one stop each way, 215-min layover (2) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 17:23"
     },
     {
      "key": "city",
      "label": "City",
-     "points": 13.5,
+     "points": 10.5,
      "max": 15,
-     "input": "Chicago, rank 9/10"
+     "input": "Nashville, rank 7/10"
     },
     {
      "key": "weather",
      "label": "Weather",
-     "points": 4.07,
+     "points": 6.17,
      "max": 10,
-     "input": "February normals: highs 2 \u00b0C, rain on 9 of 30 days"
+     "input": "January normals: highs 9 \u00b0C, rain on 11 of 30 days"
     }
    ]
   },
@@ -2097,32 +727,32 @@
    "city": "new_orleans",
    "city_name": "New Orleans",
    "airport": "MSY",
-   "window_id": "2027-01-23_mon-off",
+   "window_id": "2027-01-29_fri-off",
    "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2027-01-23T01:25:00-06:00",
-    "out_arr": "2027-01-23T09:08:00-06:00",
-    "back_dep": "2027-01-24T13:36:00-06:00",
-    "back_arr": "2027-01-25T00:23:00-06:00",
-    "check_in": "2027-01-23",
-    "check_out": "2027-01-24",
+    "out_dep": "2027-01-29T10:40:00-06:00",
+    "out_arr": "2027-01-29T17:27:00-06:00",
+    "back_dep": "2027-01-30T16:05:00-06:00",
+    "back_arr": "2027-01-30T22:53:00-06:00",
+    "check_in": "2027-01-29",
+    "check_out": "2027-01-30",
     "nights": 1
    },
-   "airlines": "WS+DL",
-   "flights_cad_2pax": 1916,
-   "price_pp": 958,
+   "airlines": "UA",
+   "flights_cad_2pax": 1976,
+   "price_pp": 988,
    "ladder": "good",
    "lodging_cad": 276,
-   "total_cad": 2292,
+   "total_cad": 2352,
    "typical_cad": 2580,
-   "share": 0.8886,
-   "score": 51,
+   "share": 0.9118,
+   "score": 47,
    "candidate": false,
    "pass": 1,
    "final_score": null,
    "candidate_id": null,
-   "history_pct": 12.7,
-   "hours_on_ground": 14.0,
+   "history_pct": 19.6,
+   "hours_on_ground": 8.1,
    "stops": [
     1,
     1
@@ -2131,23 +761,23 @@
     {
      "key": "price",
      "label": "Price",
-     "points": 18.57,
+     "points": 14.7,
      "max": 45,
-     "input": "complete trip $2,292 for two, 89% of what this route normally costs (~$2,580)"
+     "input": "complete trip $2,352 for two, 91% of what this route normally costs (~$2,580)"
     },
     {
      "key": "time",
      "label": "Time there",
-     "points": 9.01,
+     "points": 5.25,
      "max": 20,
-     "input": "14 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+     "input": "8 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
     },
     {
      "key": "convenience",
      "label": "Convenience",
-     "points": 2.0,
+     "points": 5.0,
      "max": 10,
-     "input": "one stop each way, 272-min layover (2) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 09:08"
+     "input": "one stop each way, 97-min layover (5) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 17:27"
     },
     {
      "key": "city",
@@ -2166,322 +796,34 @@
    ]
   },
   {
-   "city": "toronto",
-   "city_name": "Toronto",
-   "airport": "YTZ/YYZ",
-   "window_id": "2027-01-23_mon-off",
+   "city": "mexico_city",
+   "city_name": "Mexico City",
+   "airport": "MEX",
+   "window_id": "2027-01-15_fri-off",
    "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2027-01-23T01:45:00-06:00",
-    "out_arr": "2027-01-23T10:11:00-05:00",
-    "back_dep": "2027-01-24T21:05:00-05:00",
-    "back_arr": "2027-01-25T00:45:00-06:00",
-    "check_in": "2027-01-23",
-    "check_out": "2027-01-24",
-    "nights": 1
-   },
-   "airlines": "AC+F8",
-   "flights_cad_2pax": 944,
-   "price_pp": 472,
-   "ladder": "typical",
-   "lodging_cad": 155,
-   "total_cad": 1151,
-   "typical_cad": 1279,
-   "share": 0.9001,
-   "score": 49,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 42.9,
-   "hours_on_ground": 20.4,
-   "stops": [
-    1,
-    0
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 16.65,
-     "max": 45,
-     "input": "complete trip $1,151 for two, 90% of what this route normally costs (~$1,279)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 13.16,
-     "max": 20,
-     "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 5.0,
-     "max": 10,
-     "input": "one stop, 95-min layover (5) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 10:11"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 12.0,
-     "max": 15,
-     "input": "Toronto, rank 8/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 2.1,
-     "max": 10,
-     "input": "January normals: highs \u22121 \u00b0C, rain on 16 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "las_vegas",
-   "city_name": "Las Vegas",
-   "airport": "LAS",
-   "window_id": "2027-01-30_mon-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-01-29T19:45:00-06:00",
-    "out_arr": "2027-01-29T20:45:00-08:00",
-    "back_dep": "2027-01-31T07:20:00-08:00",
-    "back_arr": "2027-01-31T19:59:00-06:00",
-    "check_in": "2027-01-29",
-    "check_out": "2027-01-31",
+    "out_dep": "2027-01-14T20:15:00-06:00",
+    "out_arr": "2027-01-15T05:15:00-06:00",
+    "back_dep": "2027-01-17T05:40:00-06:00",
+    "back_arr": "2027-01-17T14:03:00-06:00",
+    "check_in": "2027-01-15",
+    "check_out": "2027-01-17",
     "nights": 2
    },
-   "airlines": "WS+AC",
-   "flights_cad_2pax": 1183,
-   "price_pp": 592,
-   "ladder": "typical",
-   "lodging_cad": 487,
-   "total_cad": 1742,
-   "typical_cad": 1966,
-   "share": 0.8863,
+   "airlines": "WS+AM+UA",
+   "flights_cad_2pax": 2183,
+   "price_pp": 1092,
+   "ladder": "above",
+   "lodging_cad": 183,
+   "total_cad": 2406,
+   "typical_cad": 2453,
+   "share": 0.9808,
    "score": 47,
    "candidate": false,
    "pass": 1,
    "final_score": null,
    "candidate_id": null,
-   "history_pct": 58.1,
-   "hours_on_ground": 10.1,
-   "stops": [
-    0,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 18.94,
-     "max": 45,
-     "input": "complete trip $1,742 for two, 89% of what this route normally costs (~$1,966)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 6.51,
-     "max": 20,
-     "input": "10 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 2.0,
-     "max": 10,
-     "input": "one stop, 379-min layover (2) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 20:45"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 10.5,
-     "max": 15,
-     "input": "Las Vegas, rank 7/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 9.41,
-     "max": 10,
-     "input": "January/February normals: highs 15\u201317 \u00b0C, rain on 3 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "montreal",
-   "city_name": "Montreal",
-   "airport": "YUL",
-   "window_id": "2027-01-15_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-01-14T22:10:00-06:00",
-    "out_arr": "2027-01-15T07:10:00-05:00",
-    "back_dep": "2027-01-16T20:55:00-05:00",
-    "back_arr": "2027-01-17T00:50:00-06:00",
-    "check_in": "2027-01-15",
-    "check_out": "2027-01-16",
-    "nights": 1
-   },
-   "airlines": "AC",
-   "flights_cad_2pax": 1164,
-   "price_pp": 582,
-   "ladder": "typical",
-   "lodging_cad": 150,
-   "total_cad": 1358,
-   "typical_cad": 1492,
-   "share": 0.9102,
-   "score": 46,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 33.1,
-   "hours_on_ground": 23.2,
-   "stops": [
-    1,
-    0
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 14.97,
-     "max": 45,
-     "input": "complete trip $1,358 for two, 91% of what this route normally costs (~$1,492)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 15.0,
-     "max": 20,
-     "input": "23 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 2.0,
-     "max": 10,
-     "input": "one stop, 163-min layover (2) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 07:10"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 13.5,
-     "max": 15,
-     "input": "Montreal, rank 9/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 0.4,
-     "max": 10,
-     "input": "January normals: highs \u22125 \u00b0C, rain on 17 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "new_york",
-   "city_name": "New York",
-   "airport": "EWR",
-   "window_id": "2027-02-13_mon-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-02-13T01:20:00-06:00",
-    "out_arr": "2027-02-13T09:30:00-05:00",
-    "back_dep": "2027-02-14T08:15:00-05:00",
-    "back_arr": "2027-02-15T00:06:00-06:00",
-    "check_in": "2027-02-13",
-    "check_out": "2027-02-14",
-    "nights": 1
-   },
-   "airlines": "AC+UA",
-   "flights_cad_2pax": 1749,
-   "price_pp": 874,
-   "ladder": "typical",
-   "lodging_cad": 211,
-   "total_cad": 2052,
-   "typical_cad": 2228,
-   "share": 0.921,
-   "score": 41,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 41.3,
-   "hours_on_ground": 8.2,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 13.16,
-     "max": 45,
-     "input": "complete trip $2,052 for two, 92% of what this route normally costs (~$2,228)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 5.32,
-     "max": 20,
-     "input": "8 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 2.0,
-     "max": 10,
-     "input": "one stop each way, 657-min layover (2) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 09:30"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 15.0,
-     "max": 15,
-     "input": "New York, rank 10/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 5.17,
-     "max": 10,
-     "input": "February normals: highs 6 \u00b0C, rain on 10 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "mexico_city",
-   "city_name": "Mexico City",
-   "airport": "MEX",
-   "window_id": "2027-01-29_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-01-28T20:15:00-06:00",
-    "out_arr": "2027-01-29T05:15:00-06:00",
-    "back_dep": "2027-01-31T05:40:00-06:00",
-    "back_arr": "2027-01-31T14:03:00-06:00",
-    "check_in": "2027-01-29",
-    "check_out": "2027-01-31",
-    "nights": 2
-   },
-   "airlines": "WS+AM+UA",
-   "flights_cad_2pax": 2375,
-   "price_pp": 1188,
-   "ladder": "above",
-   "lodging_cad": 183,
-   "total_cad": 2598,
-   "typical_cad": 2449,
-   "share": 1.0608,
-   "score": 41,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 64.4,
+   "history_pct": 50.7,
    "hours_on_ground": 23.9,
    "stops": [
     1,
@@ -2491,9 +833,9 @@
     {
      "key": "price",
      "label": "Price",
-     "points": -2.03,
+     "points": 3.19,
      "max": 45,
-     "input": "complete trip $2,598 for two, 106% of what this route normally costs (~$2,449)"
+     "input": "complete trip $2,406 for two, 98% of what this route normally costs (~$2,453)"
     },
     {
      "key": "time",
@@ -2526,35 +868,35 @@
    ]
   },
   {
-   "city": "nashville",
-   "city_name": "Nashville",
-   "airport": "BNA",
-   "window_id": "2027-03-05_fri-off",
+   "city": "portland",
+   "city_name": "Portland",
+   "airport": "PDX",
+   "window_id": "2027-01-15_fri-off",
    "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2027-03-05T01:25:00-06:00",
-    "out_arr": "2027-03-05T08:21:00-06:00",
-    "back_dep": "2027-03-06T07:50:00-06:00",
-    "back_arr": "2027-03-06T17:53:00-06:00",
-    "check_in": "2027-03-05",
-    "check_out": "2027-03-06",
+    "out_dep": "2027-01-15T07:00:00-06:00",
+    "out_arr": "2027-01-15T09:24:00-08:00",
+    "back_dep": "2027-01-16T15:15:00-08:00",
+    "back_arr": "2027-01-16T21:28:00-06:00",
+    "check_in": "2027-01-15",
+    "check_out": "2027-01-16",
     "nights": 1
    },
-   "airlines": "WS+DL+AC",
-   "flights_cad_2pax": 1256,
-   "price_pp": 628,
+   "airlines": "AC",
+   "flights_cad_2pax": 1248,
+   "price_pp": 624,
    "ladder": "typical",
-   "lodging_cad": 171,
-   "total_cad": 1499,
-   "typical_cad": 1617,
-   "share": 0.9265,
-   "score": 39,
+   "lodging_cad": 138,
+   "total_cad": 1402,
+   "typical_cad": 1463,
+   "share": 0.9585,
+   "score": 37,
    "candidate": false,
    "pass": 1,
    "final_score": null,
    "candidate_id": null,
-   "history_pct": 37.9,
-   "hours_on_ground": 9.0,
+   "history_pct": 36.4,
+   "hours_on_ground": 15.4,
    "stops": [
     1,
     1
@@ -2563,167 +905,169 @@
     {
      "key": "price",
      "label": "Price",
-     "points": 12.25,
+     "points": 6.92,
      "max": 45,
-     "input": "complete trip $1,499 for two, 93% of what this route normally costs (~$1,617)"
+     "input": "complete trip $1,402 for two, 96% of what this route normally costs (~$1,463)"
     },
     {
      "key": "time",
      "label": "Time there",
-     "points": 5.8,
+     "points": 9.9,
      "max": 20,
-     "input": "9 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 2.0,
-     "max": 10,
-     "input": "one stop each way, 219-min layover (2) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 08:21"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 10.5,
-     "max": 15,
-     "input": "Nashville, rank 7/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 8.0,
-     "max": 10,
-     "input": "March normals: highs 17 \u00b0C, rain on 12 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "montreal",
-   "city_name": "Montreal",
-   "airport": "YUL",
-   "window_id": "2027-02-06_mon-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-02-06T01:45:00-06:00",
-    "out_arr": "2027-02-06T07:10:00-05:00",
-    "back_dep": "2027-02-08T06:45:00-05:00",
-    "back_arr": "2027-02-08T13:10:00-06:00",
-    "check_in": "2027-02-06",
-    "check_out": "2027-02-08",
-    "nights": 2
-   },
-   "airlines": "AC+WS",
-   "flights_cad_2pax": 1312,
-   "price_pp": 656,
-   "ladder": "above",
-   "lodging_cad": 299,
-   "total_cad": 1655,
-   "typical_cad": 1687,
-   "share": 0.981,
-   "score": 38,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 61.2,
-   "hours_on_ground": 23.1,
-   "stops": [
-    0,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": 3.16,
-     "max": 45,
-     "input": "complete trip $1,655 for two, 98% of what this route normally costs (~$1,687)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 14.89,
-     "max": 20,
-     "input": "23 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+     "input": "15 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
     },
     {
      "key": "convenience",
      "label": "Convenience",
      "points": 5.0,
      "max": 10,
-     "input": "one stop, 70-min layover (5) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 07:10"
+     "input": "one stop each way, 96-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 09:24"
     },
     {
      "key": "city",
      "label": "City",
-     "points": 13.5,
+     "points": 10.5,
      "max": 15,
-     "input": "Montreal, rank 9/10"
+     "input": "Portland, rank 7/10"
     },
     {
      "key": "weather",
      "label": "Weather",
-     "points": 1.77,
+     "points": 4.87,
      "max": 10,
-     "input": "February normals: highs \u22123 \u00b0C, rain on 13 of 30 days"
+     "input": "January normals: highs 9 \u00b0C, rain on 18 of 30 days"
     }
    ]
   },
   {
-   "city": "seattle",
-   "city_name": "Seattle",
-   "airport": "SEA",
-   "window_id": "2027-03-05_fri-off",
+   "city": "los_angeles",
+   "city_name": "Los Angeles",
+   "airport": "BUR",
+   "window_id": "2027-01-29_fri-off",
    "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2027-03-04T23:55:00-06:00",
-    "out_arr": "2027-03-05T09:30:00-08:00",
-    "back_dep": "2027-03-06T17:52:00-08:00",
-    "back_arr": "2027-03-06T21:30:00-06:00",
-    "check_in": "2027-03-05",
-    "check_out": "2027-03-06",
+    "out_dep": "2027-01-29T07:00:00-06:00",
+    "out_arr": "2027-01-29T12:57:00-08:00",
+    "back_dep": "2027-01-30T12:59:00-08:00",
+    "back_arr": "2027-01-30T22:53:00-06:00",
+    "check_in": "2027-01-29",
+    "check_out": "2027-01-30",
     "nights": 1
    },
-   "airlines": "WS+AS",
-   "flights_cad_2pax": 1373,
-   "price_pp": 686,
+   "airlines": "UA",
+   "flights_cad_2pax": 1314,
+   "price_pp": 657,
    "ladder": "above",
-   "lodging_cad": 162,
-   "total_cad": 1551,
-   "typical_cad": 1527,
-   "share": 1.0159,
-   "score": 31,
+   "lodging_cad": 284,
+   "total_cad": 1710,
+   "typical_cad": 1756,
+   "share": 0.9742,
+   "score": 30,
    "candidate": false,
    "pass": 1,
    "final_score": null,
    "candidate_id": null,
-   "history_pct": 75.8,
-   "hours_on_ground": 17.9,
+   "history_pct": 56.8,
+   "hours_on_ground": 9.5,
    "stops": [
     1,
+    1
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 4.3,
+     "max": 45,
+     "input": "complete trip $1,710 for two, 97% of what this route normally costs (~$1,756)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 6.15,
+     "max": 20,
+     "input": "10 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 0.0,
+     "max": 10,
+     "input": "one stop each way, 160-min layover (2) \u00b7 airport 50 min from downtown (\u22122) \u00b7 no car needed \u00b7 lands 12:57"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 10.5,
+     "max": 15,
+     "input": "Los Angeles, rank 7/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 9.0,
+     "max": 10,
+     "input": "January normals: highs 20 \u00b0C, rain on 6 of 30 days"
+    }
+   ]
+  }
+ ],
+ "windows": [
+  {
+   "city": "seattle",
+   "city_name": "Seattle",
+   "airport": "SEA",
+   "window_id": "2027-01-29_fri-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-29T09:00:00-06:00",
+    "out_arr": "2027-01-29T08:52:00-08:00",
+    "back_dep": "2027-01-30T17:52:00-08:00",
+    "back_arr": "2027-01-30T21:30:00-06:00",
+    "check_in": "2027-01-29",
+    "check_out": "2027-01-30",
+    "nights": 1
+   },
+   "airlines": "AS",
+   "flights_cad_2pax": 772,
+   "price_pp": 386,
+   "ladder": "exceptional",
+   "lodging_cad": 162,
+   "total_cad": 950,
+   "typical_cad": 1527,
+   "share": 0.6223,
+   "score": 84,
+   "candidate": true,
+   "pass": 2,
+   "final_score": null,
+   "candidate_id": "2026-11-30_seattle_2027-01-29_fri-off",
+   "history_pct": 0.0,
+   "hours_on_ground": 18.5,
+   "stops": [
+    0,
     0
    ],
    "breakdown": [
     {
      "key": "price",
      "label": "Price",
-     "points": -0.53,
+     "points": 45.0,
      "max": 45,
-     "input": "complete trip $1,551 for two, 102% of what this route normally costs (~$1,527)"
+     "input": "complete trip $950 for two, 62% of what this route normally costs (~$1,527)"
     },
     {
      "key": "time",
      "label": "Time there",
-     "points": 11.53,
+     "points": 11.94,
      "max": 20,
      "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
     },
     {
      "key": "convenience",
      "label": "Convenience",
-     "points": 2.0,
+     "points": 10.0,
      "max": 10,
-     "input": "one stop, 530-min layover (2) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 09:30"
+     "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:52"
     },
     {
      "key": "city",
@@ -2735,9 +1079,153 @@
     {
      "key": "weather",
      "label": "Weather",
-     "points": 6.3,
+     "points": 4.8,
      "max": 10,
-     "input": "March normals: highs 12 \u00b0C, rain on 17 of 30 days"
+     "input": "January normals: highs 8 \u00b0C, rain on 18 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "seattle",
+   "city_name": "Seattle",
+   "airport": "SEA",
+   "window_id": "2027-01-30_mon-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-30T09:00:00-06:00",
+    "out_arr": "2027-01-30T08:52:00-08:00",
+    "back_dep": "2027-01-31T17:52:00-08:00",
+    "back_arr": "2027-01-31T21:30:00-06:00",
+    "check_in": "2027-01-30",
+    "check_out": "2027-01-31",
+    "nights": 1
+   },
+   "airlines": "AS",
+   "flights_cad_2pax": 775,
+   "price_pp": 388,
+   "ladder": "exceptional",
+   "lodging_cad": 162,
+   "total_cad": 953,
+   "typical_cad": 1527,
+   "share": 0.6243,
+   "score": 84,
+   "candidate": true,
+   "pass": 2,
+   "final_score": null,
+   "candidate_id": "2026-11-30_seattle_2027-01-30_mon-off",
+   "history_pct": 0.0,
+   "hours_on_ground": 18.5,
+   "stops": [
+    0,
+    0
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 45.0,
+     "max": 45,
+     "input": "complete trip $953 for two, 62% of what this route normally costs (~$1,527)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 11.94,
+     "max": 20,
+     "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 10.0,
+     "max": 10,
+     "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:52"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 12.0,
+     "max": 15,
+     "input": "Seattle, rank 8/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 5.13,
+     "max": 10,
+     "input": "January/February normals: highs 8\u201310 \u00b0C, rain on 17 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "toronto",
+   "city_name": "Toronto",
+   "airport": "YYZ",
+   "window_id": "2027-01-30_mon-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-30T01:45:00-06:00",
+    "out_arr": "2027-01-30T06:40:00-05:00",
+    "back_dep": "2027-01-31T21:05:00-05:00",
+    "back_arr": "2027-02-01T00:45:00-06:00",
+    "check_in": "2027-01-30",
+    "check_out": "2027-01-31",
+    "nights": 1
+   },
+   "airlines": "F8",
+   "flights_cad_2pax": 728,
+   "price_pp": 364,
+   "ladder": "exceptional",
+   "lodging_cad": 155,
+   "total_cad": 935,
+   "typical_cad": 1279,
+   "share": 0.7312,
+   "score": 81,
+   "candidate": true,
+   "pass": 2,
+   "final_score": null,
+   "candidate_id": "2026-11-30_toronto_2027-01-30_mon-off",
+   "history_pct": 1.0,
+   "hours_on_ground": 23.9,
+   "stops": [
+    0,
+    0
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 40.84,
+     "max": 45,
+     "input": "complete trip $935 for two, 73% of what this route normally costs (~$1,279)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 15.43,
+     "max": 20,
+     "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 10.0,
+     "max": 10,
+     "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 12.0,
+     "max": 15,
+     "input": "Toronto, rank 8/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 2.44,
+     "max": 10,
+     "input": "January/February normals: highs \u22121\u20130 \u00b0C, rain on 15 of 30 days"
     }
    ]
   },
@@ -2745,57 +1233,57 @@
    "city": "montreal",
    "city_name": "Montreal",
    "airport": "YUL",
-   "window_id": "2027-02-27_mon-off",
+   "window_id": "2027-01-22_fri-off",
    "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2027-02-27T01:45:00-06:00",
-    "out_arr": "2027-02-27T07:10:00-05:00",
-    "back_dep": "2027-03-01T06:45:00-05:00",
-    "back_arr": "2027-03-01T13:10:00-06:00",
-    "check_in": "2027-02-27",
-    "check_out": "2027-03-01",
+    "out_dep": "2027-01-22T01:45:00-06:00",
+    "out_arr": "2027-01-22T07:10:00-05:00",
+    "back_dep": "2027-01-24T08:30:00-05:00",
+    "back_arr": "2027-01-24T12:08:00-06:00",
+    "check_in": "2027-01-22",
+    "check_out": "2027-01-24",
     "nights": 2
    },
-   "airlines": "AC+WS",
-   "flights_cad_2pax": 1583,
-   "price_pp": 792,
-   "ladder": "above",
+   "airlines": "AC",
+   "flights_cad_2pax": 972,
+   "price_pp": 486,
+   "ladder": "exceptional",
    "lodging_cad": 299,
-   "total_cad": 1926,
+   "total_cad": 1315,
    "typical_cad": 1687,
-   "share": 1.1417,
-   "score": 31,
-   "candidate": false,
+   "share": 0.7795,
+   "score": 74,
+   "candidate": true,
    "pass": 1,
    "final_score": null,
    "candidate_id": null,
-   "history_pct": 86.9,
-   "hours_on_ground": 23.1,
+   "history_pct": 0.0,
+   "hours_on_ground": 24.8,
    "stops": [
     0,
-    1
+    0
    ],
    "breakdown": [
     {
      "key": "price",
      "label": "Price",
-     "points": -4.72,
+     "points": 34.4,
      "max": 45,
-     "input": "complete trip $1,926 for two, 114% of what this route normally costs (~$1,687)"
+     "input": "complete trip $1,315 for two, 78% of what this route normally costs (~$1,687)"
     },
     {
      "key": "time",
      "label": "Time there",
-     "points": 14.89,
+     "points": 16.02,
      "max": 20,
-     "input": "23 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+     "input": "25 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
     },
     {
      "key": "convenience",
      "label": "Convenience",
-     "points": 5.0,
+     "points": 10.0,
      "max": 10,
-     "input": "one stop, 70-min layover (5) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 07:10"
+     "input": "non-stop both ways (10) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 07:10"
     },
     {
      "key": "city",
@@ -2807,42 +1295,42 @@
     {
      "key": "weather",
      "label": "Weather",
-     "points": 2.4,
+     "points": 0.4,
      "max": 10,
-     "input": "February/March normals: highs \u22123\u20132 \u00b0C, rain on 13 of 30 days"
+     "input": "January normals: highs \u22125 \u00b0C, rain on 17 of 30 days"
     }
    ]
   },
   {
-   "city": "vancouver",
-   "city_name": "Vancouver",
-   "airport": "YVR",
-   "window_id": "2026-12-04_weekend",
-   "trip_class": "weekend",
+   "city": "denver",
+   "city_name": "Denver",
+   "airport": "DEN",
+   "window_id": "2027-01-23_mon-off",
+   "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2026-12-04T20:55:00-06:00",
-    "out_arr": "2026-12-04T21:40:00-07:00",
-    "back_dep": "2026-12-05T21:35:00-07:00",
-    "back_arr": "2026-12-06T00:04:00-06:00",
-    "check_in": "2026-12-04",
-    "check_out": "2026-12-05",
-    "nights": 1
+    "out_dep": "2027-01-23T07:00:00-06:00",
+    "out_arr": "2027-01-23T08:40:00-07:00",
+    "back_dep": "2027-01-25T11:38:00-07:00",
+    "back_arr": "2027-01-25T15:21:00-06:00",
+    "check_in": "2027-01-23",
+    "check_out": "2027-01-25",
+    "nights": 2
    },
-   "airlines": "F8+AC",
-   "flights_cad_2pax": 818,
-   "price_pp": 409,
-   "ladder": "above",
-   "lodging_cad": 201,
-   "total_cad": 1059,
-   "typical_cad": 923,
-   "share": 1.1484,
-   "score": 29,
+   "airlines": "UA",
+   "flights_cad_2pax": 1494,
+   "price_pp": 747,
+   "ladder": "good",
+   "lodging_cad": 374,
+   "total_cad": 1924,
+   "typical_cad": 2243,
+   "share": 0.8574,
+   "score": 68,
    "candidate": false,
    "pass": 1,
    "final_score": null,
    "candidate_id": null,
-   "history_pct": 50.4,
-   "hours_on_ground": 9.4,
+   "history_pct": 29.9,
+   "hours_on_ground": 26.5,
    "stops": [
     0,
     0
@@ -2851,14 +1339,734 @@
     {
      "key": "price",
      "label": "Price",
-     "points": -4.95,
+     "points": 23.77,
      "max": 45,
-     "input": "complete trip $1,059 for two, 115% of what this route normally costs (~$923)"
+     "input": "complete trip $1,924 for two, 86% of what this route normally costs (~$2,243)"
     },
     {
      "key": "time",
      "label": "Time there",
-     "points": 6.08,
+     "points": 17.08,
+     "max": 20,
+     "input": "26 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 10.0,
+     "max": 10,
+     "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:40"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 10.5,
+     "max": 15,
+     "input": "Denver, rank 7/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 6.73,
+     "max": 10,
+     "input": "January normals: highs 7 \u00b0C, rain on 4 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "toronto",
+   "city_name": "Toronto",
+   "airport": "YYZ",
+   "window_id": "2027-01-29_fri-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-29T01:45:00-06:00",
+    "out_arr": "2027-01-29T06:40:00-05:00",
+    "back_dep": "2027-01-31T09:20:00-05:00",
+    "back_arr": "2027-01-31T12:50:00-06:00",
+    "check_in": "2027-01-29",
+    "check_out": "2027-01-31",
+    "nights": 2
+   },
+   "airlines": "F8+PD",
+   "flights_cad_2pax": 919,
+   "price_pp": 460,
+   "ladder": "typical",
+   "lodging_cad": 310,
+   "total_cad": 1282,
+   "typical_cad": 1486,
+   "share": 0.8624,
+   "score": 64,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 37.7,
+   "hours_on_ground": 26.2,
+   "stops": [
+    0,
+    0
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 22.94,
+     "max": 45,
+     "input": "complete trip $1,282 for two, 86% of what this route normally costs (~$1,486)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 16.88,
+     "max": 20,
+     "input": "26 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 10.0,
+     "max": 10,
+     "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 12.0,
+     "max": 15,
+     "input": "Toronto, rank 8/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 2.1,
+     "max": 10,
+     "input": "January normals: highs \u22121 \u00b0C, rain on 16 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "chicago",
+   "city_name": "Chicago",
+   "airport": "ORD",
+   "window_id": "2027-01-23_mon-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-23T01:20:00-06:00",
+    "out_arr": "2027-01-23T09:08:00-06:00",
+    "back_dep": "2027-01-25T09:42:00-06:00",
+    "back_arr": "2027-01-25T13:46:00-06:00",
+    "check_in": "2027-01-23",
+    "check_out": "2027-01-25",
+    "nights": 2
+   },
+   "airlines": "AC+AA",
+   "flights_cad_2pax": 1120,
+   "price_pp": 560,
+   "ladder": "good",
+   "lodging_cad": 260,
+   "total_cad": 1408,
+   "typical_cad": 1677,
+   "share": 0.8394,
+   "score": 63,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 20.1,
+   "hours_on_ground": 24.1,
+   "stops": [
+    1,
+    0
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 26.42,
+     "max": 45,
+     "input": "complete trip $1,408 for two, 84% of what this route normally costs (~$1,677)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 15.53,
+     "max": 20,
+     "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 5.0,
+     "max": 10,
+     "input": "one stop, 110-min layover (5) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 09:08"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 13.5,
+     "max": 15,
+     "input": "Chicago, rank 9/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 2.97,
+     "max": 10,
+     "input": "January normals: highs \u22121 \u00b0C, rain on 11 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "boston",
+   "city_name": "Boston",
+   "airport": "BOS",
+   "window_id": "2027-01-22_fri-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-22T01:45:00-06:00",
+    "out_arr": "2027-01-22T09:48:00-05:00",
+    "back_dep": "2027-01-24T06:18:00-05:00",
+    "back_arr": "2027-01-24T13:54:00-06:00",
+    "check_in": "2027-01-22",
+    "check_out": "2027-01-24",
+    "nights": 2
+   },
+   "airlines": "AC+AA",
+   "flights_cad_2pax": 1451,
+   "price_pp": 726,
+   "ladder": "exceptional",
+   "lodging_cad": 390,
+   "total_cad": 1853,
+   "typical_cad": 2256,
+   "share": 0.8214,
+   "score": 63,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 8.7,
+   "hours_on_ground": 20.0,
+   "stops": [
+    1,
+    1
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 28.82,
+     "max": 45,
+     "input": "complete trip $1,853 for two, 82% of what this route normally costs (~$2,256)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 12.9,
+     "max": 20,
+     "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 5.0,
+     "max": 10,
+     "input": "one stop each way, 80-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 09:48"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 12.0,
+     "max": 15,
+     "input": "Boston, rank 8/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 3.9,
+     "max": 10,
+     "input": "January normals: highs 2 \u00b0C, rain on 11 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "boston",
+   "city_name": "Boston",
+   "airport": "BOS",
+   "window_id": "2027-01-23_mon-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-23T01:45:00-06:00",
+    "out_arr": "2027-01-23T09:48:00-05:00",
+    "back_dep": "2027-01-25T06:08:00-05:00",
+    "back_arr": "2027-01-25T13:46:00-06:00",
+    "check_in": "2027-01-23",
+    "check_out": "2027-01-25",
+    "nights": 2
+   },
+   "airlines": "AC+AA",
+   "flights_cad_2pax": 1451,
+   "price_pp": 726,
+   "ladder": "exceptional",
+   "lodging_cad": 390,
+   "total_cad": 1853,
+   "typical_cad": 2256,
+   "share": 0.8214,
+   "score": 63,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 8.7,
+   "hours_on_ground": 19.8,
+   "stops": [
+    1,
+    1
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 28.82,
+     "max": 45,
+     "input": "complete trip $1,853 for two, 82% of what this route normally costs (~$2,256)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 12.8,
+     "max": 20,
+     "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 5.0,
+     "max": 10,
+     "input": "one stop each way, 82-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 09:48"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 12.0,
+     "max": 15,
+     "input": "Boston, rank 8/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 3.9,
+     "max": 10,
+     "input": "January normals: highs 2 \u00b0C, rain on 11 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "las_vegas",
+   "city_name": "Las Vegas",
+   "airport": "LAS",
+   "window_id": "2027-01-15_fri-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-15T11:55:00-06:00",
+    "out_arr": "2027-01-15T16:08:00-08:00",
+    "back_dep": "2027-01-16T14:55:00-08:00",
+    "back_arr": "2027-01-16T22:53:00-06:00",
+    "check_in": "2027-01-15",
+    "check_out": "2027-01-16",
+    "nights": 1
+   },
+   "airlines": "AC+UA",
+   "flights_cad_2pax": 997,
+   "price_pp": 498,
+   "ladder": "good",
+   "lodging_cad": 244,
+   "total_cad": 1313,
+   "typical_cad": 1641,
+   "share": 0.8,
+   "score": 62,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 18.2,
+   "hours_on_ground": 8.3,
+   "stops": [
+    1,
+    1
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 31.67,
+     "max": 45,
+     "input": "complete trip $1,313 for two, 80% of what this route normally costs (~$1,641)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 5.34,
+     "max": 20,
+     "input": "8 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 5.0,
+     "max": 10,
+     "input": "one stop each way, 98-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 16:08"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 10.5,
+     "max": 15,
+     "input": "Las Vegas, rank 7/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 9.37,
+     "max": 10,
+     "input": "January normals: highs 15 \u00b0C, rain on 3 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "san_diego",
+   "city_name": "San Diego",
+   "airport": "SAN",
+   "window_id": "2027-01-29_fri-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-29T10:40:00-06:00",
+    "out_arr": "2027-01-29T14:55:00-08:00",
+    "back_dep": "2027-01-30T16:45:00-08:00",
+    "back_arr": "2027-01-31T09:58:00-06:00",
+    "check_in": "2027-01-29",
+    "check_out": "2027-01-30",
+    "nights": 1
+   },
+   "airlines": "UA+AC",
+   "flights_cad_2pax": 1164,
+   "price_pp": 582,
+   "ladder": "good",
+   "lodging_cad": 235,
+   "total_cad": 1439,
+   "typical_cad": 1753,
+   "share": 0.8213,
+   "score": 59,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 13.1,
+   "hours_on_ground": 11.3,
+   "stops": [
+    1,
+    1
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 28.83,
+     "max": 45,
+     "input": "complete trip $1,439 for two, 82% of what this route normally costs (~$1,753)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 7.31,
+     "max": 20,
+     "input": "11 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 2.0,
+     "max": 10,
+     "input": "one stop each way, 628-min layover (2) \u00b7 airport 15 min from downtown \u00b7 no car needed \u00b7 lands 14:55"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 12.0,
+     "max": 15,
+     "input": "San Diego, rank 8/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 8.83,
+     "max": 10,
+     "input": "January normals: highs 20 \u00b0C, rain on 7 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "vancouver",
+   "city_name": "Vancouver",
+   "airport": "YVR",
+   "window_id": "2027-02-19_fri-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-02-19T00:05:00-06:00",
+    "out_arr": "2027-02-19T00:50:00-07:00",
+    "back_dep": "2027-02-20T18:55:00-07:00",
+    "back_arr": "2027-02-20T21:25:00-06:00",
+    "check_in": "2027-02-18",
+    "check_out": "2027-02-20",
+    "nights": 2
+   },
+   "airlines": "F8",
+   "flights_cad_2pax": 598,
+   "price_pp": 299,
+   "ladder": "typical",
+   "lodging_cad": 403,
+   "total_cad": 1041,
+   "typical_cad": 1197,
+   "share": 0.8695,
+   "score": 58,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 47.2,
+   "hours_on_ground": 17.6,
+   "stops": [
+    0,
+    0
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 21.75,
+     "max": 45,
+     "input": "complete trip $1,041 for two, 87% of what this route normally costs (~$1,197)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 11.34,
+     "max": 20,
+     "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 8.0,
+     "max": 10,
+     "input": "non-stop both ways (10) \u00b7 airport 25 min from downtown \u00b7 no car needed \u00b7 lands 00:50 (\u22122)"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 12.0,
+     "max": 15,
+     "input": "Vancouver, rank 8/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 5.23,
+     "max": 10,
+     "input": "February normals: highs 8 \u00b0C, rain on 15 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "nashville",
+   "city_name": "Nashville",
+   "airport": "BNA",
+   "window_id": "2027-01-29_fri-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-29T08:45:00-06:00",
+    "out_arr": "2027-01-29T17:23:00-06:00",
+    "back_dep": "2027-01-30T16:00:00-06:00",
+    "back_arr": "2027-01-30T22:53:00-06:00",
+    "check_in": "2027-01-29",
+    "check_out": "2027-01-30",
+    "nights": 1
+   },
+   "airlines": "DL+UA",
+   "flights_cad_2pax": 1073,
+   "price_pp": 536,
+   "ladder": "exceptional",
+   "lodging_cad": 171,
+   "total_cad": 1316,
+   "typical_cad": 1615,
+   "share": 0.8144,
+   "score": 54,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 7.7,
+   "hours_on_ground": 8.1,
+   "stops": [
+    1,
+    1
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 29.75,
+     "max": 45,
+     "input": "complete trip $1,316 for two, 81% of what this route normally costs (~$1,615)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 5.24,
+     "max": 20,
+     "input": "8 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 2.0,
+     "max": 10,
+     "input": "one stop each way, 215-min layover (2) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 17:23"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 10.5,
+     "max": 15,
+     "input": "Nashville, rank 7/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 6.17,
+     "max": 10,
+     "input": "January normals: highs 9 \u00b0C, rain on 11 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "san_diego",
+   "city_name": "San Diego",
+   "airport": "SAN",
+   "window_id": "2027-02-19_fri-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-02-19T10:40:00-06:00",
+    "out_arr": "2027-02-19T14:58:00-08:00",
+    "back_dep": "2027-02-20T16:45:00-08:00",
+    "back_arr": "2027-02-21T09:58:00-06:00",
+    "check_in": "2027-02-19",
+    "check_out": "2027-02-20",
+    "nights": 1
+   },
+   "airlines": "UA+AC",
+   "flights_cad_2pax": 1222,
+   "price_pp": 611,
+   "ladder": "good",
+   "lodging_cad": 235,
+   "total_cad": 1497,
+   "typical_cad": 1753,
+   "share": 0.8544,
+   "score": 54,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 25.0,
+   "hours_on_ground": 11.3,
+   "stops": [
+    1,
+    1
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 24.27,
+     "max": 45,
+     "input": "complete trip $1,497 for two, 85% of what this route normally costs (~$1,753)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 7.28,
+     "max": 20,
+     "input": "11 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 2.0,
+     "max": 10,
+     "input": "one stop each way, 628-min layover (2) \u00b7 airport 15 min from downtown \u00b7 no car needed \u00b7 lands 14:58"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 12.0,
+     "max": 15,
+     "input": "San Diego, rank 8/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 8.83,
+     "max": 10,
+     "input": "February normals: highs 20 \u00b0C, rain on 7 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "vancouver",
+   "city_name": "Vancouver",
+   "airport": "YVR",
+   "window_id": "2026-12-11_weekend",
+   "trip_class": "weekend",
+   "dates": {
+    "out_dep": "2026-12-11T20:55:00-06:00",
+    "out_arr": "2026-12-11T21:40:00-07:00",
+    "back_dep": "2026-12-13T07:00:00-07:00",
+    "back_arr": "2026-12-13T09:30:00-06:00",
+    "check_in": "2026-12-11",
+    "check_out": "2026-12-13",
+    "nights": 2
+   },
+   "airlines": "F8",
+   "flights_cad_2pax": 593,
+   "price_pp": 296,
+   "ladder": "typical",
+   "lodging_cad": 403,
+   "total_cad": 1036,
+   "typical_cad": 1197,
+   "share": 0.8653,
+   "score": 53,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 27.9,
+   "hours_on_ground": 8.8,
+   "stops": [
+    0,
+    0
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 22.44,
+     "max": 45,
+     "input": "complete trip $1,036 for two, 87% of what this route normally costs (~$1,197)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 5.7,
      "max": 20,
      "input": "9 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
     },
@@ -2879,81 +2087,441 @@
     {
      "key": "weather",
      "label": "Weather",
-     "points": 6.12,
+     "points": 2.85,
      "max": 10,
-     "input": "cloudy, highs 6 \u00b0C both days"
+     "input": "cloudy, highs 4 \u00b0C both days, rain likely Sat (79%), Sun (61%)"
     }
    ]
   },
   {
-   "city": "vancouver",
-   "city_name": "Vancouver",
-   "airport": "YVR",
-   "window_id": "2026-12-18_weekend",
-   "trip_class": "weekend",
+   "city": "montreal",
+   "city_name": "Montreal",
+   "airport": "YUL",
+   "window_id": "2027-01-23_mon-off",
+   "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2026-12-18T18:40:00-06:00",
-    "out_arr": "2026-12-18T19:25:00-07:00",
-    "back_dep": "2026-12-20T07:00:00-07:00",
-    "back_arr": "2026-12-20T09:30:00-06:00",
-    "check_in": "2026-12-18",
-    "check_out": "2026-12-20",
+    "out_dep": "2027-01-22T22:10:00-06:00",
+    "out_arr": "2027-01-23T07:10:00-05:00",
+    "back_dep": "2027-01-25T08:10:00-05:00",
+    "back_arr": "2027-01-25T15:11:00-06:00",
+    "check_in": "2027-01-23",
+    "check_out": "2027-01-25",
     "nights": 2
    },
-   "airlines": "WS+F8",
-   "flights_cad_2pax": 973,
-   "price_pp": 486,
-   "ladder": "above",
-   "lodging_cad": 403,
-   "total_cad": 1416,
-   "typical_cad": 1195,
-   "share": 1.1848,
-   "score": 27,
+   "airlines": "AC",
+   "flights_cad_2pax": 1136,
+   "price_pp": 568,
+   "ladder": "good",
+   "lodging_cad": 299,
+   "total_cad": 1479,
+   "typical_cad": 1687,
+   "share": 0.8767,
+   "score": 52,
    "candidate": false,
    "pass": 1,
    "final_score": null,
    "candidate_id": null,
-   "history_pct": 82.1,
-   "hours_on_ground": 11.1,
+   "history_pct": 23.8,
+   "hours_on_ground": 24.5,
    "stops": [
-    0,
+    1,
+    1
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 20.55,
+     "max": 45,
+     "input": "complete trip $1,479 for two, 88% of what this route normally costs (~$1,687)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 15.81,
+     "max": 20,
+     "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 2.0,
+     "max": 10,
+     "input": "one stop each way, 163-min layover (2) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 07:10"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 13.5,
+     "max": 15,
+     "input": "Montreal, rank 9/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 0.4,
+     "max": 10,
+     "input": "January normals: highs \u22125 \u00b0C, rain on 17 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "new_orleans",
+   "city_name": "New Orleans",
+   "airport": "MSY",
+   "window_id": "2027-01-29_fri-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-29T10:40:00-06:00",
+    "out_arr": "2027-01-29T17:27:00-06:00",
+    "back_dep": "2027-01-30T16:05:00-06:00",
+    "back_arr": "2027-01-30T22:53:00-06:00",
+    "check_in": "2027-01-29",
+    "check_out": "2027-01-30",
+    "nights": 1
+   },
+   "airlines": "UA",
+   "flights_cad_2pax": 1976,
+   "price_pp": 988,
+   "ladder": "good",
+   "lodging_cad": 276,
+   "total_cad": 2352,
+   "typical_cad": 2580,
+   "share": 0.9118,
+   "score": 47,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 19.6,
+   "hours_on_ground": 8.1,
+   "stops": [
+    1,
+    1
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 14.7,
+     "max": 45,
+     "input": "complete trip $2,352 for two, 91% of what this route normally costs (~$2,580)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 5.25,
+     "max": 20,
+     "input": "8 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 5.0,
+     "max": 10,
+     "input": "one stop each way, 97-min layover (5) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 17:27"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 13.5,
+     "max": 15,
+     "input": "New Orleans, rank 9/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 8.33,
+     "max": 10,
+     "input": "January normals: highs 17 \u00b0C, rain on 10 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "mexico_city",
+   "city_name": "Mexico City",
+   "airport": "MEX",
+   "window_id": "2027-01-15_fri-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-14T20:15:00-06:00",
+    "out_arr": "2027-01-15T05:15:00-06:00",
+    "back_dep": "2027-01-17T05:40:00-06:00",
+    "back_arr": "2027-01-17T14:03:00-06:00",
+    "check_in": "2027-01-15",
+    "check_out": "2027-01-17",
+    "nights": 2
+   },
+   "airlines": "WS+AM+UA",
+   "flights_cad_2pax": 2183,
+   "price_pp": 1092,
+   "ladder": "above",
+   "lodging_cad": 183,
+   "total_cad": 2406,
+   "typical_cad": 2453,
+   "share": 0.9808,
+   "score": 47,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 50.7,
+   "hours_on_ground": 23.9,
+   "stops": [
+    1,
+    1
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 3.19,
+     "max": 45,
+     "input": "complete trip $2,406 for two, 98% of what this route normally costs (~$2,453)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 15.43,
+     "max": 20,
+     "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 5.0,
+     "max": 10,
+     "input": "one stop each way, 105-min layover (5) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 05:15"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 13.5,
+     "max": 15,
+     "input": "Mexico City, rank 9/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 9.5,
+     "max": 10,
+     "input": "January normals: highs 22 \u00b0C, rain on 3 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "montreal",
+   "city_name": "Montreal",
+   "airport": "YUL",
+   "window_id": "2027-02-12_fri-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-02-12T01:20:00-06:00",
+    "out_arr": "2027-02-12T11:25:00-05:00",
+    "back_dep": "2027-02-13T20:55:00-05:00",
+    "back_arr": "2027-02-14T00:50:00-06:00",
+    "check_in": "2027-02-12",
+    "check_out": "2027-02-13",
+    "nights": 1
+   },
+   "airlines": "AC",
+   "flights_cad_2pax": 1161,
+   "price_pp": 580,
+   "ladder": "good",
+   "lodging_cad": 150,
+   "total_cad": 1354,
+   "typical_cad": 1492,
+   "share": 0.9081,
+   "score": 45,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 31.7,
+   "hours_on_ground": 19.0,
+   "stops": [
+    1,
     0
    ],
    "breakdown": [
     {
      "key": "price",
      "label": "Price",
-     "points": -6.16,
+     "points": 15.31,
      "max": 45,
-     "input": "complete trip $1,416 for two, 118% of what this route normally costs (~$1,195)"
+     "input": "complete trip $1,354 for two, 91% of what this route normally costs (~$1,492)"
     },
     {
      "key": "time",
      "label": "Time there",
-     "points": 7.15,
+     "points": 12.26,
      "max": 20,
-     "input": "11 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+     "input": "19 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
     },
     {
      "key": "convenience",
      "label": "Convenience",
-     "points": 10.0,
+     "points": 2.0,
      "max": 10,
-     "input": "non-stop both ways (10) \u00b7 airport 25 min from downtown \u00b7 no car needed \u00b7 lands 19:25"
+     "input": "one stop, 225-min layover (2) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 11:25"
     },
     {
      "key": "city",
      "label": "City",
-     "points": 12.0,
+     "points": 13.5,
      "max": 15,
-     "input": "Vancouver, rank 8/10"
+     "input": "Montreal, rank 9/10"
     },
     {
      "key": "weather",
      "label": "Weather",
-     "points": 4.03,
+     "points": 1.77,
      "max": 10,
-     "input": "December normals: highs 7 \u00b0C, rain on 19 of 30 days"
+     "input": "February normals: highs \u22123 \u00b0C, rain on 13 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "portland",
+   "city_name": "Portland",
+   "airport": "PDX",
+   "window_id": "2027-01-15_fri-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-15T07:00:00-06:00",
+    "out_arr": "2027-01-15T09:24:00-08:00",
+    "back_dep": "2027-01-16T15:15:00-08:00",
+    "back_arr": "2027-01-16T21:28:00-06:00",
+    "check_in": "2027-01-15",
+    "check_out": "2027-01-16",
+    "nights": 1
+   },
+   "airlines": "AC",
+   "flights_cad_2pax": 1248,
+   "price_pp": 624,
+   "ladder": "typical",
+   "lodging_cad": 138,
+   "total_cad": 1402,
+   "typical_cad": 1463,
+   "share": 0.9585,
+   "score": 37,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 36.4,
+   "hours_on_ground": 15.4,
+   "stops": [
+    1,
+    1
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 6.92,
+     "max": 45,
+     "input": "complete trip $1,402 for two, 96% of what this route normally costs (~$1,463)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 9.9,
+     "max": 20,
+     "input": "15 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 5.0,
+     "max": 10,
+     "input": "one stop each way, 96-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 09:24"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 10.5,
+     "max": 15,
+     "input": "Portland, rank 7/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 4.87,
+     "max": 10,
+     "input": "January normals: highs 9 \u00b0C, rain on 18 of 30 days"
+    }
+   ]
+  },
+  {
+   "city": "los_angeles",
+   "city_name": "Los Angeles",
+   "airport": "BUR",
+   "window_id": "2027-01-29_fri-off",
+   "trip_class": "dayoff",
+   "dates": {
+    "out_dep": "2027-01-29T07:00:00-06:00",
+    "out_arr": "2027-01-29T12:57:00-08:00",
+    "back_dep": "2027-01-30T12:59:00-08:00",
+    "back_arr": "2027-01-30T22:53:00-06:00",
+    "check_in": "2027-01-29",
+    "check_out": "2027-01-30",
+    "nights": 1
+   },
+   "airlines": "UA",
+   "flights_cad_2pax": 1314,
+   "price_pp": 657,
+   "ladder": "above",
+   "lodging_cad": 284,
+   "total_cad": 1710,
+   "typical_cad": 1756,
+   "share": 0.9742,
+   "score": 30,
+   "candidate": false,
+   "pass": 1,
+   "final_score": null,
+   "candidate_id": null,
+   "history_pct": 56.8,
+   "hours_on_ground": 9.5,
+   "stops": [
+    1,
+    1
+   ],
+   "breakdown": [
+    {
+     "key": "price",
+     "label": "Price",
+     "points": 4.3,
+     "max": 45,
+     "input": "complete trip $1,710 for two, 97% of what this route normally costs (~$1,756)"
+    },
+    {
+     "key": "time",
+     "label": "Time there",
+     "points": 6.15,
+     "max": 20,
+     "input": "10 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+    },
+    {
+     "key": "convenience",
+     "label": "Convenience",
+     "points": 0.0,
+     "max": 10,
+     "input": "one stop each way, 160-min layover (2) \u00b7 airport 50 min from downtown (\u22122) \u00b7 no car needed \u00b7 lands 12:57"
+    },
+    {
+     "key": "city",
+     "label": "City",
+     "points": 10.5,
+     "max": 15,
+     "input": "Los Angeles, rank 7/10"
+    },
+    {
+     "key": "weather",
+     "label": "Weather",
+     "points": 9.0,
+     "max": 10,
+     "input": "January normals: highs 20 \u00b0C, rain on 6 of 30 days"
     }
    ]
   },
@@ -2961,31 +2529,31 @@
    "city": "denver",
    "city_name": "Denver",
    "airport": "DEN",
-   "window_id": "2026-12-25_weekend",
+   "window_id": "2026-12-18_weekend",
    "trip_class": "weekend",
    "dates": {
-    "out_dep": "2026-12-26T07:00:00-06:00",
-    "out_arr": "2026-12-26T08:40:00-07:00",
-    "back_dep": "2026-12-27T11:38:00-07:00",
-    "back_arr": "2026-12-27T15:21:00-06:00",
-    "check_in": "2026-12-26",
-    "check_out": "2026-12-27",
+    "out_dep": "2026-12-19T07:00:00-06:00",
+    "out_arr": "2026-12-19T08:40:00-07:00",
+    "back_dep": "2026-12-20T11:38:00-07:00",
+    "back_arr": "2026-12-20T15:21:00-06:00",
+    "check_in": "2026-12-19",
+    "check_out": "2026-12-20",
     "nights": 1
    },
    "airlines": "UA",
-   "flights_cad_2pax": 2307,
-   "price_pp": 1154,
+   "flights_cad_2pax": 2265,
+   "price_pp": 1132,
    "ladder": "above",
    "lodging_cad": 187,
-   "total_cad": 2550,
-   "typical_cad": 1994,
-   "share": 1.2789,
+   "total_cad": 2508,
+   "typical_cad": 1992,
+   "share": 1.2591,
    "score": 26,
    "candidate": false,
    "pass": 1,
    "final_score": null,
    "candidate_id": null,
-   "history_pct": 71.8,
+   "history_pct": 56.9,
    "hours_on_ground": 12.5,
    "stops": [
     0,
@@ -2995,9 +2563,9 @@
     {
      "key": "price",
      "label": "Price",
-     "points": -9.3,
+     "points": -8.64,
      "max": 45,
-     "input": "complete trip $2,550 for two, 128% of what this route normally costs (~$1,994)"
+     "input": "complete trip $2,508 for two, 126% of what this route normally costs (~$1,992)"
     },
     {
      "key": "time",
@@ -3030,34 +2598,34 @@
    ]
   },
   {
-   "city": "austin",
-   "city_name": "Austin",
-   "airport": "AUS",
-   "window_id": "2027-03-05_fri-off",
+   "city": "chicago",
+   "city_name": "Chicago",
+   "airport": "MDW",
+   "window_id": "2027-01-29_fri-off",
    "trip_class": "dayoff",
    "dates": {
-    "out_dep": "2027-03-05T08:00:00-06:00",
-    "out_arr": "2027-03-05T14:49:00-06:00",
-    "back_dep": "2027-03-06T15:38:00-06:00",
-    "back_arr": "2027-03-06T22:54:00-06:00",
-    "check_in": "2027-03-05",
-    "check_out": "2027-03-06",
+    "out_dep": "2027-01-29T01:25:00-06:00",
+    "out_arr": "2027-01-29T10:04:00-06:00",
+    "back_dep": "2027-01-30T10:51:00-06:00",
+    "back_arr": "2027-01-30T18:55:00-06:00",
+    "check_in": "2027-01-29",
+    "check_out": "2027-01-30",
     "nights": 1
    },
-   "airlines": "AA",
-   "flights_cad_2pax": 1749,
-   "price_pp": 874,
+   "airlines": "WS+DL",
+   "flights_cad_2pax": 2788,
+   "price_pp": 1394,
    "ladder": "above",
-   "lodging_cad": 195,
-   "total_cad": 2016,
-   "typical_cad": 1682,
-   "share": 1.1986,
-   "score": 24,
+   "lodging_cad": 130,
+   "total_cad": 2946,
+   "typical_cad": 1499,
+   "share": 1.9657,
+   "score": -4,
    "candidate": false,
    "pass": 1,
    "final_score": null,
    "candidate_id": null,
-   "history_pct": 77.5,
+   "history_pct": 90.5,
    "hours_on_ground": 10.3,
    "stops": [
     1,
@@ -3067,14 +2635,14 @@
     {
      "key": "price",
      "label": "Price",
-     "points": -6.62,
+     "points": -32.19,
      "max": 45,
-     "input": "complete trip $2,016 for two, 120% of what this route normally costs (~$1,682)"
+     "input": "complete trip $2,946 for two, 197% of what this route normally costs (~$1,499)"
     },
     {
      "key": "time",
      "label": "Time there",
-     "points": 6.66,
+     "points": 6.63,
      "max": 20,
      "input": "10 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
     },
@@ -3083,237 +2651,21 @@
      "label": "Convenience",
      "points": 5.0,
      "max": 10,
-     "input": "one stop each way, 113-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 14:49"
+     "input": "one stop each way, 134-min layover (5) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 10:04"
     },
     {
      "key": "city",
      "label": "City",
-     "points": 10.5,
+     "points": 13.5,
      "max": 15,
-     "input": "Austin, rank 7/10"
+     "input": "Chicago, rank 9/10"
     },
     {
      "key": "weather",
      "label": "Weather",
-     "points": 8.67,
+     "points": 2.97,
      "max": 10,
-     "input": "March normals: highs 24 \u00b0C, rain on 8 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "palm_springs",
-   "city_name": "Palm Springs",
-   "airport": "PSP",
-   "window_id": "2027-03-05_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-03-05T06:50:00-06:00",
-    "out_arr": "2027-03-05T11:21:00-08:00",
-    "back_dep": "2027-03-07T05:15:00-08:00",
-    "back_arr": "2027-03-07T15:21:00-06:00",
-    "check_in": "2027-03-05",
-    "check_out": "2027-03-07",
-    "nights": 2
-   },
-   "airlines": "AC+UA",
-   "flights_cad_2pax": 2385,
-   "price_pp": 1192,
-   "ladder": "above",
-   "lodging_cad": 909,
-   "total_cad": 3342,
-   "typical_cad": 2606,
-   "share": 1.2827,
-   "score": 22,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 95.4,
-   "hours_on_ground": 17.4,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": -9.42,
-     "max": 45,
-     "input": "complete trip $3,342 for two, 128% of what this route normally costs (~$2,606)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 11.23,
-     "max": 20,
-     "input": "17 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 2.0,
-     "max": 10,
-     "input": "one stop each way, 190-min layover (2) \u00b7 airport 10 min from downtown \u00b7 no car needed \u00b7 lands 11:21"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 9.0,
-     "max": 15,
-     "input": "Palm Springs, rank 6/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 9.67,
-     "max": 10,
-     "input": "March normals: highs 27 \u00b0C, rain on 2 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "new_york",
-   "city_name": "New York",
-   "airport": "EWR",
-   "window_id": "2027-03-05_fri-off",
-   "trip_class": "dayoff",
-   "dates": {
-    "out_dep": "2027-03-04T20:00:00-06:00",
-    "out_arr": "2027-03-05T07:26:00-05:00",
-    "back_dep": "2027-03-06T14:20:00-05:00",
-    "back_arr": "2027-03-07T00:02:00-06:00",
-    "check_in": "2027-03-05",
-    "check_out": "2027-03-06",
-    "nights": 1
-   },
-   "airlines": "WS+UA+AC",
-   "flights_cad_2pax": 2812,
-   "price_pp": 1406,
-   "ladder": "above",
-   "lodging_cad": 211,
-   "total_cad": 3115,
-   "typical_cad": 2228,
-   "share": 1.3981,
-   "score": 21,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 92.1,
-   "hours_on_ground": 16.4,
-   "stops": [
-    1,
-    1
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": -13.27,
-     "max": 45,
-     "input": "complete trip $3,115 for two, 140% of what this route normally costs (~$2,228)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 10.58,
-     "max": 20,
-     "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 2.0,
-     "max": 10,
-     "input": "one stop each way, 302-min layover (2) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 07:26"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 15.0,
-     "max": 15,
-     "input": "New York, rank 10/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 6.43,
-     "max": 10,
-     "input": "March normals: highs 10 \u00b0C, rain on 11 of 30 days"
-    }
-   ]
-  },
-  {
-   "city": "vancouver",
-   "city_name": "Vancouver",
-   "airport": "YVR",
-   "window_id": "2027-01-01_weekend",
-   "trip_class": "weekend",
-   "dates": {
-    "out_dep": "2027-01-01T21:05:00-06:00",
-    "out_arr": "2027-01-01T21:52:00-07:00",
-    "back_dep": "2027-01-02T23:10:00-07:00",
-    "back_arr": "2027-01-03T01:38:00-06:00",
-    "check_in": "2027-01-01",
-    "check_out": "2027-01-02",
-    "nights": 1
-   },
-   "airlines": "AC",
-   "flights_cad_2pax": 1111,
-   "price_pp": 556,
-   "ladder": "above",
-   "lodging_cad": 201,
-   "total_cad": 1352,
-   "typical_cad": 923,
-   "share": 1.466,
-   "score": 18,
-   "candidate": false,
-   "pass": 1,
-   "final_score": null,
-   "candidate_id": null,
-   "history_pct": 94.3,
-   "hours_on_ground": 10.8,
-   "stops": [
-    0,
-    0
-   ],
-   "breakdown": [
-    {
-     "key": "price",
-     "label": "Price",
-     "points": -15.53,
-     "max": 45,
-     "input": "complete trip $1,352 for two, 147% of what this route normally costs (~$923)"
-    },
-    {
-     "key": "time",
-     "label": "Time there",
-     "points": 6.97,
-     "max": 20,
-     "input": "11 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-    },
-    {
-     "key": "convenience",
-     "label": "Convenience",
-     "points": 10.0,
-     "max": 10,
-     "input": "non-stop both ways (10) \u00b7 airport 25 min from downtown \u00b7 no car needed \u00b7 lands 21:52"
-    },
-    {
-     "key": "city",
-     "label": "City",
-     "points": 12.0,
-     "max": 15,
-     "input": "Vancouver, rank 8/10"
-    },
-    {
-     "key": "weather",
-     "label": "Weather",
-     "points": 4.13,
-     "max": 10,
-     "input": "January normals: highs 7 \u00b0C, rain on 19 of 30 days"
+     "input": "January normals: highs \u22121 \u00b0C, rain on 11 of 30 days"
     }
    ]
   }
@@ -3326,7 +2678,7 @@
    "rank": 10,
    "ladder": {
     "exceptional": 708,
-    "good": 810,
+    "good": 806,
     "typical": 930
    },
    "confidence": "high",
@@ -3339,7 +2691,7 @@
    "rank": 9,
    "ladder": {
     "exceptional": 526,
-    "good": 588,
+    "good": 586,
     "typical": 646
    },
    "confidence": "high",
@@ -3379,7 +2731,7 @@
    "ladder": {
     "exceptional": 248,
     "good": 272,
-    "typical": 305
+    "typical": 306
    },
    "confidence": "high",
    "nonstop": "year-round"
@@ -3444,7 +2796,7 @@
    "ladder": {
     "exceptional": 692,
     "good": 788,
-    "typical": 843
+    "typical": 842
    },
    "confidence": "high",
    "nonstop": "year-round"
@@ -3456,8 +2808,8 @@
    "rank": 8,
    "ladder": {
     "exceptional": 562,
-    "good": 630,
-    "typical": 705
+    "good": 625,
+    "typical": 698
    },
    "confidence": "medium",
    "nonstop": "seasonal"
@@ -3483,7 +2835,7 @@
    "ladder": {
     "exceptional": 540,
     "good": 612,
-    "typical": 659
+    "typical": 658
    },
    "confidence": "medium",
    "nonstop": "seasonal"
@@ -3495,7 +2847,7 @@
    "rank": 7,
    "ladder": {
     "exceptional": 550,
-    "good": 604,
+    "good": 605,
     "typical": 675
    },
    "confidence": "medium",
@@ -3508,8 +2860,8 @@
    "rank": 6,
    "ladder": {
     "exceptional": 537,
-    "good": 612,
-    "typical": 678
+    "good": 611,
+    "typical": 675
    },
    "confidence": "low",
    "nonstop": "seasonal"
@@ -3520,8 +2872,8 @@
    "tier": 2,
    "rank": 9,
    "ladder": {
-    "exceptional": 940,
-    "good": 1025,
+    "exceptional": 942,
+    "good": 1024,
     "typical": 1053
    },
    "confidence": "low",
@@ -3535,7 +2887,7 @@
    "ladder": {
     "exceptional": 914,
     "good": 1016,
-    "typical": 1088
+    "typical": 1090
    },
    "confidence": "medium",
    "nonstop": "year-round"
@@ -3581,11 +2933,15 @@
   }
  ],
  "hits": [],
- "candidates": [],
+ "candidates": [
+  "2026-11-30_seattle_2027-01-29_fri-off",
+  "2026-11-30_seattle_2027-01-30_mon-off",
+  "2026-11-30_toronto_2027-01-30_mon-off"
+ ],
  "health": {
-  "queries_planned": 606,
-  "queries_answered": 605,
-  "queries_attempted": 623,
+  "queries_planned": 612,
+  "queries_answered": 611,
+  "queries_attempted": 627,
   "budget_max": 900,
   "coverage_pct": 99.8,
   "cache_hits": 0,
@@ -3593,9 +2949,9 @@
   "fetch_error_count": 1,
   "fetch_errors": [
    {
-    "route": "BOS-YYC",
-    "day": "2027-03-22",
-    "error": "IndexError: list index out of range"
+    "route": "YYC-PSP",
+    "day": "2027-01-29",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    }
   ],
   "blocked": false,
@@ -3609,15 +2965,15 @@
    "washington_dc"
   ],
   "windows": 26,
-  "city_windows_with_trips": 29,
-  "history_rows": 41,
-  "candidates": 0,
-  "pass2_checks": 0,
-  "serpapi_lookups": 0,
-  "serpapi_used_this_month": 57,
+  "city_windows_with_trips": 23,
+  "history_rows": 34,
+  "candidates": 4,
+  "pass2_checks": 3,
+  "serpapi_lookups": 6,
+  "serpapi_used_this_month": 63,
   "serpapi_cap": 200,
   "host": "github-actions",
-  "duration_s": 3837
+  "duration_s": 3833
  },
  "classes": {
   "dayoff": {
