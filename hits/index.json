@@ -6,16 +6,16 @@
   "window_id": "2027-01-30_mon-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-11-30",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 81,
   "score_p2": 80,
-  "events_pts": null,
-  "final_score": null,
-  "score": 80,
+  "events_pts": 7.8,
+  "final_score": 88,
+  "score": 88,
   "hit_threshold": 80,
   "flights_cad_2pax": 728,
   "price_pp": 364,
@@ -23,9 +23,9 @@
   "total_cad": 941,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-11-30T11:22:05+00:00",
-  "path_json": "hits/candidates/2026-11-30_toronto_2027-01-30_mon-off.json",
-  "path_md": "hits/candidates/2026-11-30_toronto_2027-01-30_mon-off.md",
+  "created": "2026-11-30T14:40:57+00:00",
+  "path_json": "hits/dry-run/2026-11-30_toronto_2027-01-30_mon-off.json",
+  "path_md": "hits/dry-run/2026-11-30_toronto_2027-01-30_mon-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -68,78 +68,13 @@
     "points": null,
     "max": null,
     "input": "Novotel Toronto Centre, hotel, $161 a night all-in, total $161"
-   }
-  ]
- },
- {
-  "id": "2026-11-30_seattle_2027-01-30_mon-off",
-  "city": "seattle",
-  "city_name": "Seattle",
-  "window_id": "2027-01-30_mon-off",
-  "trip_class": "dayoff",
-  "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
-  "scan_date": "2026-11-30",
-  "pass": 2,
-  "score_p1": 84,
-  "score_p2": 84,
-  "events_pts": null,
-  "final_score": null,
-  "score": 84,
-  "hit_threshold": 80,
-  "flights_cad_2pax": 775,
-  "price_pp": 388,
-  "ladder": "exceptional",
-  "total_cad": 950.6,
-  "lodging_source": "hotel",
-  "drop_reason": null,
-  "created": "2026-11-30T11:22:02+00:00",
-  "path_json": "hits/candidates/2026-11-30_seattle_2027-01-30_mon-off.json",
-  "path_md": "hits/candidates/2026-11-30_seattle_2027-01-30_mon-off.md",
-  "breakdown": [
-   {
-    "key": "price",
-    "label": "Price",
-    "points": 45.0,
-    "max": 45,
-    "input": "complete trip $951 for two, 62% of what this route normally costs (~$1,527)"
    },
    {
-    "key": "time",
-    "label": "Time there",
-    "points": 11.94,
-    "max": 20,
-    "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-   },
-   {
-    "key": "convenience",
-    "label": "Convenience",
-    "points": 10.0,
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 7.8,
     "max": 10,
-    "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:52 \u00b7 central room"
-   },
-   {
-    "key": "city",
-    "label": "City",
-    "points": 12.0,
-    "max": 15,
-    "input": "Seattle, rank 8/10"
-   },
-   {
-    "key": "weather",
-    "label": "Weather",
-    "points": 5.13,
-    "max": 10,
-    "input": "January/February normals: highs 8\u201310 \u00b0C, rain on 17 of 30 days"
-   },
-   {
-    "key": "lodging",
-    "label": "Lodging",
-    "points": null,
-    "max": null,
-    "input": "Crowne Plaza Seattle-Downtown by IHG, hotel, $160 a night all-in, total $160"
+    "input": "+7.8: AGO: Dawoud Bey, Material Histories, Living Landscapes (+3), AGO: Sunday Best: The Power & The Glory of Black Style (+2.4), DesignTO Festival, closing weekend (+1.2), Winterlicious opening weekend (+0.72), Bang On A Can All-Stars: Reich and Glass at 90, Koerner Hall (+0.48)"
    }
   ]
  },
@@ -150,16 +85,16 @@
   "window_id": "2027-01-29_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-11-30",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 84,
   "score_p2": 84,
-  "events_pts": null,
-  "final_score": null,
-  "score": 84,
+  "events_pts": 6.2,
+  "final_score": 90,
+  "score": 90,
   "hit_threshold": 80,
   "flights_cad_2pax": 772,
   "price_pp": 386,
@@ -167,9 +102,9 @@
   "total_cad": 937.8,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-11-30T11:22:00+00:00",
-  "path_json": "hits/candidates/2026-11-30_seattle_2027-01-29_fri-off.json",
-  "path_md": "hits/candidates/2026-11-30_seattle_2027-01-29_fri-off.md",
+  "created": "2026-11-30T14:40:56+00:00",
+  "path_json": "hits/dry-run/2026-11-30_seattle_2027-01-29_fri-off.json",
+  "path_md": "hits/dry-run/2026-11-30_seattle_2027-01-29_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -212,6 +147,92 @@
     "points": null,
     "max": null,
     "input": "citizenM Seattle South Lake, hotel, $150 a night all-in, total $150 (Google: 23% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 6.2,
+    "max": 10,
+    "input": "+6.2: Pike Place Market (+3), Karon Davis: That's Entertainment, Seattle Art Museum (+1.8), Ai Weiwei: Circle of Animals/Zodiac Heads, Olympic Sculpture Park (+1.4)"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-30_seattle_2027-01-30_mon-off",
+  "city": "seattle",
+  "city_name": "Seattle",
+  "window_id": "2027-01-30_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
+  "scan_date": "2026-11-30",
+  "pass": 3,
+  "score_p1": 84,
+  "score_p2": 84,
+  "events_pts": 6.2,
+  "final_score": 90,
+  "score": 90,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 775,
+  "price_pp": 388,
+  "ladder": "exceptional",
+  "total_cad": 950.6,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-11-30T14:40:56+00:00",
+  "path_json": "hits/dry-run/2026-11-30_seattle_2027-01-30_mon-off.json",
+  "path_md": "hits/dry-run/2026-11-30_seattle_2027-01-30_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $951 for two, 62% of what this route normally costs (~$1,527)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 11.94,
+    "max": 20,
+    "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:52 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Seattle, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 5.13,
+    "max": 10,
+    "input": "January/February normals: highs 8\u201310 \u00b0C, rain on 17 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Crowne Plaza Seattle-Downtown by IHG, hotel, $160 a night all-in, total $160"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 6.2,
+    "max": 10,
+    "input": "+6.2: Pike Place Market (+3), Karon Davis: That's Entertainment, Seattle Art Museum (+1.8), Ai Weiwei: Circle of Animals/Zodiac Heads, Olympic Sculpture Park (+1.4)"
    }
   ]
  },

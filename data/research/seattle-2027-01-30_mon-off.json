@@ -1,0 +1,42 @@
+{
+ "city": "seattle",
+ "window_id": "2027-01-30_mon-off",
+ "researched": "2026-11-30",
+ "items": [
+  {
+   "name": "Karon Davis: That's Entertainment, Seattle Art Museum",
+   "url": "https://www.seattleartmuseum.org/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 45,
+   "famous": false,
+   "reason": "Solo show by the LA artist on Black life and performance, on at SAM downtown 5 Nov 2026 to 4 Jul 2027; adult ticket about US$32, estimated $45."
+  },
+  {
+   "name": "Pike Place Market",
+   "url": "https://www.pikeplacemarket.org/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 0,
+   "famous": true,
+   "reason": "Seattle's century-old public market, a few minutes' walk from the downtown and Belltown stays; free to wander."
+  },
+  {
+   "name": "Ai Weiwei: Circle of Animals/Zodiac Heads, Olympic Sculpture Park",
+   "url": "https://www.seattleartmuseum.org/",
+   "uniqueness": 2,
+   "fit": 0.7,
+   "price_cad": 0,
+   "famous": true,
+   "reason": "Ai Weiwei's twelve bronze zodiac heads outdoors on the waterfront, free, listed to run through 2027."
+  }
+ ],
+ "negatives": [
+  "Wet winter: January highs around 8 C with rain on about 18 of 31 days.",
+  "No hip-hop, R&B, jazz or Afrobeats show found for 29 to 31 Jan 2027 yet; Neumos, Crocodile, Neptune and Jazz Alley calendars are not posted that far ahead.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}
