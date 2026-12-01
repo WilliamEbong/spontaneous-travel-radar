@@ -1,0 +1,567 @@
+{
+ "id": "2026-12-01_new_york_2027-02-05_fri-off",
+ "scan_date": "2026-12-01",
+ "created": "2026-12-01T14:41:32+00:00",
+ "mode": "dry-run",
+ "stage": "hit",
+ "status": "done",
+ "drop_reason": null,
+ "is_hit": true,
+ "city": "new_york",
+ "city_name": "New York",
+ "window_id": "2027-02-05_fri-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-02-05",
+  "check_out": "2027-02-06",
+  "nights": 1
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "EWR",
+   "dep": "2027-02-05T07:45:00-06:00",
+   "arr": "2027-02-05T13:26:00-05:00",
+   "airlines": [
+    "AC"
+   ],
+   "flight_numbers": [
+    "AC 584"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 281,
+   "price_cad_2pax": 646
+  },
+  "back": {
+   "from": "EWR",
+   "to": "YYC",
+   "dep": "2027-02-06T16:00:00-05:00",
+   "arr": "2027-02-06T20:17:00-06:00",
+   "airlines": [
+    "AC"
+   ],
+   "flight_numbers": [
+    "AC 585"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 317,
+   "price_cad_2pax": 640
+  },
+  "cad_2pax": 1286,
+  "price_pp": 643
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 708,
+  "good": 806,
+  "typical": 930,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 2228.08,
+ "transfers_cad": 92,
+ "conv_pts": 10,
+ "hours_on_ground": 12.1,
+ "airport_to_core_min": 45,
+ "weather": {
+  "score": 5.2,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 12.1,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   0
+  ],
+  "layover_min": 0,
+  "airport_to_core_min": 45,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "non-stop both ways (10)",
+   "airport 45 min from downtown",
+   "no car needed",
+   "lands 13:26"
+  ],
+  "city_name": "New York",
+  "rank": 10,
+  "nights": 1,
+  "weather": {
+   "score": 5.166666666666668,
+   "source": "normals",
+   "highs": [
+    5.5,
+    5.5,
+    5.5
+   ],
+   "precip": [
+    33.33333333333333,
+    33.33333333333333,
+    33.33333333333333
+   ],
+   "months": [
+    "February"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 708,
+   "good": 806,
+   "typical": 930
+  }
+ },
+ "pass1": {
+  "score": 81,
+  "components": {
+   "price": 43.24,
+   "time": 7.78,
+   "convenience": 10.0,
+   "city": 15.0,
+   "weather": 5.17
+  },
+  "lodging_cad": 211.12,
+  "lodging_source": "estimate",
+  "total_cad": 1589.12,
+  "share": 0.7132,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.24,
+    "max": 45,
+    "input": "complete trip $1,589 for two, 71% of what this route normally costs (~$2,228)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 7.78,
+    "max": 20,
+    "input": "12 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 13:26"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 15.0,
+    "max": 15,
+    "input": "New York, rank 10/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 5.17,
+    "max": 10,
+    "input": "February normals: highs 6 \u00b0C, rain on 10 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "INNSiDE by Meli\u00e1 New York NOMAD",
+    "link": "https://www.melia.com/en/hotels/united-states/new-york/innside-new-york-nomad?utm_campaign=google&utm_content=5967&utm_medium=organic&utm_source=directories",
+    "total": 170.0,
+    "currency": "USD",
+    "total_cad": 238.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 145,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.1,
+    "fringe": false,
+    "deal": "19% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 80,
+    "trip_total_cad": 1616.0
+   },
+   {
+    "kind": "rental",
+    "name": "Radio City Apartments",
+    "link": "",
+    "total": 183.0,
+    "currency": "USD",
+    "total_cad": 256.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 156,
+    "rating": 4.5,
+    "stars": null,
+    "km": 2.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Sleeps 2, 1 bedroom",
+    "trip_score": 78,
+    "trip_total_cad": 1634.2
+   },
+   {
+    "kind": "hotel",
+    "name": "Pestana CR7 Times Square",
+    "link": "https://www.pestana.com/en/hotel/pestana-cr7-times-square?utm_source=google-my-business&utm_medium=organicsearch&utm_campaign=pestana-cr7-times-square-partoo",
+    "total": 186.0,
+    "currency": "USD",
+    "total_cad": 260.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 159,
+    "rating": 4.6,
+    "stars": 4,
+    "km": 2.3,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 78,
+    "trip_total_cad": 1638.4
+   },
+   {
+    "kind": "hotel",
+    "name": "voco Times Square - Broadway by IHG",
+    "link": "https://www.ihg.com/voco/hotels/us/en/new-york/nycxv/hoteldetail?cm_mmc=GoogleMaps-_-VX-_-US-_-NYCXV",
+    "total": 192.0,
+    "currency": "USD",
+    "total_cad": 268.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 164,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 2.7,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 78,
+    "trip_total_cad": 1646.8
+   },
+   {
+    "kind": "hotel",
+    "name": "The Renwick Hotel",
+    "link": "https://therenwick.com/",
+    "total": 203.0,
+    "currency": "USD",
+    "total_cad": 284.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 174,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 2.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 77,
+    "trip_total_cad": 1662.2
+   },
+   {
+    "kind": "hotel",
+    "name": "Blue Angel Hotel NYC, an Ascend Collection Hotel",
+    "link": "https://www.choicehotels.com/new-york/new-york/ascend-hotels/ny842?mc=llgoxxpx",
+    "total": 179.0,
+    "currency": "USD",
+    "total_cad": 250.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 156,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 3.2,
+    "fringe": true,
+    "deal": "17% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 76,
+    "trip_total_cad": 1628.6
+   },
+   {
+    "kind": "rental",
+    "name": "Radio City Apartments - Queen Studio",
+    "link": "https://www.bluepillow.com/search/594393ca7c00cb0e643a60d3?dest=bkng&cat=Apartment&p_id=589e00cc7c00cb10c8daf9e1&language=en",
+    "total": 215.0,
+    "currency": "USD",
+    "total_cad": 301.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 215,
+    "rating": 5.0,
+    "stars": null,
+    "km": 2.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 5",
+    "trip_score": 76,
+    "trip_total_cad": 1679.0
+   },
+   {
+    "kind": "rental",
+    "name": "Beautiful Studio with Patio in Midtown NYC! 202",
+    "link": "",
+    "total": 223.0,
+    "currency": "USD",
+    "total_cad": 312.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 222,
+    "rating": 4.4,
+    "stars": null,
+    "km": 2.4,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 4",
+    "trip_score": 75,
+    "trip_total_cad": 1690.2
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 41.63,
+   "time": 7.78,
+   "convenience": 10.0,
+   "city": 15.0,
+   "weather": 5.17
+  },
+  "score": 80,
+  "total_cad": 1616.0,
+  "share": 0.7253,
+  "lodging_cad": 238.0,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 41.63,
+    "max": 45,
+    "input": "complete trip $1,616 for two, 73% of what this route normally costs (~$2,228)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 7.78,
+    "max": 20,
+    "input": "12 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 13:26 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 15.0,
+    "max": 15,
+    "input": "New York, rank 10/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 5.17,
+    "max": 10,
+    "input": "February normals: highs 6 \u00b0C, rain on 10 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "INNSiDE by Meli\u00e1 New York NOMAD, hotel, $238 a night all-in, total $238 (Google: 19% less than usual)"
+   }
+  ]
+ },
+ "pass3": {
+  "events_pts": 5.6,
+  "items": [
+   {
+    "name": "Dreams of This Future: The Collection of Peggy Cooper Cafritz, Studio Museum in Harlem",
+    "url": "https://www.studiomuseum.org/exhibitions/dreams-of-this-future-the-collection-of-peggy-cooper-cafritz",
+    "uniqueness": 3,
+    "fit": 1,
+    "price_cad": 20,
+    "famous": true,
+    "reason": "Major collection of Black contemporary art at the new Studio Museum building, on through 28 Feb 2027, during Black History Month; price estimated.",
+    "affordability": 0.8,
+    "points": 2.4
+   },
+   {
+    "name": "Geometries, Studio Museum in Harlem",
+    "url": "https://www.studiomuseum.org/exhibitions/geometries",
+    "uniqueness": 2,
+    "fit": 0.8,
+    "price_cad": 0,
+    "famous": false,
+    "reason": "Show in the same visit, closing 7 Feb 2027, so the trip catches its last weekend; included with museum entry.",
+    "affordability": 1.0,
+    "points": 1.6
+   },
+   {
+    "name": "Kapwani Kiwanga: BLEED, Studio Museum in Harlem",
+    "url": "https://www.studiomuseum.org/",
+    "uniqueness": 2,
+    "fit": 0.8,
+    "price_cad": 0,
+    "famous": false,
+    "reason": "Site-specific commission on view to 1 Apr 2027; included with museum entry.",
+    "affordability": 1.0,
+    "points": 1.6
+   }
+  ],
+  "negatives": [
+   "Cold: February highs around 6 C.",
+   "Short stay: 12 h awake there, back Saturday 16:00 from Newark, so Saturday-evening programmes (Brooklyn Museum First Saturday, 6 Feb) are out of reach.",
+   "No jazz or hip-hop lineup posted yet for 5 Feb 2027 (Village Vanguard, Smalls calendars not that far ahead).",
+   "Airbnb could not be checked from this session."
+  ],
+  "airbnb": {
+   "hint": "Airbnb not reachable"
+  },
+  "airbnb_used": false,
+  "research": "data/research/new_york-2027-02-05_fri-off.json",
+  "researched": "2026-12-01",
+  "components": {
+   "price": 41.63,
+   "time": 7.78,
+   "convenience": 10.0,
+   "city": 15.0,
+   "weather": 5.17
+  },
+  "score": 80,
+  "total_cad": 1616.0,
+  "share": 0.7253,
+  "lodging_cad": 238.0,
+  "lodging_source": "hotel",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 41.63,
+    "max": 45,
+    "input": "complete trip $1,616 for two, 73% of what this route normally costs (~$2,228)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 7.78,
+    "max": 20,
+    "input": "12 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 13:26 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 15.0,
+    "max": 15,
+    "input": "New York, rank 10/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 5.17,
+    "max": 10,
+    "input": "February normals: highs 6 \u00b0C, rain on 10 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "INNSiDE by Meli\u00e1 New York NOMAD, hotel, $238 a night all-in, total $238 (Google: 19% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 5.6,
+    "max": 10,
+    "input": "+5.6: Dreams of This Future: The Collection of Peggy Cooper Cafritz, Studio Museum in Harlem (+2.4), Geometries, Studio Museum in Harlem (+1.6), Kapwani Kiwanga: BLEED, Studio Museum in Harlem (+1.6)"
+   }
+  ]
+ },
+ "final_score": 86,
+ "score": 86,
+ "total_cad": 1616.0,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 41.63,
+   "max": 45,
+   "input": "complete trip $1,616 for two, 73% of what this route normally costs (~$2,228)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 7.78,
+   "max": 20,
+   "input": "12 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 10.0,
+   "max": 10,
+   "input": "non-stop both ways (10) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 13:26 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 15.0,
+   "max": 15,
+   "input": "New York, rank 10/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 5.17,
+   "max": 10,
+   "input": "February normals: highs 6 \u00b0C, rain on 10 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "INNSiDE by Meli\u00e1 New York NOMAD, hotel, $238 a night all-in, total $238 (Google: 19% less than usual)"
+  },
+  {
+   "key": "whats_on",
+   "label": "What's on",
+   "points": 5.6,
+   "max": 10,
+   "input": "+5.6: Dreams of This Future: The Collection of Peggy Cooper Cafritz, Studio Museum in Harlem (+2.4), Geometries, Studio Museum in Harlem (+1.6), Kapwani Kiwanga: BLEED, Studio Museum in Harlem (+1.6)"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20EWR%20from%20YYC%20on%202027-02-05%20through%202027-02-06",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Midtown%20Manhattan%2C%20New%20York%202027-02-05%20to%202027-02-06",
+  "airbnb": "https://www.airbnb.ca/s/Midtown%20Manhattan%2C%20New%20York/homes?checkin=2027-02-05&checkout=2027-02-06&adults=2"
+ }
+}

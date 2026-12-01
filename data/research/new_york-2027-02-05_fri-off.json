@@ -1,0 +1,43 @@
+{
+ "city": "new_york",
+ "window_id": "2027-02-05_fri-off",
+ "researched": "2026-12-01",
+ "items": [
+  {
+   "name": "Dreams of This Future: The Collection of Peggy Cooper Cafritz, Studio Museum in Harlem",
+   "url": "https://www.studiomuseum.org/exhibitions/dreams-of-this-future-the-collection-of-peggy-cooper-cafritz",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 20,
+   "famous": true,
+   "reason": "Major collection of Black contemporary art at the new Studio Museum building, on through 28 Feb 2027, during Black History Month; price estimated."
+  },
+  {
+   "name": "Geometries, Studio Museum in Harlem",
+   "url": "https://www.studiomuseum.org/exhibitions/geometries",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Show in the same visit, closing 7 Feb 2027, so the trip catches its last weekend; included with museum entry."
+  },
+  {
+   "name": "Kapwani Kiwanga: BLEED, Studio Museum in Harlem",
+   "url": "https://www.studiomuseum.org/",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Site-specific commission on view to 1 Apr 2027; included with museum entry."
+  }
+ ],
+ "negatives": [
+  "Cold: February highs around 6 C.",
+  "Short stay: 12 h awake there, back Saturday 16:00 from Newark, so Saturday-evening programmes (Brooklyn Museum First Saturday, 6 Feb) are out of reach.",
+  "No jazz or hip-hop lineup posted yet for 5 Feb 2027 (Village Vanguard, Smalls calendars not that far ahead).",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}

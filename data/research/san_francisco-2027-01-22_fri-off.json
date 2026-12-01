@@ -1,0 +1,62 @@
+{
+ "city": "san_francisco",
+ "window_id": "2027-01-22_fri-off",
+ "researched": "2026-12-01",
+ "items": [
+  {
+   "name": "Ferry Plaza Farmers Market, Ferry Building",
+   "url": "https://www.ferrybuildingmarketplace.com/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 0,
+   "famous": true,
+   "reason": "The city's landmark Saturday farmers market on the waterfront, free to browse (Sat 23 Jan).",
+   "date": "2027-01-23"
+  },
+  {
+   "name": "Treasures of the Pharaohs, de Young Museum",
+   "url": "https://www.famsf.org/whats-on",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 45,
+   "famous": true,
+   "reason": "Egyptian objects across 3,000 years, on to 31 Jan 2027, so the trip catches its last weeks; ticket estimated."
+  },
+  {
+   "name": "Rose B. Simpson: LEXICON, de Young Museum",
+   "url": "https://www.famsf.org/whats-on",
+   "uniqueness": 2,
+   "fit": 0.6,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Two customised lowriders in the de Young's free courtyard, through 7 Feb 2027."
+  },
+  {
+   "name": "Feel the Beat: Dance in Photographs, SFMOMA",
+   "url": "https://www.sfmoma.org/exhibitions-events",
+   "uniqueness": 2,
+   "fit": 0.7,
+   "price_cad": 42,
+   "famous": true,
+   "reason": "Photography of dance and movement, listed to at least 31 Jan 2027; admission about US$30."
+  },
+  {
+   "name": "SF Sketchfest: Paul F. Tompkins Varietopia, August Hall",
+   "url": "https://san-francisco.events/tickets/sf-sketchfest-paul-f-tompkins-varietopia-san-francisco-august-hall-friday-january-22-2027-7-00-pm/",
+   "uniqueness": 2,
+   "fit": 0.3,
+   "price_cad": 56,
+   "famous": false,
+   "reason": "Local comedy festival (about 16 Jan to 2 Feb 2027), this show Fri 22 Jan 19:00; comedy is outside William's main interests; price estimated.",
+   "date": "2027-01-22"
+  }
+ ],
+ "negatives": [
+  "One stop each way on Delta, and the flight home leaves SFO at 05:45 Sunday.",
+  "No hip-hop, R&B or jazz show found for 22 to 24 Jan 2027; Fillmore has a Saturday show with no artist named yet.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}

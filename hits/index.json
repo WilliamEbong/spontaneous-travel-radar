@@ -1,93 +1,21 @@
 [
  {
-  "id": "2026-12-01_san_francisco_2027-01-22_fri-off",
-  "city": "san_francisco",
-  "city_name": "San Francisco",
-  "window_id": "2027-01-22_fri-off",
-  "trip_class": "dayoff",
-  "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
-  "scan_date": "2026-12-01",
-  "pass": 2,
-  "score_p1": 79,
-  "score_p2": 76,
-  "events_pts": null,
-  "final_score": null,
-  "score": 76,
-  "hit_threshold": 80,
-  "flights_cad_2pax": 771,
-  "price_pp": 386,
-  "ladder": "exceptional",
-  "total_cad": 1325.2,
-  "lodging_source": "hotel",
-  "drop_reason": null,
-  "created": "2026-12-01T11:24:00+00:00",
-  "path_json": "hits/candidates/2026-12-01_san_francisco_2027-01-22_fri-off.json",
-  "path_md": "hits/candidates/2026-12-01_san_francisco_2027-01-22_fri-off.md",
-  "breakdown": [
-   {
-    "key": "price",
-    "label": "Price",
-    "points": 39.79,
-    "max": 45,
-    "input": "complete trip $1,325 for two, 74% of what this route normally costs (~$1,793)"
-   },
-   {
-    "key": "time",
-    "label": "Time there",
-    "points": 10.9,
-    "max": 20,
-    "input": "17 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-   },
-   {
-    "key": "convenience",
-    "label": "Convenience",
-    "points": 5.0,
-    "max": 10,
-    "input": "one stop each way, 140-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 12:21 \u00b7 central room"
-   },
-   {
-    "key": "city",
-    "label": "City",
-    "points": 12.0,
-    "max": 15,
-    "input": "San Francisco, rank 8/10"
-   },
-   {
-    "key": "weather",
-    "label": "Weather",
-    "points": 7.93,
-    "max": 10,
-    "input": "January normals: highs 14 \u00b0C, rain on 11 of 30 days"
-   },
-   {
-    "key": "lodging",
-    "label": "Lodging",
-    "points": null,
-    "max": null,
-    "input": "Hotel Emblem San Francisco, hotel, $247 a night all-in, total $494"
-   }
-  ]
- },
- {
   "id": "2026-12-01_new_york_2027-02-05_fri-off",
   "city": "new_york",
   "city_name": "New York",
   "window_id": "2027-02-05_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-01",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 81,
   "score_p2": 80,
-  "events_pts": null,
-  "final_score": null,
-  "score": 80,
+  "events_pts": 5.6,
+  "final_score": 86,
+  "score": 86,
   "hit_threshold": 80,
   "flights_cad_2pax": 1286,
   "price_pp": 643,
@@ -95,9 +23,9 @@
   "total_cad": 1616.0,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-01T11:23:55+00:00",
-  "path_json": "hits/candidates/2026-12-01_new_york_2027-02-05_fri-off.json",
-  "path_md": "hits/candidates/2026-12-01_new_york_2027-02-05_fri-off.md",
+  "created": "2026-12-01T14:41:32+00:00",
+  "path_json": "hits/dry-run/2026-12-01_new_york_2027-02-05_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-01_new_york_2027-02-05_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -140,6 +68,92 @@
     "points": null,
     "max": null,
     "input": "INNSiDE by Meli\u00e1 New York NOMAD, hotel, $238 a night all-in, total $238 (Google: 19% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 5.6,
+    "max": 10,
+    "input": "+5.6: Dreams of This Future: The Collection of Peggy Cooper Cafritz, Studio Museum in Harlem (+2.4), Geometries, Studio Museum in Harlem (+1.6), Kapwani Kiwanga: BLEED, Studio Museum in Harlem (+1.6)"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01_san_francisco_2027-01-22_fri-off",
+  "city": "san_francisco",
+  "city_name": "San Francisco",
+  "window_id": "2027-01-22_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
+  "scan_date": "2026-12-01",
+  "pass": 3,
+  "score_p1": 79,
+  "score_p2": 76,
+  "events_pts": 6.4,
+  "final_score": 82,
+  "score": 82,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 771,
+  "price_pp": 386,
+  "ladder": "exceptional",
+  "total_cad": 1325.2,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-01T14:41:32+00:00",
+  "path_json": "hits/dry-run/2026-12-01_san_francisco_2027-01-22_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-01_san_francisco_2027-01-22_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 39.79,
+    "max": 45,
+    "input": "complete trip $1,325 for two, 74% of what this route normally costs (~$1,793)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.9,
+    "max": 20,
+    "input": "17 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 140-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 12:21 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 7.93,
+    "max": 10,
+    "input": "January normals: highs 14 \u00b0C, rain on 11 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Hotel Emblem San Francisco, hotel, $247 a night all-in, total $494"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 6.4,
+    "max": 10,
+    "input": "+6.4: Ferry Plaza Farmers Market, Ferry Building (+3), Rose B. Simpson: LEXICON, de Young Museum (+1.2), Treasures of the Pharaohs, de Young Museum (+0.96), Feel the Beat: Dance in Photographs, SFMOMA (+0.84), SF Sketchfest: Paul F. Tompkins Varietopia, August Hall (+0.36)"
    }
   ]
  },
@@ -150,16 +164,16 @@
   "window_id": "2027-02-26_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-01",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 85,
   "score_p2": 85,
-  "events_pts": null,
-  "final_score": null,
-  "score": 85,
+  "events_pts": 8.6,
+  "final_score": 94,
+  "score": 94,
   "hit_threshold": 80,
   "flights_cad_2pax": 833,
   "price_pp": 416,
@@ -167,9 +181,9 @@
   "total_cad": 986.2,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-01T11:23:51+00:00",
-  "path_json": "hits/candidates/2026-12-01_seattle_2027-02-26_fri-off.json",
-  "path_md": "hits/candidates/2026-12-01_seattle_2027-02-26_fri-off.md",
+  "created": "2026-12-01T14:41:32+00:00",
+  "path_json": "hits/dry-run/2026-12-01_seattle_2027-02-26_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-01_seattle_2027-02-26_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -212,6 +226,13 @@
     "points": null,
     "max": null,
     "input": "citizenM Seattle South Lake, hotel, $137 a night all-in, total $137 (Google: 18% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 8.6,
+    "max": 10,
+    "input": "+8.6: Pike Place Market (+3), Making a Way: Jacob Lawrence, Northwest African American Museum (+2.4), Karon Davis: That's Entertainment, Seattle Art Museum (+1.8), Ai Weiwei: Circle of Animals/Zodiac Heads, Olympic Sculpture Park (+1.4)"
    }
   ]
  },
