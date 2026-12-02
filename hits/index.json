@@ -1,5 +1,221 @@
 [
  {
+  "id": "2026-12-02_nashville_2027-01-23_mon-off",
+  "city": "nashville",
+  "city_name": "Nashville",
+  "window_id": "2027-01-23_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-02",
+  "pass": 2,
+  "score_p1": 71,
+  "score_p2": 73,
+  "events_pts": null,
+  "final_score": null,
+  "score": 73,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 953,
+  "price_pp": 476,
+  "ladder": "exceptional",
+  "total_cad": 1300.8,
+  "lodging_source": "rental",
+  "drop_reason": null,
+  "created": "2026-12-02T09:03:30+00:00",
+  "path_json": "hits/candidates/2026-12-02_nashville_2027-01-23_mon-off.json",
+  "path_md": "hits/candidates/2026-12-02_nashville_2027-01-23_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.39,
+    "max": 45,
+    "input": "complete trip $1,301 for two, 71% of what this route normally costs (~$1,827)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.53,
+    "max": 20,
+    "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 2.0,
+    "max": 10,
+    "input": "one stop each way, 82-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 13:19 \u00b7 room on the fringe (\u22123)"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Nashville, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.17,
+    "max": 10,
+    "input": "January normals: highs 9 \u00b0C, rain on 11 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "The Iris Motel - Queen Room, rental, $138 a night all-in, total $276"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02_denver_2027-02-26_fri-off",
+  "city": "denver",
+  "city_name": "Denver",
+  "window_id": "2027-02-26_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-02",
+  "pass": 2,
+  "score_p1": 74,
+  "score_p2": 74,
+  "events_pts": null,
+  "final_score": null,
+  "score": 74,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 1129,
+  "price_pp": 564,
+  "ladder": "exceptional",
+  "total_cad": 1358.6,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-02T09:03:27+00:00",
+  "path_json": "hits/candidates/2026-12-02_denver_2027-02-26_fri-off.json",
+  "path_md": "hits/candidates/2026-12-02_denver_2027-02-26_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,359 for two, 69% of what this route normally costs (~$1,972)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 7.03,
+    "max": 20,
+    "input": "11 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 63-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 13:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Denver, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.87,
+    "max": 10,
+    "input": "February normals: highs 8 \u00b0C, rain on 5 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "AC Hotel Denver Downtown, hotel, $174 a night all-in, total $174 (Google: 32% less than usual)"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02_san_francisco_2027-01-29_fri-off",
+  "city": "san_francisco",
+  "city_name": "San Francisco",
+  "window_id": "2027-01-29_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-02",
+  "pass": 2,
+  "score_p1": 77,
+  "score_p2": 77,
+  "events_pts": null,
+  "final_score": null,
+  "score": 77,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 720,
+  "price_pp": 360,
+  "ladder": "exceptional",
+  "total_cad": 998.4,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-02T09:03:20+00:00",
+  "path_json": "hits/candidates/2026-12-02_san_francisco_2027-01-29_fri-off.json",
+  "path_md": "hits/candidates/2026-12-02_san_francisco_2027-01-29_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $998 for two, 67% of what this route normally costs (~$1,485)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 7.32,
+    "max": 20,
+    "input": "11 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 91-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 12:16 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 7.93,
+    "max": 10,
+    "input": "January normals: highs 14 \u00b0C, rain on 11 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Hotel Emblem San Francisco, hotel, $218 a night all-in, total $218"
+   }
+  ]
+ },
+ {
   "id": "2026-12-01_new_york_2027-02-05_fri-off",
   "city": "new_york",
   "city_name": "New York",

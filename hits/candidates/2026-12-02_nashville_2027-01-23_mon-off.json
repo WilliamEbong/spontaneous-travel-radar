@@ -1,0 +1,450 @@
+{
+ "id": "2026-12-02_nashville_2027-01-23_mon-off",
+ "scan_date": "2026-12-02",
+ "created": "2026-12-02T09:03:30+00:00",
+ "mode": "dry-run",
+ "stage": "candidate",
+ "status": "awaiting_pass3",
+ "drop_reason": null,
+ "is_hit": false,
+ "city": "nashville",
+ "city_name": "Nashville",
+ "window_id": "2027-01-23_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-01-23",
+  "check_out": "2027-01-25",
+  "nights": 2
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "BNA",
+   "dep": "2027-01-23T07:00:00-06:00",
+   "arr": "2027-01-23T13:19:00-06:00",
+   "airlines": [
+    "UA"
+   ],
+   "flight_numbers": [
+    "UA 1395",
+    "UA 355"
+   ],
+   "stops": 1,
+   "layover_min": 60,
+   "duration_min": 379,
+   "price_cad_2pax": 571
+  },
+  "back": {
+   "from": "BNA",
+   "to": "YYC",
+   "dep": "2027-01-25T06:08:00-06:00",
+   "arr": "2027-01-25T13:46:00-06:00",
+   "airlines": [
+    "AA"
+   ],
+   "flight_numbers": [
+    "AA 5085",
+    "AA 2060"
+   ],
+   "stops": 1,
+   "layover_min": 82,
+   "duration_min": 458,
+   "price_cad_2pax": 382
+  },
+  "cad_2pax": 953,
+  "price_pp": 476
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 530,
+  "good": 602,
+  "typical": 650,
+  "confidence": "medium",
+  "nonstop": "seasonal"
+ },
+ "typical_cad": 1826.72,
+ "transfers_cad": 72,
+ "conv_pts": 5,
+ "hours_on_ground": 16.3,
+ "airport_to_core_min": 20,
+ "weather": {
+  "score": 6.2,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 16.3,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   1,
+   1
+  ],
+  "layover_min": 82,
+  "airport_to_core_min": 20,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "one stop each way, 82-min layover (5)",
+   "airport 20 min from downtown",
+   "no car needed",
+   "lands 13:19"
+  ],
+  "city_name": "Nashville",
+  "rank": 7,
+  "nights": 2,
+  "weather": {
+   "score": 6.166666666666667,
+   "source": "normals",
+   "highs": [
+    9.0,
+    9.0,
+    9.0
+   ],
+   "precip": [
+    36.666666666666664,
+    36.666666666666664,
+    36.666666666666664
+   ],
+   "months": [
+    "January"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 530,
+   "good": 602,
+   "typical": 650
+  }
+ },
+ "pass1": {
+  "score": 71,
+  "components": {
+   "price": 38.63,
+   "time": 10.53,
+   "convenience": 5.0,
+   "city": 10.5,
+   "weather": 6.17
+  },
+  "lodging_cad": 341.04,
+  "lodging_source": "estimate",
+  "total_cad": 1366.04,
+  "share": 0.7478,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 38.63,
+    "max": 45,
+    "input": "complete trip $1,366 for two, 75% of what this route normally costs (~$1,827)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.53,
+    "max": 20,
+    "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 82-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 13:19"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Nashville, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.17,
+    "max": 10,
+    "input": "January normals: highs 9 \u00b0C, rain on 11 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "rental",
+    "name": "The Iris Motel - Queen Room",
+    "link": "https://whimstay.com/detail/Modern-Aesthetic-with-Free-Wi-Fi-and-Parking-Charming-Minimalist-Retreat/734488?isgoogle=true",
+    "total": 197.0,
+    "currency": "USD",
+    "total_cad": 275.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 84,
+    "rating": 4.75,
+    "stars": null,
+    "km": 5.7,
+    "fringe": true,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Sleeps 4, 1 bedroom",
+    "trip_score": 73,
+    "trip_total_cad": 1300.8
+   },
+   {
+    "kind": "rental",
+    "name": "The Little Cumberland Cottage",
+    "link": "https://www.houfy.com/124375",
+    "total": 259.0,
+    "currency": "USD",
+    "total_cad": 362.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 130,
+    "rating": 5.0,
+    "stars": null,
+    "km": 5.9,
+    "fringe": true,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire house, Sleeps 2",
+    "trip_score": 66,
+    "trip_total_cad": 1387.6
+   },
+   {
+    "kind": "rental",
+    "name": "Melrose Gem ~ Mins from Downtown",
+    "link": "",
+    "total": 262.0,
+    "currency": "USD",
+    "total_cad": 366.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 72,
+    "rating": 4.74,
+    "stars": null,
+    "km": 4.0,
+    "fringe": true,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 4",
+    "trip_score": 66,
+    "trip_total_cad": 1391.8
+   },
+   {
+    "kind": "rental",
+    "name": "Melrose Studio - Pool & Free Parking Near Downtown",
+    "link": "https://www.vectorstays.com/property/660189841366975793/berryhill-nash-stu?utm_source=google&utm_medium=vacation_rentals&utm_campaign=gvr_website&utm_content=website",
+    "total": 262.0,
+    "currency": "USD",
+    "total_cad": 366.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 120,
+    "rating": 4.34,
+    "stars": null,
+    "km": 4.0,
+    "fringe": true,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 4",
+    "trip_score": 66,
+    "trip_total_cad": 1391.8
+   },
+   {
+    "kind": "hotel",
+    "name": "Motif Hotel on Music Row",
+    "link": "https://motifonmusicrow.com/",
+    "total": 289.0,
+    "currency": "USD",
+    "total_cad": 404.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 124,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 1.9,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 66,
+    "trip_total_cad": 1429.6
+   },
+   {
+    "kind": "hotel",
+    "name": "TownePlace Suites by Marriott Nashville Midtown",
+    "link": "https://www.marriott.com/en-us/hotels/bnatw-towneplace-suites-nashville-midtown/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 290.0,
+    "currency": "USD",
+    "total_cad": 406.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 122,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 1.3,
+    "fringe": false,
+    "deal": "19% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 66,
+    "trip_total_cad": 1431.0
+   },
+   {
+    "kind": "rental",
+    "name": "Boulevard Stays Midtown 1BR Pool, Gym, Parking 01",
+    "link": "",
+    "total": 292.0,
+    "currency": "USD",
+    "total_cad": 408.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 72,
+    "rating": 4.68,
+    "stars": null,
+    "km": 2.3,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 66,
+    "trip_total_cad": 1433.8
+   },
+   {
+    "kind": "hotel",
+    "name": "Memoir Wedgewood Houston",
+    "link": "https://www.memoirresidential.com/properties/wedgewoodhouston",
+    "total": 298.0,
+    "currency": "USD",
+    "total_cad": 417.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 129,
+    "rating": 4.6,
+    "stars": 4,
+    "km": 2.3,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "",
+    "trip_score": 65,
+    "trip_total_cad": 1442.2
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 43.39,
+   "time": 10.53,
+   "convenience": 2.0,
+   "city": 10.5,
+   "weather": 6.17
+  },
+  "score": 73,
+  "total_cad": 1300.8,
+  "share": 0.7121,
+  "lodging_cad": 275.8,
+  "lodging_source": "rental",
+  "fringe": true,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.39,
+    "max": 45,
+    "input": "complete trip $1,301 for two, 71% of what this route normally costs (~$1,827)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.53,
+    "max": 20,
+    "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 2.0,
+    "max": 10,
+    "input": "one stop each way, 82-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 13:19 \u00b7 room on the fringe (\u22123)"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Nashville, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.17,
+    "max": 10,
+    "input": "January normals: highs 9 \u00b0C, rain on 11 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "The Iris Motel - Queen Room, rental, $138 a night all-in, total $276"
+   }
+  ]
+ },
+ "pass3": null,
+ "final_score": null,
+ "score": 73,
+ "total_cad": 1300.8,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 43.39,
+   "max": 45,
+   "input": "complete trip $1,301 for two, 71% of what this route normally costs (~$1,827)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 10.53,
+   "max": 20,
+   "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 2.0,
+   "max": 10,
+   "input": "one stop each way, 82-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 13:19 \u00b7 room on the fringe (\u22123)"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 10.5,
+   "max": 15,
+   "input": "Nashville, rank 7/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 6.17,
+   "max": 10,
+   "input": "January normals: highs 9 \u00b0C, rain on 11 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "The Iris Motel - Queen Room, rental, $138 a night all-in, total $276"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20BNA%20from%20YYC%20on%202027-01-23%20through%202027-01-25",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Downtown%20Nashville%2C%20Nashville%202027-01-23%20to%202027-01-25",
+  "airbnb": "https://www.airbnb.ca/s/Downtown%20Nashville%2C%20Nashville/homes?checkin=2027-01-23&checkout=2027-01-25&adults=2"
+ }
+}
