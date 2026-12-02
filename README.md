@@ -91,6 +91,7 @@ fixtures cover three cities, so name them. From that folder, run the project's i
 
 ```
 & "<project folder>\.venv\Scripts\python" -m radar.main scan --offline --today 2026-10-08 --cities vancouver,las_vegas,new_orleans
+"<project folder>/.venv/bin/python" -m radar.main scan --offline --today 2026-10-08 --cities vancouver,las_vegas,new_orleans   # macOS or Linux
 ```
 
 Expect about 35 of 220 queries answered and the rest skipped, and no candidates with these fixtures. Offline, pass 2
@@ -100,6 +101,7 @@ Live scan (contacts Google Flights, and SerpApi when `.env` has a key; writes th
 
 ```
 .venv\Scripts\python -m radar.main scan --cities vancouver,las_vegas --budget 60
+.venv/bin/python -m radar.main scan --cities vancouver,las_vegas --budget 60   # the same on macOS or Linux
 ```
 
 `export` and `summarize` rebuild the series, CSVs, indexes and weekly summary from what is on disk, for today's
