@@ -1,103 +1,31 @@
 [
  {
-  "id": "2026-12-02_nashville_2027-01-23_mon-off",
-  "city": "nashville",
-  "city_name": "Nashville",
-  "window_id": "2027-01-23_mon-off",
-  "trip_class": "dayoff",
-  "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
-  "scan_date": "2026-12-02",
-  "pass": 2,
-  "score_p1": 71,
-  "score_p2": 73,
-  "events_pts": null,
-  "final_score": null,
-  "score": 73,
-  "hit_threshold": 80,
-  "flights_cad_2pax": 953,
-  "price_pp": 476,
-  "ladder": "exceptional",
-  "total_cad": 1300.8,
-  "lodging_source": "rental",
-  "drop_reason": null,
-  "created": "2026-12-02T09:03:30+00:00",
-  "path_json": "hits/candidates/2026-12-02_nashville_2027-01-23_mon-off.json",
-  "path_md": "hits/candidates/2026-12-02_nashville_2027-01-23_mon-off.md",
-  "breakdown": [
-   {
-    "key": "price",
-    "label": "Price",
-    "points": 43.39,
-    "max": 45,
-    "input": "complete trip $1,301 for two, 71% of what this route normally costs (~$1,827)"
-   },
-   {
-    "key": "time",
-    "label": "Time there",
-    "points": 10.53,
-    "max": 20,
-    "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-   },
-   {
-    "key": "convenience",
-    "label": "Convenience",
-    "points": 2.0,
-    "max": 10,
-    "input": "one stop each way, 82-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 13:19 \u00b7 room on the fringe (\u22123)"
-   },
-   {
-    "key": "city",
-    "label": "City",
-    "points": 10.5,
-    "max": 15,
-    "input": "Nashville, rank 7/10"
-   },
-   {
-    "key": "weather",
-    "label": "Weather",
-    "points": 6.17,
-    "max": 10,
-    "input": "January normals: highs 9 \u00b0C, rain on 11 of 30 days"
-   },
-   {
-    "key": "lodging",
-    "label": "Lodging",
-    "points": null,
-    "max": null,
-    "input": "The Iris Motel - Queen Room, rental, $138 a night all-in, total $276"
-   }
-  ]
- },
- {
   "id": "2026-12-02_denver_2027-02-26_fri-off",
   "city": "denver",
   "city_name": "Denver",
   "window_id": "2027-02-26_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
+  "stage": "near_miss",
+  "status": "done",
   "is_hit": false,
   "scan_date": "2026-12-02",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 74,
   "score_p2": 74,
-  "events_pts": null,
-  "final_score": null,
-  "score": 74,
+  "events_pts": 2.1,
+  "final_score": 76,
+  "score": 76,
   "hit_threshold": 80,
   "flights_cad_2pax": 1129,
   "price_pp": 564,
   "ladder": "exceptional",
   "total_cad": 1358.6,
   "lodging_source": "hotel",
-  "drop_reason": null,
-  "created": "2026-12-02T09:03:27+00:00",
-  "path_json": "hits/candidates/2026-12-02_denver_2027-02-26_fri-off.json",
-  "path_md": "hits/candidates/2026-12-02_denver_2027-02-26_fri-off.md",
+  "drop_reason": "final 76 is under the hit line 80",
+  "created": "2026-12-02T14:41:26+00:00",
+  "path_json": "hits/near-miss/2026-12-02_denver_2027-02-26_fri-off.json",
+  "path_md": "hits/near-miss/2026-12-02_denver_2027-02-26_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -140,6 +68,92 @@
     "points": null,
     "max": null,
     "input": "AC Hotel Denver Downtown, hotel, $174 a night all-in, total $174 (Google: 32% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 2.1,
+    "max": 10,
+    "input": "+2.1: Tools of the Trade: A Lifetime of Materials and Techniques, Clyfford Still Museum (+1.12), Celebrating 15 Years: 15 New Paintings in 15 Months, Clyfford Still Museum (+0.96)"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02_nashville_2027-01-23_mon-off",
+  "city": "nashville",
+  "city_name": "Nashville",
+  "window_id": "2027-01-23_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "near_miss",
+  "status": "done",
+  "is_hit": false,
+  "scan_date": "2026-12-02",
+  "pass": 3,
+  "score_p1": 71,
+  "score_p2": 73,
+  "events_pts": 2.8,
+  "final_score": 76,
+  "score": 76,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 953,
+  "price_pp": 476,
+  "ladder": "exceptional",
+  "total_cad": 1300.8,
+  "lodging_source": "rental",
+  "drop_reason": "final 76 is under the hit line 80",
+  "created": "2026-12-02T14:41:26+00:00",
+  "path_json": "hits/near-miss/2026-12-02_nashville_2027-01-23_mon-off.json",
+  "path_md": "hits/near-miss/2026-12-02_nashville_2027-01-23_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.39,
+    "max": 45,
+    "input": "complete trip $1,301 for two, 71% of what this route normally costs (~$1,827)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.53,
+    "max": 20,
+    "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 2.0,
+    "max": 10,
+    "input": "one stop each way, 82-min layover (5) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 13:19 \u00b7 room on the fringe (\u22123)"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Nashville, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.17,
+    "max": 10,
+    "input": "January normals: highs 9 \u00b0C, rain on 11 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "The Iris Motel - Queen Room, rental, $138 a night all-in, total $276"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 2.8,
+    "max": 10,
+    "input": "+2.8: National Museum of African American Music (+1.8), Nashville Jazz Workshop, Jazz Cave (+0.96)"
    }
   ]
  },
@@ -150,16 +164,16 @@
   "window_id": "2027-01-29_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-02",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 77,
   "score_p2": 77,
-  "events_pts": null,
-  "final_score": null,
-  "score": 77,
+  "events_pts": 7.3,
+  "final_score": 84,
+  "score": 84,
   "hit_threshold": 80,
   "flights_cad_2pax": 720,
   "price_pp": 360,
@@ -167,9 +181,9 @@
   "total_cad": 998.4,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-02T09:03:20+00:00",
-  "path_json": "hits/candidates/2026-12-02_san_francisco_2027-01-29_fri-off.json",
-  "path_md": "hits/candidates/2026-12-02_san_francisco_2027-01-29_fri-off.md",
+  "created": "2026-12-02T14:41:26+00:00",
+  "path_json": "hits/dry-run/2026-12-02_san_francisco_2027-01-29_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-02_san_francisco_2027-01-29_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -212,6 +226,13 @@
     "points": null,
     "max": null,
     "input": "Hotel Emblem San Francisco, hotel, $218 a night all-in, total $218"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 7.3,
+    "max": 10,
+    "input": "+7.3: Ferry Plaza Farmers Market, Ferry Building (+3), Terence Blanchard, SFJAZZ Center (Miner Auditorium) (+1.2), Rose B. Simpson: LEXICON, de Young Museum (+1.2), Treasures of the Pharaohs, de Young Museum (+0.96), Ponte City: Mikhael Subotzky and Patrick Waterhouse, SFMOMA (+0.96)"
    }
   ]
  },

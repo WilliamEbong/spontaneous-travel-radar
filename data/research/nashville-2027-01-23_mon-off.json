@@ -1,0 +1,35 @@
+{
+ "city": "nashville",
+ "window_id": "2027-01-23_mon-off",
+ "researched": "2026-12-02",
+ "items": [
+  {
+   "name": "National Museum of African American Music",
+   "url": "https://www.nmaam.org/explore/exhibits/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 49,
+   "famous": true,
+   "reason": "The only museum devoted to every genre of Black music, downtown on Broadway; admission about US$35, estimated."
+  },
+  {
+   "name": "Nashville Jazz Workshop, Jazz Cave",
+   "url": "https://songkick.com/venues/314661-nashville-jazz-workshop",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 35,
+   "famous": false,
+   "reason": "Local jazz school and listening room with weekend shows; no lineup posted yet for 23-24 Jan, price estimated."
+  }
+ ],
+ "negatives": [
+  "Most live music on Lower Broadway is country, which William dislikes.",
+  "One stop each way (United out, American home), and the flight home leaves Nashville at 06:08 Monday.",
+  "No hip-hop or R&B show found for 23-24 Jan 2027; Meshell Ndegeocello plays City Winery on 20 Jan, three days early.",
+  "Lodging found is on the fringe, about 6 km out.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}
