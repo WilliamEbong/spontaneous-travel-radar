@@ -18,7 +18,7 @@ from radar.export import write_digests_index, write_history_csvs, write_hits_ind
 from radar.flights import HOME, Budget, FetchError, build_queries, fetch_leg
 from radar.hits import candidate_id, fare_dropped, finalize, pass2, previous_candidate, write_candidate
 from radar.hotels import check_lodging, used_this_month
-from radar.itineraries import assemble
+from radar.itineraries import assemble, back_ok, out_ok
 from radar.score import best_per_window, score_trip, worth_flying
 from radar.store import quote_row, read_history, rolling_flights, route_percentile, write_day
 from radar.weather import weather_score
@@ -106,13 +106,24 @@ def scan(args) -> int:
 
     # pass 1: score every in-window trip; one winner per city-window
     winners, logged, weather = [], [], {}
+    # where trips are lost, per class: answers with no flights, legs answered, legs inside a window's times (counted once
+    # per city-window, so overlapping windows count a leg twice), out-and-back pairs, pairs over the time floor
+    funnel = {k: dict.fromkeys(("empty_answers", "legs", "legs_in_window", "trips", "trips_worth_flying"), 0)
+              for k in s.trip_classes}
+    for (cls, _, _, _), v in legs.items():
+        funnel[cls]["empty_answers"] += not v
+        funnel[cls]["legs"] += len(v)
     for c in cities:
         for w in windows:
             cls = w.trip_class   # a class's legs never pair with the other class's windows
             outs = [leg for d in w.out_dates for a in c.airports for leg in legs.get((cls, HOME, a, d), [])]
             backs = [leg for d in w.back_dates for a in c.airports for leg in legs.get((cls, a, HOME, d), [])]
-            trips = [t for t in assemble(c, w, outs, backs, overhead_h=s.time_rule["overhead_hours"],
-                                         sleep_h=s.time_rule["sleep_hours_per_night"]) if worth_flying(t, s)]
+            funnel[cls]["legs_in_window"] += sum(out_ok(o, w) for o in outs) + sum(back_ok(b, w) for b in backs)
+            assembled = assemble(c, w, outs, backs, overhead_h=s.time_rule["overhead_hours"],
+                                 sleep_h=s.time_rule["sleep_hours_per_night"])
+            trips = [t for t in assembled if worth_flying(t, s)]
+            funnel[cls]["trips"] += len(assembled)
+            funnel[cls]["trips_worth_flying"] += len(trips)
             if not trips:
                 continue
             wx = weather_score(c, list(w.days_off), today=today, cache_dir=None if args.offline else day_cache)
@@ -165,6 +176,7 @@ def scan(args) -> int:
         "cache_hits": cache_hits, "budget_skipped": skipped, "fetch_error_count": len(errors),
         "fetch_errors": errors[:50], "blocked": blocked, "no_nonstop": no_nonstop,
         "windows": len(windows), "city_windows_with_trips": len(winners), "history_rows": len(rows),
+        "funnel": funnel,
         "candidates": sum(x.candidate for x in winners), "pass2_checks": checks, "serpapi_lookups": lookups,
         "serpapi_used_this_month": used_this_month(today.strftime("%Y-%m")), "serpapi_cap": s.serpapi_monthly_cap,
         "host": "github-actions" if os.environ.get("GITHUB_ACTIONS") else ("offline" if args.offline else "local"),

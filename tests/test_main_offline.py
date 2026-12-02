@@ -25,6 +25,9 @@ def test_offline_scan_writes_latest_and_history(tmp_path, monkeypatch):
     assert latest["mode"] == "dry-run" and len(latest["best_by_city"]) >= 1
     assert "no_nonstop" in latest["health"] and 0 < latest["health"]["coverage_pct"] <= 100
     assert latest["health"]["queries_attempted"] == 0                 # offline never touches the network
+    for f in latest["health"]["funnel"].values():                      # where trips are lost, narrowing step by step
+        assert f["legs"] >= f["empty_answers"] >= 0 and f["legs_in_window"] >= 0 and f["trips"] >= f["trips_worth_flying"] >= 0
+    assert sum(f["trips_worth_flying"] for f in latest["health"]["funnel"].values()) > 0
     assert (tmp_path / "data/history/2026-10-08.jsonl").exists()
     ids = [(b["city"], b["window_id"]) for b in latest["windows"]]
     assert len(ids) == len(set(ids))                                   # one winner per city-window
