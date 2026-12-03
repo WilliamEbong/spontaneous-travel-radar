@@ -1,5 +1,221 @@
 [
  {
+  "id": "2026-12-03_montreal_2027-01-22_fri-off",
+  "city": "montreal",
+  "city_name": "Montreal",
+  "window_id": "2027-01-22_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-03",
+  "pass": 2,
+  "score_p1": 75,
+  "score_p2": 82,
+  "events_pts": null,
+  "final_score": null,
+  "score": 82,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 972,
+  "price_pp": 486,
+  "ladder": "exceptional",
+  "total_cad": 1223,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-03T11:14:02+00:00",
+  "path_json": "hits/candidates/2026-12-03_montreal_2027-01-22_fri-off.json",
+  "path_md": "hits/candidates/2026-12-03_montreal_2027-01-22_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 42.36,
+    "max": 45,
+    "input": "complete trip $1,223 for two, 72% of what this route normally costs (~$1,699)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 16.02,
+    "max": 20,
+    "input": "25 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 07:10 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 13.5,
+    "max": 15,
+    "input": "Montreal, rank 9/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 0.4,
+    "max": 10,
+    "input": "January normals: highs \u22125 \u00b0C, rain on 17 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "M Montreal, hotel, $104 a night all-in, total $207"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03_san_francisco_2027-01-15_fri-off",
+  "city": "san_francisco",
+  "city_name": "San Francisco",
+  "window_id": "2027-01-15_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-03",
+  "pass": 2,
+  "score_p1": 77,
+  "score_p2": 74,
+  "events_pts": null,
+  "final_score": null,
+  "score": 74,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 845,
+  "price_pp": 422,
+  "ladder": "good",
+  "total_cad": 1392.2,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-03T11:13:59+00:00",
+  "path_json": "hits/candidates/2026-12-03_san_francisco_2027-01-15_fri-off.json",
+  "path_md": "hits/candidates/2026-12-03_san_francisco_2027-01-15_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 35.04,
+    "max": 45,
+    "input": "complete trip $1,392 for two, 77% of what this route normally costs (~$1,797)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 9.41,
+    "max": 20,
+    "input": "15 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 17:29 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 7.93,
+    "max": 10,
+    "input": "January normals: highs 14 \u00b0C, rain on 11 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Hotel Emblem San Francisco, hotel, $244 a night all-in, total $487"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03_san_francisco_2027-02-06_mon-off",
+  "city": "san_francisco",
+  "city_name": "San Francisco",
+  "window_id": "2027-02-06_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-03",
+  "pass": 2,
+  "score_p1": 79,
+  "score_p2": 81,
+  "events_pts": null,
+  "final_score": null,
+  "score": 81,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 792,
+  "price_pp": 396,
+  "ladder": "exceptional",
+  "total_cad": 1288.8,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-03T11:13:55+00:00",
+  "path_json": "hits/candidates/2026-12-03_san_francisco_2027-02-06_mon-off.json",
+  "path_md": "hits/candidates/2026-12-03_san_francisco_2027-02-06_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 42.71,
+    "max": 45,
+    "input": "complete trip $1,289 for two, 72% of what this route normally costs (~$1,797)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 12.77,
+    "max": 20,
+    "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop, 68-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 12:16 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.33,
+    "max": 10,
+    "input": "February normals: highs 16 \u00b0C, rain on 10 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Hotel Emblem San Francisco, hotel, $218 a night all-in, total $437"
+   }
+  ]
+ },
+ {
   "id": "2026-12-02_denver_2027-02-26_fri-off",
   "city": "denver",
   "city_name": "Denver",
