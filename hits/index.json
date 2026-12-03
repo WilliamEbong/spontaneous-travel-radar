@@ -1,93 +1,21 @@
 [
  {
-  "id": "2026-12-03_montreal_2027-01-22_fri-off",
-  "city": "montreal",
-  "city_name": "Montreal",
-  "window_id": "2027-01-22_fri-off",
-  "trip_class": "dayoff",
-  "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
-  "scan_date": "2026-12-03",
-  "pass": 2,
-  "score_p1": 75,
-  "score_p2": 82,
-  "events_pts": null,
-  "final_score": null,
-  "score": 82,
-  "hit_threshold": 80,
-  "flights_cad_2pax": 972,
-  "price_pp": 486,
-  "ladder": "exceptional",
-  "total_cad": 1223,
-  "lodging_source": "hotel",
-  "drop_reason": null,
-  "created": "2026-12-03T11:14:02+00:00",
-  "path_json": "hits/candidates/2026-12-03_montreal_2027-01-22_fri-off.json",
-  "path_md": "hits/candidates/2026-12-03_montreal_2027-01-22_fri-off.md",
-  "breakdown": [
-   {
-    "key": "price",
-    "label": "Price",
-    "points": 42.36,
-    "max": 45,
-    "input": "complete trip $1,223 for two, 72% of what this route normally costs (~$1,699)"
-   },
-   {
-    "key": "time",
-    "label": "Time there",
-    "points": 16.02,
-    "max": 20,
-    "input": "25 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-   },
-   {
-    "key": "convenience",
-    "label": "Convenience",
-    "points": 10.0,
-    "max": 10,
-    "input": "non-stop both ways (10) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 07:10 \u00b7 central room"
-   },
-   {
-    "key": "city",
-    "label": "City",
-    "points": 13.5,
-    "max": 15,
-    "input": "Montreal, rank 9/10"
-   },
-   {
-    "key": "weather",
-    "label": "Weather",
-    "points": 0.4,
-    "max": 10,
-    "input": "January normals: highs \u22125 \u00b0C, rain on 17 of 30 days"
-   },
-   {
-    "key": "lodging",
-    "label": "Lodging",
-    "points": null,
-    "max": null,
-    "input": "M Montreal, hotel, $104 a night all-in, total $207"
-   }
-  ]
- },
- {
   "id": "2026-12-03_san_francisco_2027-01-15_fri-off",
   "city": "san_francisco",
   "city_name": "San Francisco",
   "window_id": "2027-01-15_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-03",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 77,
   "score_p2": 74,
-  "events_pts": null,
-  "final_score": null,
-  "score": 74,
+  "events_pts": 8.4,
+  "final_score": 82,
+  "score": 82,
   "hit_threshold": 80,
   "flights_cad_2pax": 845,
   "price_pp": 422,
@@ -95,9 +23,9 @@
   "total_cad": 1392.2,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-03T11:13:59+00:00",
-  "path_json": "hits/candidates/2026-12-03_san_francisco_2027-01-15_fri-off.json",
-  "path_md": "hits/candidates/2026-12-03_san_francisco_2027-01-15_fri-off.md",
+  "created": "2026-12-03T14:41:35+00:00",
+  "path_json": "hits/dry-run/2026-12-03_san_francisco_2027-01-15_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-03_san_francisco_2027-01-15_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -140,6 +68,13 @@
     "points": null,
     "max": null,
     "input": "Hotel Emblem San Francisco, hotel, $244 a night all-in, total $487"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 8.4,
+    "max": 10,
+    "input": "+8.4: Ferry Plaza Farmers Market, Ferry Building (+3), Jeremy Pelt All-Star Quintet / Charles Altura, SFJAZZ Center (+1.2), Kurt Rosenwinkel & Gerald Clayton, SFJAZZ Center (+1.2), Rose B. Simpson: LEXICON, de Young Museum (+1.2), Treasures of the Pharaohs, de Young Museum (+0.96), Feel the Beat: Dance in Photographs, SFMOMA (+0.84)"
    }
   ]
  },
@@ -150,16 +85,16 @@
   "window_id": "2027-02-06_mon-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-03",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 79,
   "score_p2": 81,
-  "events_pts": null,
-  "final_score": null,
-  "score": 81,
+  "events_pts": 6.0,
+  "final_score": 87,
+  "score": 87,
   "hit_threshold": 80,
   "flights_cad_2pax": 792,
   "price_pp": 396,
@@ -167,9 +102,9 @@
   "total_cad": 1288.8,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-03T11:13:55+00:00",
-  "path_json": "hits/candidates/2026-12-03_san_francisco_2027-02-06_mon-off.json",
-  "path_md": "hits/candidates/2026-12-03_san_francisco_2027-02-06_mon-off.md",
+  "created": "2026-12-03T14:41:35+00:00",
+  "path_json": "hits/dry-run/2026-12-03_san_francisco_2027-02-06_mon-off.json",
+  "path_md": "hits/dry-run/2026-12-03_san_francisco_2027-02-06_mon-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -212,6 +147,92 @@
     "points": null,
     "max": null,
     "input": "Hotel Emblem San Francisco, hotel, $218 a night all-in, total $437"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 6.0,
+    "max": 10,
+    "input": "+6: Ferry Plaza Farmers Market, Ferry Building (+3), Rose B. Simpson: LEXICON, de Young Museum (+1.2), Lunar New Year's Day in Chinatown (+1.2), C\u00e9cile McLorin Salvant, SFJAZZ Center (Miner Auditorium) (+0.6)"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03_montreal_2027-01-22_fri-off",
+  "city": "montreal",
+  "city_name": "Montreal",
+  "window_id": "2027-01-22_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
+  "scan_date": "2026-12-03",
+  "pass": 3,
+  "score_p1": 75,
+  "score_p2": 82,
+  "events_pts": 8.1,
+  "final_score": 90,
+  "score": 90,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 972,
+  "price_pp": 486,
+  "ladder": "exceptional",
+  "total_cad": 1223,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-03T14:41:34+00:00",
+  "path_json": "hits/dry-run/2026-12-03_montreal_2027-01-22_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-03_montreal_2027-01-22_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 42.36,
+    "max": 45,
+    "input": "complete trip $1,223 for two, 72% of what this route normally costs (~$1,699)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 16.02,
+    "max": 20,
+    "input": "25 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 07:10 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 13.5,
+    "max": 15,
+    "input": "Montreal, rank 9/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 0.4,
+    "max": 10,
+    "input": "January normals: highs \u22125 \u00b0C, rain on 17 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "M Montreal, hotel, $104 a night all-in, total $207"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 8.1,
+    "max": 10,
+    "input": "+8.1: Upstairs Jazz Bar & Grill, downtown (+2.4), Old Montreal and Old Port winter walk (+2.4), Chiharu Shiota: The Soul Trembles, Montreal Museum of Fine Arts (+1.28), Allison Katz: Jeu d'esprit, Montreal Museum of Fine Arts (+1.2), Igloofest: Kettama, Jacques-Cartier Pier, Old Port (+0.6), Igloofest: Fatboy Slim, Jacques-Cartier Pier, Old Port (+0.24)"
    }
   ]
  },

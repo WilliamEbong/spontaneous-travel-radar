@@ -1,0 +1,72 @@
+{
+ "city": "montreal",
+ "window_id": "2027-01-22_fri-off",
+ "researched": "2026-12-03",
+ "items": [
+  {
+   "name": "Igloofest: Kettama, Jacques-Cartier Pier, Old Port",
+   "url": "https://igloofest.ca/en/passes-and-tickets",
+   "uniqueness": 2,
+   "fit": 0.5,
+   "price_cad": 50,
+   "famous": false,
+   "date": "2027-01-22",
+   "reason": "Montreal's outdoor winter dance party on the frozen Old Port, a nightlife one-off; electronic rather than his music, ticket estimated from the $45 general admission listing."
+  },
+  {
+   "name": "Igloofest: Fatboy Slim, Jacques-Cartier Pier, Old Port",
+   "url": "https://igloofest.ca/en/passes-and-tickets",
+   "uniqueness": 2,
+   "fit": 0.4,
+   "price_cad": 80,
+   "famous": true,
+   "date": "2027-01-21",
+   "reason": "The evening before the trip (only if the 01:45 flight is swapped for an earlier one); famous DJ, outdoor winter rave, price estimated."
+  },
+  {
+   "name": "Upstairs Jazz Bar & Grill, downtown",
+   "url": "https://www.mtl.org/en/nightlife/upstairs-jazz-bar-grill",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 15,
+   "famous": false,
+   "reason": "Montreal's long-running jazz club with live sets most nights, cover about $5 to $20; acts for 22-23 Jan not listed yet."
+  },
+  {
+   "name": "Chiharu Shiota: The Soul Trembles, Montreal Museum of Fine Arts",
+   "url": "https://www.mbam.qc.ca/en/exhibitions/",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 24,
+   "famous": true,
+   "reason": "The artist's largest solo show to date, on to 14 Feb 2027; adult ticket estimated."
+  },
+  {
+   "name": "Allison Katz: Jeu d'esprit, Montreal Museum of Fine Arts",
+   "url": "https://www.mbam.qc.ca/en/exhibitions/",
+   "uniqueness": 2,
+   "fit": 0.6,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Painting show on to 14 Mar 2027, same ticket as the museum visit (counted once)."
+  },
+  {
+   "name": "Old Montreal and Old Port winter walk",
+   "url": "https://www.mtl.org/en/experience/montreal-winter-festivals-shine-bright",
+   "uniqueness": 3,
+   "fit": 0.8,
+   "price_cad": 0,
+   "famous": true,
+   "reason": "17th-century streets and the waterfront, free; history he likes and nothing like it in Calgary."
+  }
+ ],
+ "negatives": [
+  "Cold: average highs around -5 C and frequent snow in late January.",
+  "Flight out leaves Calgary at 01:45 on Friday (overnight), landing 07:10.",
+  "No hip-hop, R&B or jazz headliner found for 22-23 Jan yet; Place des Arts has Patrick Watson (indie) both nights.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}
