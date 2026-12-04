@@ -79,13 +79,18 @@ class Budget:
         return True
 
 
+STATUS_ANSWERS = {"error_status": 0}   # pages Google answered with errorHasStatus (counted as "no flights"); reset per scan
+
+
 def parse_items(html: str) -> list:
-    """Raw itinerary items from a Google Flights page: best list + other list."""
+    """Raw itinerary items from a Google Flights page: best list + other list. A page flagged errorHasStatus reads
+    as no flights (unchanged) but is counted, so scan health can tell Google's error status from a real empty day."""
     script = LexborHTMLParser(html).css_first(r"script.ds\:1")
     if script is None:
         raise FetchError("no data script in page (blocked, consent page or layout change)")
     data = script.text().split("data:", 1)[1].rsplit(",", 1)[0]
     if data.endswith("errorHasStatus: true"):
+        STATUS_ANSWERS["error_status"] += 1
         return []
     payload = json.loads(data)
     return [it for part in (payload[2], payload[3]) if part and part[0] for it in part[0]]
