@@ -1,0 +1,19 @@
+{
+ "city": "los_angeles",
+ "window_id": "2027-01-22_fri-off",
+ "researched": "2026-12-04",
+ "items": [
+  {"name": "The Brockman Gallery: Los Angeles, 1967-1990, LACMA", "url": "https://www.lacma.org/art/exhibitions/current", "uniqueness": 3, "fit": 1, "price_cad": 39, "famous": true, "reason": "History of the Black-owned Leimert Park gallery, closing 24 Jan 2027, so this weekend is the last chance; adult ticket about US$28 (estimated).", "date": "2027-01-22"},
+  {"name": "Free and Queer: Black Californian Roots of Gay Liberation, California African American Museum", "url": "https://caamuseum.org/", "uniqueness": 3, "fit": 0.9, "price_cad": 0, "famous": false, "reason": "Black California history show at CAAM in Exposition Park, on to 28 Feb 2027; free entry.", "date": "2027-01-22"},
+  {"name": "Reggie Burrows Hodges: A Theater of Miracles / Dreams / Passions, CAAM and Art + Practice", "url": "https://www.frieze.com/article/must-see-shows-frieze-los-angeles-2027", "uniqueness": 2, "fit": 0.9, "price_cad": 0, "famous": false, "reason": "Three-venue painting show by the Black painter, including Art + Practice in Leimert Park, on to 28 Feb 2027; free.", "date": "2027-01-23"},
+  {"name": "Huguette Caland: A Life in a Few Lines, Hammer Museum", "url": "https://hammer.ucla.edu/", "uniqueness": 2, "fit": 0.6, "price_cad": 0, "famous": false, "reason": "Survey of the Lebanese painter at the Hammer, on to 28 Feb 2027; the Hammer is free.", "date": "2027-01-23"},
+  {"name": "Grand Central Market", "url": "https://www.grandcentralmarket.com/", "uniqueness": 3, "fit": 0.8, "price_cad": 0, "famous": true, "reason": "Downtown's century-old food hall, a few minutes' walk from the hotel; free to wander."},
+  {"name": "Oteil Burbridge, Larry Goldings and Adam Deitch, Regent Theatre", "url": "https://www.jambase.com/concerts/us/california/jazz-concerts-in-los-angeles-area/page/4", "uniqueness": 2, "fit": 0.6, "price_cad": 55, "famous": false, "reason": "One-night jazz-funk trio in downtown LA listed for Fri 22 Jan 2027 (year not confirmed on a second source); price estimated.", "date": "2027-01-22"}
+ ],
+ "negatives": [
+  "Return flight leaves LAX at 05:45 on Sunday, so Sunday is lost; Smorgasburg (Sundays) is out of reach.",
+  "Research came from search results only: event sites could not be opened from here, so dates are unconfirmed.",
+  "Airbnb not reachable."
+ ],
+ "airbnb": {"hint": "Airbnb not reachable"}
+}

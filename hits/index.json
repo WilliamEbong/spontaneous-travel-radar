@@ -6,16 +6,16 @@
   "window_id": "2027-01-22_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-04",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 74,
   "score_p2": 82,
-  "events_pts": null,
-  "final_score": null,
-  "score": 82,
+  "events_pts": 10,
+  "final_score": 92,
+  "score": 92,
   "hit_threshold": 80,
   "flights_cad_2pax": 944,
   "price_pp": 472,
@@ -23,9 +23,9 @@
   "total_cad": 1732.2,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-04T09:27:33+00:00",
-  "path_json": "hits/candidates/2026-12-04_los_angeles_2027-01-22_fri-off.json",
-  "path_md": "hits/candidates/2026-12-04_los_angeles_2027-01-22_fri-off.md",
+  "created": "2026-12-04T14:40:12+00:00",
+  "path_json": "hits/dry-run/2026-12-04_los_angeles_2027-01-22_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-04_los_angeles_2027-01-22_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -68,6 +68,13 @@
     "points": null,
     "max": null,
     "input": "citizenM Los Angeles Downtown, hotel, $225 a night all-in, total $676"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 10,
+    "max": 10,
+    "input": "+10: Free and Queer: Black Californian Roots of Gay Liberation, California African American Museum (+2.7), Grand Central Market (+2.4), The Brockman Gallery: Los Angeles, 1967-1990, LACMA (+1.8), Reggie Burrows Hodges: A Theater of Miracles / Dreams / Passions, CAAM and Art + Practice (+1.8), Huguette Caland: A Life in a Few Lines, Hammer Museum (+1.2), Oteil Burbridge, Larry Goldings and Adam Deitch, Regent Theatre (+0.72)"
    }
   ]
  },
