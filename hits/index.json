@@ -1,5 +1,149 @@
 [
  {
+  "id": "2026-12-04_los_angeles_2027-01-22_fri-off",
+  "city": "los_angeles",
+  "city_name": "Los Angeles",
+  "window_id": "2027-01-22_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-04",
+  "pass": 2,
+  "score_p1": 74,
+  "score_p2": 82,
+  "events_pts": null,
+  "final_score": null,
+  "score": 82,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 944,
+  "price_pp": 472,
+  "ladder": "exceptional",
+  "total_cad": 1732.2,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-04T09:27:33+00:00",
+  "path_json": "hits/candidates/2026-12-04_los_angeles_2027-01-22_fri-off.json",
+  "path_md": "hits/candidates/2026-12-04_los_angeles_2027-01-22_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,732 for two, 69% of what this route normally costs (~$2,525)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 14.14,
+    "max": 20,
+    "input": "22 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 3.0,
+    "max": 10,
+    "input": "one stop, 38-min layover (5) \u00b7 airport 50 min from downtown (\u22122) \u00b7 no car needed \u00b7 lands 21:20 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Los Angeles, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 9.0,
+    "max": 10,
+    "input": "January normals: highs 20 \u00b0C, rain on 6 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "citizenM Los Angeles Downtown, hotel, $225 a night all-in, total $676"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-04_las_vegas_2027-01-23_mon-off",
+  "city": "las_vegas",
+  "city_name": "Las Vegas",
+  "window_id": "2027-01-23_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "near_miss",
+  "status": "dropped",
+  "is_hit": false,
+  "scan_date": "2026-12-04",
+  "pass": 2,
+  "score_p1": 74,
+  "score_p2": 52,
+  "events_pts": null,
+  "final_score": null,
+  "score": 52,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 1076,
+  "price_pp": 538,
+  "ladder": "good",
+  "total_cad": 2185.4,
+  "lodging_source": "hotel",
+  "drop_reason": "pass-2 score 52 cannot reach the hit line 80 even with 10 what's-on points",
+  "created": "2026-12-04T09:27:30+00:00",
+  "path_json": "hits/candidates/2026-12-04_las_vegas_2027-01-23_mon-off.json",
+  "path_md": "hits/candidates/2026-12-04_las_vegas_2027-01-23_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 5.24,
+    "max": 45,
+    "input": "complete trip $2,185 for two, 97% of what this route normally costs (~$2,256)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 17.26,
+    "max": 20,
+    "input": "27 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 20:45 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Las Vegas, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 9.37,
+    "max": 10,
+    "input": "January normals: highs 15 \u00b0C, rain on 3 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "MGM Grand, hotel, $346 a night all-in, total $1,037"
+   }
+  ]
+ },
+ {
   "id": "2026-12-03_san_francisco_2027-01-15_fri-off",
   "city": "san_francisco",
   "city_name": "San Francisco",

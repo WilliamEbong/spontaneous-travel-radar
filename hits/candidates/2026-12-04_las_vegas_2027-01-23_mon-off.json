@@ -1,0 +1,448 @@
+{
+ "id": "2026-12-04_las_vegas_2027-01-23_mon-off",
+ "scan_date": "2026-12-04",
+ "created": "2026-12-04T09:27:30+00:00",
+ "mode": "dry-run",
+ "stage": "near_miss",
+ "status": "dropped",
+ "drop_reason": "pass-2 score 52 cannot reach the hit line 80 even with 10 what's-on points",
+ "is_hit": false,
+ "city": "las_vegas",
+ "city_name": "Las Vegas",
+ "window_id": "2027-01-23_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-01-22",
+  "check_out": "2027-01-25",
+  "nights": 3
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "LAS",
+   "dep": "2027-01-22T19:45:00-06:00",
+   "arr": "2027-01-22T20:45:00-08:00",
+   "airlines": [
+    "WS"
+   ],
+   "flight_numbers": [
+    "WS 1088"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 180,
+   "price_cad_2pax": 560
+  },
+  "back": {
+   "from": "LAS",
+   "to": "YYC",
+   "dep": "2027-01-25T10:00:00-08:00",
+   "arr": "2027-01-25T15:00:00-06:00",
+   "airlines": [
+    "WS"
+   ],
+   "flight_numbers": [
+    "WS 1093"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 180,
+   "price_cad_2pax": 516
+  },
+  "cad_2pax": 1076,
+  "price_pp": 538
+ },
+ "ladder": {
+  "label": "good",
+  "exceptional": 492,
+  "good": 562,
+  "typical": 605,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 2256.4,
+ "transfers_cad": 72,
+ "conv_pts": 10,
+ "hours_on_ground": 26.8,
+ "airport_to_core_min": 20,
+ "weather": {
+  "score": 9.4,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 26.8,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   0
+  ],
+  "layover_min": 0,
+  "airport_to_core_min": 20,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "non-stop both ways (10)",
+   "airport 20 min from downtown",
+   "no car needed",
+   "lands 20:45"
+  ],
+  "city_name": "Las Vegas",
+  "rank": 7,
+  "nights": 3,
+  "weather": {
+   "score": 9.366666666666667,
+   "source": "normals",
+   "highs": [
+    14.6,
+    14.6,
+    14.6
+   ],
+   "precip": [
+    10.0,
+    10.0,
+    10.0
+   ],
+   "months": [
+    "January"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 492,
+   "good": 562,
+   "typical": 605
+  }
+ },
+ "pass1": {
+  "score": 74,
+  "components": {
+   "price": 27.31,
+   "time": 17.26,
+   "convenience": 10.0,
+   "city": 10.5,
+   "weather": 9.37
+  },
+  "lodging_cad": 730.8,
+  "lodging_source": "estimate",
+  "total_cad": 1878.8,
+  "share": 0.8327,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 27.31,
+    "max": 45,
+    "input": "complete trip $1,879 for two, 83% of what this route normally costs (~$2,256)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 17.26,
+    "max": 20,
+    "input": "27 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 20:45"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Las Vegas, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 9.37,
+    "max": 10,
+    "input": "January normals: highs 15 \u00b0C, rain on 3 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "MGM Grand",
+    "link": "https://mgmgrand.mgmresorts.com/en.html",
+    "total": 741.0,
+    "currency": "USD",
+    "total_cad": 1037.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 219,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.3,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 52,
+    "trip_total_cad": 2185.4
+   },
+   {
+    "kind": "hotel",
+    "name": "Paris Las Vegas",
+    "link": "https://www.caesars.com/paris-las-vegas?utm_campaign=google&utm_source=google&utm_medium=local&utm_term=ParisLasVegas&utm_content=hotel&y_source=1_NDM2Njg4NS03MTUtbG9jYXRpb24ud2Vic2l0ZQ==",
+    "total": 766.0,
+    "currency": "USD",
+    "total_cad": 1072.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 225,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 0.3,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 50,
+    "trip_total_cad": 2220.4
+   },
+   {
+    "kind": "hotel",
+    "name": "Mandalay Bay",
+    "link": "https://mandalaybay.mgmresorts.com/en.html",
+    "total": 771.0,
+    "currency": "USD",
+    "total_cad": 1079.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 228,
+    "rating": 4.4,
+    "stars": 5,
+    "km": 2.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 49,
+    "trip_total_cad": 2227.4
+   },
+   {
+    "kind": "hotel",
+    "name": "New York-New York Hotel & Casino",
+    "link": "https://newyorknewyork.mgmresorts.com/en.html?ecid=GMB_NY_HO",
+    "total": 814.0,
+    "currency": "USD",
+    "total_cad": 1139.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 239,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 1.4,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 47,
+    "trip_total_cad": 2287.6
+   },
+   {
+    "kind": "hotel",
+    "name": "Park MGM Las Vegas",
+    "link": "https://parkmgm.mgmresorts.com/en.html?ecid=GMB_PV_HO",
+    "total": 850.0,
+    "currency": "USD",
+    "total_cad": 1190.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 251,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.2,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 46,
+    "trip_total_cad": 2338.0
+   },
+   {
+    "kind": "hotel",
+    "name": "The Signature at MGM Grand",
+    "link": "https://signaturemgmgrand.mgmresorts.com/en.html?ecid=GMB_SM_HO",
+    "total": 859.0,
+    "currency": "USD",
+    "total_cad": 1202.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 252,
+    "rating": 4.4,
+    "stars": 5,
+    "km": 1.1,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 46,
+    "trip_total_cad": 2350.6
+   },
+   {
+    "kind": "hotel",
+    "name": "Vdara Hotel & Spa",
+    "link": "https://vdara.mgmresorts.com/en.html?ecid=GMB_VD_HO",
+    "total": 868.0,
+    "currency": "USD",
+    "total_cad": 1215.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 256,
+    "rating": 4.4,
+    "stars": 5,
+    "km": 0.7,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 46,
+    "trip_total_cad": 2363.2
+   },
+   {
+    "kind": "hotel",
+    "name": "ARIA Resort & Casino",
+    "link": "https://aria.mgmresorts.com/en.html?ecid=GMB_AR_HO",
+    "total": 880.0,
+    "currency": "USD",
+    "total_cad": 1232.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 260,
+    "rating": 4.5,
+    "stars": 5,
+    "km": 0.9,
+    "fringe": false,
+    "deal": "16% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 45,
+    "trip_total_cad": 2380.0
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 5.24,
+   "time": 17.26,
+   "convenience": 10.0,
+   "city": 10.5,
+   "weather": 9.37
+  },
+  "score": 52,
+  "total_cad": 2185.4,
+  "share": 0.9685,
+  "lodging_cad": 1037.4,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 5.24,
+    "max": 45,
+    "input": "complete trip $2,185 for two, 97% of what this route normally costs (~$2,256)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 17.26,
+    "max": 20,
+    "input": "27 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 20:45 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Las Vegas, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 9.37,
+    "max": 10,
+    "input": "January normals: highs 15 \u00b0C, rain on 3 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "MGM Grand, hotel, $346 a night all-in, total $1,037"
+   }
+  ]
+ },
+ "pass3": null,
+ "final_score": null,
+ "score": 52,
+ "total_cad": 2185.4,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 5.24,
+   "max": 45,
+   "input": "complete trip $2,185 for two, 97% of what this route normally costs (~$2,256)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 17.26,
+   "max": 20,
+   "input": "27 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 10.0,
+   "max": 10,
+   "input": "non-stop both ways (10) \u00b7 airport 20 min from downtown \u00b7 no car needed \u00b7 lands 20:45 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 10.5,
+   "max": 15,
+   "input": "Las Vegas, rank 7/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 9.37,
+   "max": 10,
+   "input": "January normals: highs 15 \u00b0C, rain on 3 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "MGM Grand, hotel, $346 a night all-in, total $1,037"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20LAS%20from%20YYC%20on%202027-01-22%20through%202027-01-25",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20The%20Strip%2C%20Las%20Vegas%202027-01-22%20to%202027-01-25",
+  "airbnb": "https://www.airbnb.ca/s/The%20Strip%2C%20Las%20Vegas/homes?checkin=2027-01-22&checkout=2027-01-25&adults=2"
+ }
+}
