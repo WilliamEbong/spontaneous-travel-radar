@@ -34,6 +34,15 @@ def test_garbled_page_is_a_fetch_error():
         parse_items("<html><body>unusual traffic</body></html>")
 
 
+def test_error_status_page_is_empty_and_counted():
+    from radar import flights as fl
+    page = ('<html><script class="ds:1">AF_initDataCallback({key: "ds:1", hash: "1", data:null, '
+            'errorHasStatus: true, sideChannel: {}});</script></html>')
+    before = fl.STATUS_ANSWERS["error_status"]
+    assert parse_items(page) == []
+    assert fl.STATUS_ANSWERS["error_status"] == before + 1
+
+
 CLASSES = load_scoring().trip_classes
 EVERY_DAY = {**CLASSES, "dayoff": {**CLASSES["dayoff"], "rotate_days": 1}}   # rotation off, to test roles
 
