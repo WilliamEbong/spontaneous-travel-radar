@@ -79,13 +79,18 @@ class Budget:
         return True
 
 
+STATUS_ANSWERS = {"error_status": 0}   # pages Google answered with errorHasStatus (counted as "no flights"); reset per scan
+
+
 def parse_items(html: str) -> list:
-    """Raw itinerary items from a Google Flights page: best list + other list."""
+    """Raw itinerary items from a Google Flights page: best list + other list. A page flagged errorHasStatus reads
+    as no flights (unchanged) but is counted, so scan health can tell Google's error status from a real empty day."""
     script = LexborHTMLParser(html).css_first(r"script.ds\:1")
     if script is None:
         raise FetchError("no data script in page (blocked, consent page or layout change)")
     data = script.text().split("data:", 1)[1].rsplit(",", 1)[0]
     if data.endswith("errorHasStatus: true"):
+        STATUS_ANSWERS["error_status"] += 1
         return []
     payload = json.loads(data)
     return [it for part in (payload[2], payload[3]) if part and part[0] for it in part[0]]
@@ -229,7 +234,11 @@ def fetch_leg(q: LegQuery, budget: Budget, *, sleep_range=(3.0, 7.0), cache_dir=
         items = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):   # missing or half-written cache file = cache miss
         items = None
+    marker = path.with_suffix(".error_status")   # this leg's page was Google's error status: count it on cache reads too
+    if items is not None and marker.exists():
+        STATUS_ANSWERS["error_status"] += 1
     if items is None:
+        seen = STATUS_ANSWERS["error_status"]
         items, err = None, None
         for attempt in range(2):
             if not budget.take():
@@ -245,5 +254,7 @@ def fetch_leg(q: LegQuery, budget: Budget, *, sleep_range=(3.0, 7.0), cache_dir=
                 print(f"fetch {q.key()} attempt {attempt + 1}: {type(e).__name__}: {e}", file=sys.stderr)
         if items is None:
             raise FetchError(f"{type(err).__name__}: {err}")
+        if STATUS_ANSWERS["error_status"] > seen:
+            write_atomic(marker, "1")
         write_atomic(path, json.dumps(items))
     return [leg for it in items if (leg := to_leg(it, q.origin, q.dest, q.origin_tz, q.dest_tz))]

@@ -34,6 +34,15 @@ def test_garbled_page_is_a_fetch_error():
         parse_items("<html><body>unusual traffic</body></html>")
 
 
+def test_error_status_page_is_empty_and_counted():
+    from radar import flights as fl
+    page = ('<html><script class="ds:1">AF_initDataCallback({key: "ds:1", hash: "1", data:null, '
+            'errorHasStatus: true, sideChannel: {}});</script></html>')
+    before = fl.STATUS_ANSWERS["error_status"]
+    assert parse_items(page) == []
+    assert fl.STATUS_ANSWERS["error_status"] == before + 1
+
+
 CLASSES = load_scoring().trip_classes
 EVERY_DAY = {**CLASSES, "dayoff": {**CLASSES["dayoff"], "rotate_days": 1}}   # rotation off, to test roles
 
@@ -123,6 +132,21 @@ def test_corrupt_cache_file_is_a_miss(tmp_path):
     (tmp_path / f"{q.key()}.json").write_text("[[half-writ")
     with pytest.raises(FetchError, match="budget"):       # re-fetch attempted (no budget), no JSONDecodeError
         fetch_leg(q, Budget(max_attempts=0), cache_dir=tmp_path)
+
+
+def test_error_status_is_counted_again_from_cache(tmp_path, monkeypatch):
+    """A same-day re-run reads the leg from cache; Google's error status must still be counted (PR #14 review)."""
+    import radar.flights as fl
+    page = ('<html><script class="ds:1">AF_initDataCallback({key: "ds:1", hash: "1", data:null, '
+            'errorHasStatus: true, sideChannel: {}});</script></html>')
+    monkeypatch.setattr(fl, "_fetch_items", lambda q: fl.parse_items(page))
+    q = LegQuery("YYC", "YVR", date(2026, 12, 4))
+    fl.STATUS_ANSWERS["error_status"] = 0
+    assert fetch_leg(q, Budget(max_attempts=2), sleep_range=(0, 0), cache_dir=tmp_path) == []
+    assert fl.STATUS_ANSWERS["error_status"] == 1
+    fl.STATUS_ANSWERS["error_status"] = 0                   # the re-run resets the count
+    assert fetch_leg(q, Budget(max_attempts=0), cache_dir=tmp_path) == []   # cache hit, no network
+    assert fl.STATUS_ANSWERS["error_status"] == 1
 
 
 def test_every_query_allows_basic_fares_with_a_carry_on(monkeypatch):
