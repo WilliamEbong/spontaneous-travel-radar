@@ -1,5 +1,77 @@
 [
  {
+  "id": "2026-12-06_san_francisco_2027-02-27_mon-off",
+  "city": "san_francisco",
+  "city_name": "San Francisco",
+  "window_id": "2027-02-27_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "near_miss",
+  "status": "dropped",
+  "is_hit": false,
+  "scan_date": "2026-12-06",
+  "pass": 2,
+  "score_p1": 75,
+  "score_p2": 63,
+  "events_pts": null,
+  "final_score": null,
+  "score": 63,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 896,
+  "price_pp": 448,
+  "ladder": "good",
+  "total_cad": 1572.0,
+  "lodging_source": "hotel",
+  "drop_reason": "pass-2 score 63 cannot reach the hit line 80 even with 10 what's-on points",
+  "created": "2026-12-06T11:28:34+00:00",
+  "path_json": "hits/candidates/2026-12-06_san_francisco_2027-02-27_mon-off.json",
+  "path_md": "hits/candidates/2026-12-06_san_francisco_2027-02-27_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 25.35,
+    "max": 45,
+    "input": "complete trip $1,572 for two, 85% of what this route normally costs (~$1,855)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 12.73,
+    "max": 20,
+    "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop, 133-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 12:20 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.33,
+    "max": 10,
+    "input": "February/March normals: highs 16\u201317 \u00b0C, rain on 10 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "The Donatello, hotel, $308 a night all-in, total $616"
+   }
+  ]
+ },
+ {
   "id": "2026-12-04_los_angeles_2027-01-22_fri-off",
   "city": "los_angeles",
   "city_name": "Los Angeles",
