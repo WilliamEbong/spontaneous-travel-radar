@@ -6,16 +6,16 @@
   "window_id": "2027-02-12_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-07",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 81,
   "score_p2": 77,
-  "events_pts": null,
-  "final_score": null,
-  "score": 77,
+  "events_pts": 4.6,
+  "final_score": 82,
+  "score": 82,
   "hit_threshold": 80,
   "flights_cad_2pax": 770,
   "price_pp": 385,
@@ -23,9 +23,9 @@
   "total_cad": 1338.2,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-07T11:36:34+00:00",
-  "path_json": "hits/candidates/2026-12-07_san_francisco_2027-02-12_fri-off.json",
-  "path_md": "hits/candidates/2026-12-07_san_francisco_2027-02-12_fri-off.md",
+  "created": "2026-12-07T14:39:58+00:00",
+  "path_json": "hits/dry-run/2026-12-07_san_francisco_2027-02-12_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-07_san_francisco_2027-02-12_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -68,6 +68,13 @@
     "points": null,
     "max": null,
     "input": "The Donatello, hotel, $254 a night all-in, total $508"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 4.6,
+    "max": 10,
+    "input": "+4.6: Ferry Plaza Farmers Market, Ferry Building (+3), Black History Month in San Francisco (Museum of the African Diaspora and city listings) (+0.96), Kenny Barron, SFJAZZ Center (Miner Auditorium) (+0.6)"
    }
   ]
  },

@@ -1,0 +1,42 @@
+{
+ "city": "san_francisco",
+ "window_id": "2027-02-12_fri-off",
+ "researched": "2026-12-07",
+ "items": [
+  {
+   "name": "Kenny Barron, SFJAZZ Center (Miner Auditorium)",
+   "url": "https://www.sfjazz.org/tickets/productions/26-27/season-overview/",
+   "uniqueness": 2,
+   "fit": 1,
+   "price_cad": 70,
+   "famous": true,
+   "date": "2027-02-13",
+   "reason": "Jazz piano master in SFJAZZ's 2026-27 season, listed 12-14 Feb (Sun 14 Feb 1 pm matinee also listed); price estimated, page not reachable."
+  },
+  {
+   "name": "Ferry Plaza Farmers Market, Ferry Building",
+   "url": "https://www.ferrybuildingmarketplace.com/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 0,
+   "famous": true,
+   "date": "2027-02-13",
+   "reason": "The city's landmark Saturday farmers market on the waterfront, free to browse (Sat 13 Feb)."
+  },
+  {
+   "name": "Black History Month in San Francisco (Museum of the African Diaspora and city listings)",
+   "url": "https://www.sf.gov/black-history-month",
+   "uniqueness": 2,
+   "fit": 0.6,
+   "price_cad": 20,
+   "famous": false,
+   "reason": "February is Black History Month; MoAD in SoMa and the city's curated list run talks, art and food events (2027 programme not yet posted)."
+  }
+ ],
+ "negatives": [
+  "Valentine's Day and the US Presidents' Day long weekend (Mon 15 Feb): busier city, dearer rooms and restaurants.",
+  "One stop each way, and the flight home leaves SFO at 05:40 on Sunday.",
+  "Airbnb could not be checked from this session; sfjazz.org and funcheap were blocked, so finds come from search listings only."
+ ],
+ "airbnb": {"hint": "Airbnb not reachable"}
+}
