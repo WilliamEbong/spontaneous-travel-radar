@@ -81,6 +81,29 @@ class Budget:
 
 STATUS_ANSWERS = {"error_status": 0}   # pages Google answered with errorHasStatus (counted as "no flights"); reset per scan
 
+# Backlog item 6: after a fresh error-status page, wait longer before the next query (step x pages in a row, at most
+# ERROR_PAUSE_MAX_S each), within ERROR_PAUSE_CAP_S extra per scan so the scan stays inside the job timeout.
+# No extra requests: the page is not fetched again. Reset per scan, like STATUS_ANSWERS.
+ERROR_PAUSE_MAX_S = 60.0
+ERROR_PAUSE_CAP_S = 30 * 60.0
+ERROR_PAUSE = {"in_a_row": 0, "total_s": 0.0}
+
+
+def reset_error_pause() -> None:
+    ERROR_PAUSE.update(in_a_row=0, total_s=0.0)
+
+
+def _pause_after_page(was_error: bool, step_s: float) -> None:
+    """Longer wait after an error-status page, growing while they come in a row; a good page resets the row."""
+    if not was_error:
+        ERROR_PAUSE["in_a_row"] = 0
+        return
+    ERROR_PAUSE["in_a_row"] += 1
+    wait = min(step_s * ERROR_PAUSE["in_a_row"], ERROR_PAUSE_MAX_S, ERROR_PAUSE_CAP_S - ERROR_PAUSE["total_s"])
+    if wait > 0:
+        ERROR_PAUSE["total_s"] += wait
+        time.sleep(wait)
+
 
 def parse_items(html: str) -> list:
     """Raw itinerary items from a Google Flights page: best list + other list. A page flagged errorHasStatus reads
@@ -227,8 +250,10 @@ def slim(it) -> list | None:
         return None
 
 
-def fetch_leg(q: LegQuery, budget: Budget, *, sleep_range=(3.0, 7.0), cache_dir=None, retry_wait=30.0) -> list[Leg]:
-    """Cached per scan day; every network attempt (retries too) takes one unit of budget."""
+def fetch_leg(q: LegQuery, budget: Budget, *, sleep_range=(3.0, 7.0), cache_dir=None, retry_wait=30.0,
+              error_pause_step=0.0) -> list[Leg]:
+    """Cached per scan day; every network attempt (retries too) takes one unit of budget. With error_pause_step > 0
+    (live scans), a fresh error-status page is followed by a longer pause (_pause_after_page); cache reads never pause."""
     path = Path(cache_dir or f"data/cache/{date.today()}") / f"{q.key()}.json"
     try:
         items = json.loads(path.read_text(encoding="utf-8"))
@@ -254,7 +279,10 @@ def fetch_leg(q: LegQuery, budget: Budget, *, sleep_range=(3.0, 7.0), cache_dir=
                 print(f"fetch {q.key()} attempt {attempt + 1}: {type(e).__name__}: {e}", file=sys.stderr)
         if items is None:
             raise FetchError(f"{type(err).__name__}: {err}")
-        if STATUS_ANSWERS["error_status"] > seen:
+        was_error = STATUS_ANSWERS["error_status"] > seen
+        if was_error:
             write_atomic(marker, "1")
         write_atomic(path, json.dumps(items))
+        if error_pause_step > 0:
+            _pause_after_page(was_error, error_pause_step)
     return [leg for it in items if (leg := to_leg(it, q.origin, q.dest, q.origin_tz, q.dest_tz))]

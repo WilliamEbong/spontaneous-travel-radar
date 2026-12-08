@@ -15,7 +15,7 @@ from pathlib import Path
 
 from radar.config import load_cities, load_days_off, load_holidays, load_interests, load_references, load_scoring
 from radar.export import write_digests_index, write_history_csvs, write_hits_index, write_latest, write_series, write_weekly_summary
-from radar.flights import HOME, STATUS_ANSWERS, Budget, FetchError, build_queries, fetch_leg
+from radar.flights import ERROR_PAUSE, HOME, STATUS_ANSWERS, Budget, FetchError, build_queries, fetch_leg, reset_error_pause
 from radar.hits import candidate_id, fare_dropped, finalize, pass2, previous_candidate, write_candidate
 from radar.hotels import check_lodging, used_this_month
 from radar.itineraries import assemble, back_ok, out_ok
@@ -61,6 +61,7 @@ def scan(args) -> int:
     flight_cache = Path(OFFLINE_DIR) if args.offline else day_cache
     budget = Budget(0 if args.offline else args.budget)
     STATUS_ANSWERS["error_status"] = 0
+    reset_error_pause()
     legs, errors, skipped, cache_hits, streak, blocked = {}, [], 0, 0, 0, False
     for q in queries:
         cached = (flight_cache / f"{q.key()}.json").exists()
@@ -69,7 +70,8 @@ def scan(args) -> int:
             continue
         try:
             legs[(q.trip_class, q.origin, q.dest, q.day)] = fetch_leg(q, budget, cache_dir=flight_cache,
-                                                        sleep_range=(0, 0) if args.offline else (3.0, 7.0))
+                                                        sleep_range=(0, 0) if args.offline else (3.0, 7.0),
+                                                        error_pause_step=0.0 if args.offline else 20.0)
             cache_hits += cached
             streak = 0
         except FetchError as e:
@@ -178,6 +180,7 @@ def scan(args) -> int:
         "fetch_errors": errors[:50], "blocked": blocked, "no_nonstop": no_nonstop,
         "windows": len(windows), "city_windows_with_trips": len(winners), "history_rows": len(rows),
         "funnel": funnel, "error_status_answers": STATUS_ANSWERS["error_status"],
+        "error_pause_min": round(ERROR_PAUSE["total_s"] / 60, 1),
         "candidates": sum(x.candidate for x in winners), "pass2_checks": checks, "serpapi_lookups": lookups,
         "serpapi_used_this_month": used_this_month(today.strftime("%Y-%m")), "serpapi_cap": s.serpapi_monthly_cap,
         "host": "github-actions" if os.environ.get("GITHUB_ACTIONS") else ("offline" if args.offline else "local"),

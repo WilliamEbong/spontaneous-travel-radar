@@ -49,7 +49,7 @@ Every item stays inside section C's allowed files; none touches anything on C's 
 
 **Done when:** both scan commands show both forms and no other README line changes.
 
-## 6. Pause the scan when Google answers with its error page
+## 6. Pause the scan when Google answers with its error page (done (iter 2026-12-08))
 
 **Who notices:** William, on most days since 4 Dec: trips found fell from about 175 a day (1-3 Dec) to 27, 67, 26 and 70 (4-7 Dec), while coverage stayed at 99-100%. The first scan to count them (7 Dec, after #14) shows 426 of the 443 empty flight answers were Google's error-status page (`errorHasStatus`), not real empty days; the weekend class found 0 trips. Today `fetch_leg` treats that page as a normal answer and goes straight on to the next query, 3-7 s later.
 
