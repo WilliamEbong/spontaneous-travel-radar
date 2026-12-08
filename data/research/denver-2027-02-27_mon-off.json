@@ -1,0 +1,45 @@
+{
+ "city": "denver",
+ "window_id": "2027-02-27_mon-off",
+ "researched": "2026-12-08",
+ "items": [
+  {
+   "name": "Tools of the Trade: A Lifetime of Materials and Techniques, Clyfford Still Museum",
+   "url": "https://clyffordstillmuseum.org/exhibitions/tools-of-the-trade/",
+   "uniqueness": 2,
+   "fit": 0.7,
+   "price_cad": 25,
+   "famous": false,
+   "reason": "Opens Sat 27 Feb 2027, the day you land; a museum devoted to one painter exists only here.",
+   "date": "2027-02-27"
+  },
+  {
+   "name": "Celebrating 15 Years: 15 New Paintings in 15 Months, Clyfford Still Museum",
+   "url": "https://clyffordstillmuseum.org/exhibitions/15-new-paintings/",
+   "uniqueness": 2,
+   "fit": 0.6,
+   "price_cad": 25,
+   "famous": false,
+   "reason": "Rotating display of rarely seen Still paintings, same ticket."
+  },
+  {
+   "name": "RiNo Art District murals",
+   "url": "https://rinoartdistrict.org/",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Free self-guided walk through Denver's street-art district, next to the lodging area."
+  }
+ ],
+ "negatives": [
+  "One stop each way (Air Canada out, Delta back with a 05:20 start), about 16 waking hours on the ground.",
+  "Denver Art Museum's Atomic Age show closes 21 Feb and the Still in Sound show 14 Feb, both before the trip.",
+  "MINExchange convention starts 28 Feb at the Colorado Convention Center, which can push downtown hotel prices up.",
+  "No hip-hop, R&B or jazz show listed yet for 27-28 Feb 2027.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}

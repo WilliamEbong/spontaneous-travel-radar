@@ -1,0 +1,572 @@
+{
+ "id": "2026-12-08_denver_2027-02-27_mon-off",
+ "scan_date": "2026-12-08",
+ "created": "2026-12-08T14:41:32+00:00",
+ "mode": "dry-run",
+ "stage": "hit",
+ "status": "done",
+ "drop_reason": null,
+ "is_hit": true,
+ "city": "denver",
+ "city_name": "Denver",
+ "window_id": "2027-02-27_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-02-27",
+  "check_out": "2027-03-01",
+  "nights": 2
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "DEN",
+   "dep": "2027-02-27T06:45:00-06:00",
+   "arr": "2027-02-27T12:43:00-07:00",
+   "airlines": [
+    "AC"
+   ],
+   "flight_numbers": [
+    "AC 201",
+    "AC 574"
+   ],
+   "stops": 1,
+   "layover_min": 133,
+   "duration_min": 418,
+   "price_cad_2pax": 637
+  },
+  "back": {
+   "from": "DEN",
+   "to": "YYC",
+   "dep": "2027-03-01T05:20:00-07:00",
+   "arr": "2027-03-01T12:45:00-06:00",
+   "airlines": [
+    "DL"
+   ],
+   "flight_numbers": [
+    "DL 2544",
+    "DL 3705"
+   ],
+   "stops": 1,
+   "layover_min": 142,
+   "duration_min": 385,
+   "price_cad_2pax": 419
+  },
+  "cad_2pax": 1056,
+  "price_pp": 528
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 678,
+  "good": 764,
+  "typical": 830,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 2219.44,
+ "transfers_cad": 56,
+ "conv_pts": 5,
+ "hours_on_ground": 16.1,
+ "airport_to_core_min": 40,
+ "weather": {
+  "score": 7.3,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 16.1,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   1,
+   1
+  ],
+  "layover_min": 142,
+  "airport_to_core_min": 40,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "one stop each way, 142-min layover (5)",
+   "airport 40 min from downtown",
+   "no car needed",
+   "lands 12:43"
+  ],
+  "city_name": "Denver",
+  "rank": 7,
+  "nights": 2,
+  "weather": {
+   "score": 7.322222222222222,
+   "source": "normals",
+   "highs": [
+    8.1,
+    8.1,
+    12.7
+   ],
+   "precip": [
+    16.666666666666664,
+    16.666666666666664,
+    20.0
+   ],
+   "months": [
+    "February",
+    "March"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 678,
+   "good": 764,
+   "typical": 830
+  }
+ },
+ "pass1": {
+  "score": 78,
+  "components": {
+   "price": 45.0,
+   "time": 10.4,
+   "convenience": 5.0,
+   "city": 10.5,
+   "weather": 7.32
+  },
+  "lodging_cad": 373.52,
+  "lodging_source": "estimate",
+  "total_cad": 1485.52,
+  "share": 0.6693,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,486 for two, 67% of what this route normally costs (~$2,219)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.4,
+    "max": 20,
+    "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 142-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 12:43"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Denver, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 7.32,
+    "max": 10,
+    "input": "February/March normals: highs 8\u201313 \u00b0C, rain on 5 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "Renaissance Denver Downtown City Center Hotel",
+    "link": "https://www.marriott.com/en-us/hotels/dendr-renaissance-denver-downtown-city-center-hotel/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 339.0,
+    "currency": "USD",
+    "total_cad": 474.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 147,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 0.9,
+    "fringe": false,
+    "deal": "23% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 76,
+    "trip_total_cad": 1586.6
+   },
+   {
+    "kind": "hotel",
+    "name": "Le M\u00e9ridien Denver Downtown",
+    "link": "https://www.marriott.com/en-us/hotels/denmd-le-meridien-denver-downtown/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 344.0,
+    "currency": "USD",
+    "total_cad": 481.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 149,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 0.6,
+    "fringe": false,
+    "deal": "44% less than usual",
+    "deal_label": "Great Deal",
+    "detail": "4:00 PM",
+    "trip_score": 76,
+    "trip_total_cad": 1593.6
+   },
+   {
+    "kind": "hotel",
+    "name": "Populus Denver",
+    "link": "https://populusdenver.com/",
+    "total": 350.0,
+    "currency": "USD",
+    "total_cad": 490.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 151,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 0.1,
+    "fringe": false,
+    "deal": "42% less than usual",
+    "deal_label": "Great Deal",
+    "detail": "4:00 PM",
+    "trip_score": 75,
+    "trip_total_cad": 1602.0
+   },
+   {
+    "kind": "hotel",
+    "name": "Grand Hyatt Denver",
+    "link": "https://www.hyatt.com/grand-hyatt/en-US/denrd-grand-hyatt-denver?src=corp_lclb_google_seo_denrd&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "total": 354.0,
+    "currency": "USD",
+    "total_cad": 495.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 153,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 0.7,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 75,
+    "trip_total_cad": 1607.6
+   },
+   {
+    "kind": "hotel",
+    "name": "The Source Hotel",
+    "link": "https://www.thesourcehotel.com/",
+    "total": 338.0,
+    "currency": "USD",
+    "total_cad": 473.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 146,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 3.4,
+    "fringe": true,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 73,
+    "trip_total_cad": 1585.2
+   },
+   {
+    "kind": "hotel",
+    "name": "Hotel Teatro",
+    "link": "https://www.hotelteatro.com/",
+    "total": 378.0,
+    "currency": "USD",
+    "total_cad": 529.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 163,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 1.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 73,
+    "trip_total_cad": 1641.2
+   },
+   {
+    "kind": "hotel",
+    "name": "Kimpton Monaco Denver",
+    "link": "https://www.monaco-denver.com/?&cm_mmc=WEB-_-KI-_-AMER-_-EN-_-EV-_-Google%20Business%20Profile-_-DD-_-monaco%20denver",
+    "total": 380.0,
+    "currency": "USD",
+    "total_cad": 532.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 169,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 73,
+    "trip_total_cad": 1644.0
+   },
+   {
+    "kind": "hotel",
+    "name": "Gravity Haus Denver Hotel",
+    "link": "https://gravityhaus.com/locations/gravity-haus-denver-hotel",
+    "total": 351.0,
+    "currency": "USD",
+    "total_cad": 491.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 154,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 3.4,
+    "fringe": true,
+    "deal": "20% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 72,
+    "trip_total_cad": 1603.4
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 43.02,
+   "time": 10.4,
+   "convenience": 5.0,
+   "city": 10.5,
+   "weather": 7.32
+  },
+  "score": 76,
+  "total_cad": 1586.6,
+  "share": 0.7149,
+  "lodging_cad": 474.6,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.02,
+    "max": 45,
+    "input": "complete trip $1,587 for two, 71% of what this route normally costs (~$2,219)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.4,
+    "max": 20,
+    "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 142-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 12:43 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Denver, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 7.32,
+    "max": 10,
+    "input": "February/March normals: highs 8\u201313 \u00b0C, rain on 5 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Renaissance Denver Downtown City Center Hotel, hotel, $237 a night all-in, total $475 (Google: 23% less than usual)"
+   }
+  ]
+ },
+ "pass3": {
+  "events_pts": 3.7,
+  "items": [
+   {
+    "name": "Tools of the Trade: A Lifetime of Materials and Techniques, Clyfford Still Museum",
+    "url": "https://clyffordstillmuseum.org/exhibitions/tools-of-the-trade/",
+    "uniqueness": 2,
+    "fit": 0.7,
+    "price_cad": 25,
+    "famous": false,
+    "reason": "Opens Sat 27 Feb 2027, the day you land; a museum devoted to one painter exists only here.",
+    "date": "2027-02-27",
+    "affordability": 0.8,
+    "points": 1.12
+   },
+   {
+    "name": "Celebrating 15 Years: 15 New Paintings in 15 Months, Clyfford Still Museum",
+    "url": "https://clyffordstillmuseum.org/exhibitions/15-new-paintings/",
+    "uniqueness": 2,
+    "fit": 0.6,
+    "price_cad": 25,
+    "famous": false,
+    "reason": "Rotating display of rarely seen Still paintings, same ticket.",
+    "affordability": 0.8,
+    "points": 0.96
+   },
+   {
+    "name": "RiNo Art District murals",
+    "url": "https://rinoartdistrict.org/",
+    "uniqueness": 2,
+    "fit": 0.8,
+    "price_cad": 0,
+    "famous": false,
+    "reason": "Free self-guided walk through Denver's street-art district, next to the lodging area.",
+    "affordability": 1.0,
+    "points": 1.6
+   }
+  ],
+  "negatives": [
+   "One stop each way (Air Canada out, Delta back with a 05:20 start), about 16 waking hours on the ground.",
+   "Denver Art Museum's Atomic Age show closes 21 Feb and the Still in Sound show 14 Feb, both before the trip.",
+   "MINExchange convention starts 28 Feb at the Colorado Convention Center, which can push downtown hotel prices up.",
+   "No hip-hop, R&B or jazz show listed yet for 27-28 Feb 2027.",
+   "Airbnb could not be checked from this session."
+  ],
+  "airbnb": {
+   "hint": "Airbnb not reachable"
+  },
+  "airbnb_used": false,
+  "research": "data/research/denver-2027-02-27_mon-off.json",
+  "researched": "2026-12-08",
+  "components": {
+   "price": 43.02,
+   "time": 10.4,
+   "convenience": 5.0,
+   "city": 10.5,
+   "weather": 7.32
+  },
+  "score": 76,
+  "total_cad": 1586.6,
+  "share": 0.7149,
+  "lodging_cad": 474.6,
+  "lodging_source": "hotel",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.02,
+    "max": 45,
+    "input": "complete trip $1,587 for two, 71% of what this route normally costs (~$2,219)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.4,
+    "max": 20,
+    "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 142-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 12:43 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Denver, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 7.32,
+    "max": 10,
+    "input": "February/March normals: highs 8\u201313 \u00b0C, rain on 5 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Renaissance Denver Downtown City Center Hotel, hotel, $237 a night all-in, total $475 (Google: 23% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 3.7,
+    "max": 10,
+    "input": "+3.7: RiNo Art District murals (+1.6), Tools of the Trade: A Lifetime of Materials and Techniques, Clyfford Still Museum (+1.12), Celebrating 15 Years: 15 New Paintings in 15 Months, Clyfford Still Museum (+0.96)"
+   }
+  ]
+ },
+ "final_score": 80,
+ "score": 80,
+ "total_cad": 1586.6,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 43.02,
+   "max": 45,
+   "input": "complete trip $1,587 for two, 71% of what this route normally costs (~$2,219)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 10.4,
+   "max": 20,
+   "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 5.0,
+   "max": 10,
+   "input": "one stop each way, 142-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 12:43 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 10.5,
+   "max": 15,
+   "input": "Denver, rank 7/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 7.32,
+   "max": 10,
+   "input": "February/March normals: highs 8\u201313 \u00b0C, rain on 5 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "Renaissance Denver Downtown City Center Hotel, hotel, $237 a night all-in, total $475 (Google: 23% less than usual)"
+  },
+  {
+   "key": "whats_on",
+   "label": "What's on",
+   "points": 3.7,
+   "max": 10,
+   "input": "+3.7: RiNo Art District murals (+1.6), Tools of the Trade: A Lifetime of Materials and Techniques, Clyfford Still Museum (+1.12), Celebrating 15 Years: 15 New Paintings in 15 Months, Clyfford Still Museum (+0.96)"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20DEN%20from%20YYC%20on%202027-02-27%20through%202027-03-01",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20LoDo%2C%20Denver%202027-02-27%20to%202027-03-01",
+  "airbnb": "https://www.airbnb.ca/s/LoDo%2C%20Denver/homes?checkin=2027-02-27&checkout=2027-03-01&adults=2"
+ }
+}

@@ -1,93 +1,21 @@
 [
  {
-  "id": "2026-12-08_los_angeles_2027-01-30_mon-off",
-  "city": "los_angeles",
-  "city_name": "Los Angeles",
-  "window_id": "2027-01-30_mon-off",
-  "trip_class": "dayoff",
-  "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
-  "scan_date": "2026-12-08",
-  "pass": 2,
-  "score_p1": 76,
-  "score_p2": 87,
-  "events_pts": null,
-  "final_score": null,
-  "score": 87,
-  "hit_threshold": 80,
-  "flights_cad_2pax": 1013,
-  "price_pp": 506,
-  "ladder": "good",
-  "total_cad": 1764.8,
-  "lodging_source": "hotel",
-  "drop_reason": null,
-  "created": "2026-12-08T11:44:03+00:00",
-  "path_json": "hits/candidates/2026-12-08_los_angeles_2027-01-30_mon-off.json",
-  "path_md": "hits/candidates/2026-12-08_los_angeles_2027-01-30_mon-off.md",
-  "breakdown": [
-   {
-    "key": "price",
-    "label": "Price",
-    "points": 45.0,
-    "max": 45,
-    "input": "complete trip $1,765 for two, 70% of what this route normally costs (~$2,525)"
-   },
-   {
-    "key": "time",
-    "label": "Time there",
-    "points": 14.95,
-    "max": 20,
-    "input": "23 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-   },
-   {
-    "key": "convenience",
-    "label": "Convenience",
-    "points": 8.0,
-    "max": 10,
-    "input": "non-stop both ways (10) \u00b7 airport 50 min from downtown (\u22122) \u00b7 no car needed \u00b7 lands 21:20 \u00b7 central room"
-   },
-   {
-    "key": "city",
-    "label": "City",
-    "points": 10.5,
-    "max": 15,
-    "input": "Los Angeles, rank 7/10"
-   },
-   {
-    "key": "weather",
-    "label": "Weather",
-    "points": 9.0,
-    "max": 10,
-    "input": "January/February normals: highs 20 \u00b0C, rain on 6 of 30 days"
-   },
-   {
-    "key": "lodging",
-    "label": "Lodging",
-    "points": null,
-    "max": null,
-    "input": "STILE Downtown Los Angeles, hotel, $213 a night all-in, total $640"
-   }
-  ]
- },
- {
   "id": "2026-12-08_denver_2027-02-27_mon-off",
   "city": "denver",
   "city_name": "Denver",
   "window_id": "2027-02-27_mon-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-08",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 78,
   "score_p2": 76,
-  "events_pts": null,
-  "final_score": null,
-  "score": 76,
+  "events_pts": 3.7,
+  "final_score": 80,
+  "score": 80,
   "hit_threshold": 80,
   "flights_cad_2pax": 1056,
   "price_pp": 528,
@@ -95,9 +23,9 @@
   "total_cad": 1586.6,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-08T11:44:01+00:00",
-  "path_json": "hits/candidates/2026-12-08_denver_2027-02-27_mon-off.json",
-  "path_md": "hits/candidates/2026-12-08_denver_2027-02-27_mon-off.md",
+  "created": "2026-12-08T14:41:32+00:00",
+  "path_json": "hits/dry-run/2026-12-08_denver_2027-02-27_mon-off.json",
+  "path_md": "hits/dry-run/2026-12-08_denver_2027-02-27_mon-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -140,6 +68,92 @@
     "points": null,
     "max": null,
     "input": "Renaissance Denver Downtown City Center Hotel, hotel, $237 a night all-in, total $475 (Google: 23% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 3.7,
+    "max": 10,
+    "input": "+3.7: RiNo Art District murals (+1.6), Tools of the Trade: A Lifetime of Materials and Techniques, Clyfford Still Museum (+1.12), Celebrating 15 Years: 15 New Paintings in 15 Months, Clyfford Still Museum (+0.96)"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08_los_angeles_2027-01-30_mon-off",
+  "city": "los_angeles",
+  "city_name": "Los Angeles",
+  "window_id": "2027-01-30_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
+  "scan_date": "2026-12-08",
+  "pass": 3,
+  "score_p1": 76,
+  "score_p2": 87,
+  "events_pts": 6.0,
+  "final_score": 93,
+  "score": 93,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 1013,
+  "price_pp": 506,
+  "ladder": "good",
+  "total_cad": 1764.8,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-08T14:41:32+00:00",
+  "path_json": "hits/dry-run/2026-12-08_los_angeles_2027-01-30_mon-off.json",
+  "path_md": "hits/dry-run/2026-12-08_los_angeles_2027-01-30_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,765 for two, 70% of what this route normally costs (~$2,525)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 14.95,
+    "max": 20,
+    "input": "23 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 8.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 50 min from downtown (\u22122) \u00b7 no car needed \u00b7 lands 21:20 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Los Angeles, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 9.0,
+    "max": 10,
+    "input": "January/February normals: highs 20 \u00b0C, rain on 6 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "STILE Downtown Los Angeles, hotel, $213 a night all-in, total $640"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 6.0,
+    "max": 10,
+    "input": "+6: Grand Central Market, Downtown LA (+3), Huguette Caland: A Life in a Few Lines, Hammer Museum (+1.6), Life, Liberty, and Los Angeles, Autry Museum (+1.12), Jazz at Lincoln Center: World on a String, Carpenter Performing Arts Center, Long Beach (+0.3)"
    }
   ]
  },
@@ -150,16 +164,16 @@
   "window_id": "2027-01-30_mon-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-08",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 82,
   "score_p2": 74,
-  "events_pts": null,
-  "final_score": null,
-  "score": 74,
+  "events_pts": 10,
+  "final_score": 84,
+  "score": 84,
   "hit_threshold": 80,
   "flights_cad_2pax": 791,
   "price_pp": 396,
@@ -167,9 +181,9 @@
   "total_cad": 1422.2,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-08T11:43:55+00:00",
-  "path_json": "hits/candidates/2026-12-08_san_francisco_2027-01-30_mon-off.json",
-  "path_md": "hits/candidates/2026-12-08_san_francisco_2027-01-30_mon-off.md",
+  "created": "2026-12-08T14:41:32+00:00",
+  "path_json": "hits/dry-run/2026-12-08_san_francisco_2027-01-30_mon-off.json",
+  "path_md": "hits/dry-run/2026-12-08_san_francisco_2027-01-30_mon-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -212,6 +226,13 @@
     "points": null,
     "max": null,
     "input": "Hotel Emblem San Francisco, hotel, $286 a night all-in, total $571 (Google: 20% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 10,
+    "max": 10,
+    "input": "+10: Chinatown Flower Market Fair, Grant Avenue (+3), Ferry Plaza Farmers Market, Ferry Building (+3), Terence Blanchard residency, SFJAZZ Center (Miner Auditorium) (+1.2), Rose B. Simpson: LEXICON, de Young Museum (+1.2), Treasures of the Pharaohs, de Young Museum (+0.96), Ponte City: Mikhael Subotzky and Patrick Waterhouse, SFMOMA (+0.96)"
    }
   ]
  },

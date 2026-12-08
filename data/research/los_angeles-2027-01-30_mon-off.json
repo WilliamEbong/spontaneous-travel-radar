@@ -1,0 +1,53 @@
+{
+ "city": "los_angeles",
+ "window_id": "2027-01-30_mon-off",
+ "researched": "2026-12-08",
+ "items": [
+  {
+   "name": "Grand Central Market, Downtown LA",
+   "url": "https://www.grandcentralmarket.com/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 0,
+   "famous": true,
+   "reason": "LA's century-old food hall a short walk from the Downtown hotels; free to wander, open all weekend."
+  },
+  {
+   "name": "Huguette Caland: A Life in a Few Lines, Hammer Museum",
+   "url": "https://hammer.ucla.edu/",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Survey of the Lebanese painter, on until 28 Feb 2027; Hammer admission is free."
+  },
+  {
+   "name": "Life, Liberty, and Los Angeles, Autry Museum",
+   "url": "https://theautry.org/",
+   "uniqueness": 2,
+   "fit": 0.7,
+   "price_cad": 22,
+   "famous": false,
+   "reason": "LA history show in its final weekend (closes 31 Jan 2027); adult ticket about US$16, estimated.",
+   "date": "2027-01-31"
+  },
+  {
+   "name": "Jazz at Lincoln Center: World on a String, Carpenter Performing Arts Center, Long Beach",
+   "url": "https://www.jazznearyou.com/losangeles/events/jazz-at-lincoln-center-presents-world-on-a-string-at-carpenter-performing-arts-center-on-january-31",
+   "uniqueness": 1,
+   "fit": 1,
+   "price_cad": 70,
+   "famous": true,
+   "reason": "Big-band jazz Sun 31 Jan 18:00, but a touring show about 40 min south of Downtown; price estimated.",
+   "date": "2027-01-31"
+  }
+ ],
+ "negatives": [
+  "LACMA's Brockman Gallery show (Black LA art, 1967-1990) closes 24 Jan, the week before.",
+  "No hip-hop, R&B or Afrobeats show listed yet for 29-31 Jan 2027.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}
