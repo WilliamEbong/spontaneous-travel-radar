@@ -1,0 +1,449 @@
+{
+ "id": "2026-12-08_los_angeles_2027-01-30_mon-off",
+ "scan_date": "2026-12-08",
+ "created": "2026-12-08T11:44:03+00:00",
+ "mode": "dry-run",
+ "stage": "candidate",
+ "status": "awaiting_pass3",
+ "drop_reason": null,
+ "is_hit": false,
+ "city": "los_angeles",
+ "city_name": "Los Angeles",
+ "window_id": "2027-01-30_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-01-29",
+  "check_out": "2027-02-01",
+  "nights": 3
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "LAX",
+   "dep": "2027-01-29T19:55:00-06:00",
+   "arr": "2027-01-29T21:20:00-08:00",
+   "airlines": [
+    "WS"
+   ],
+   "flight_numbers": [
+    "WS 1024"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 205,
+   "price_cad_2pax": 535
+  },
+  "back": {
+   "from": "LAX",
+   "to": "YYC",
+   "dep": "2027-02-01T07:00:00-08:00",
+   "arr": "2027-02-01T12:15:00-06:00",
+   "airlines": [
+    "WS"
+   ],
+   "flight_numbers": [
+    "WS 1021"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 195,
+   "price_cad_2pax": 478
+  },
+  "cad_2pax": 1013,
+  "price_pp": 506
+ },
+ "ladder": {
+  "label": "good",
+  "exceptional": 504,
+  "good": 572,
+  "typical": 646,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 2524.56,
+ "transfers_cad": 112,
+ "conv_pts": 8,
+ "hours_on_ground": 23.2,
+ "airport_to_core_min": 50,
+ "weather": {
+  "score": 9.0,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 23.2,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   0
+  ],
+  "layover_min": 0,
+  "airport_to_core_min": 50,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "non-stop both ways (10)",
+   "airport 50 min from downtown (\u22122)",
+   "no car needed",
+   "lands 21:20"
+  ],
+  "city_name": "Los Angeles",
+  "rank": 7,
+  "nights": 3,
+  "weather": {
+   "score": 9.0,
+   "source": "normals",
+   "highs": [
+    20.0,
+    20.0,
+    20.4
+   ],
+   "precip": [
+    20.0,
+    20.0,
+    20.0
+   ],
+   "months": [
+    "January",
+    "February"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 504,
+   "good": 572,
+   "typical": 646
+  }
+ },
+ "pass1": {
+  "score": 76,
+  "components": {
+   "price": 33.89,
+   "time": 14.95,
+   "convenience": 8.0,
+   "city": 10.5,
+   "weather": 9.0
+  },
+  "lodging_cad": 852.6,
+  "lodging_source": "estimate",
+  "total_cad": 1977.6,
+  "share": 0.7833,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 33.89,
+    "max": 45,
+    "input": "complete trip $1,978 for two, 78% of what this route normally costs (~$2,525)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 14.95,
+    "max": 20,
+    "input": "23 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 8.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 50 min from downtown (\u22122) \u00b7 no car needed \u00b7 lands 21:20"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Los Angeles, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 9.0,
+    "max": 10,
+    "input": "January/February normals: highs 20 \u00b0C, rain on 6 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "STILE Downtown Los Angeles",
+    "link": "https://www.stayinstile.com/",
+    "total": 457.0,
+    "currency": "USD",
+    "total_cad": 639.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 129,
+    "rating": 4.4,
+    "stars": 5,
+    "km": 1.7,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 87,
+    "trip_total_cad": 1764.8
+   },
+   {
+    "kind": "hotel",
+    "name": "citizenM Los Angeles Downtown",
+    "link": "https://www.marriott.com/en-us/hotels/laxzd-citizenm-los-angeles-downtown/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 477.0,
+    "currency": "USD",
+    "total_cad": 667.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 137,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 0.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "2:00 PM",
+    "trip_score": 86,
+    "trip_total_cad": 1792.8
+   },
+   {
+    "kind": "rental",
+    "name": "Good Shepard Homestay",
+    "link": "https://www.booking.com/hotel/us/good-shepard-homestay.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-10996193&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-10996193_grp-1_gendate-20261204",
+    "total": 427.0,
+    "currency": "USD",
+    "total_cad": 597.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 124,
+    "rating": 4.6,
+    "stars": null,
+    "km": 3.6,
+    "fringe": true,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Sleeps 2, 1 bathroom",
+    "trip_score": 84,
+    "trip_total_cad": 1722.8
+   },
+   {
+    "kind": "hotel",
+    "name": "One Lux Stay HWH Downtown Los Angeles",
+    "link": "https://oneluxstay.com/losangeles/hwh",
+    "total": 515.0,
+    "currency": "USD",
+    "total_cad": 721.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 172,
+    "rating": 4.6,
+    "stars": 4,
+    "km": 0.5,
+    "fringe": false,
+    "deal": "18% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 83,
+    "trip_total_cad": 1846.0
+   },
+   {
+    "kind": "rental",
+    "name": "Suite, Arts District, 90013",
+    "link": "https://monthier.hospitable.rentals/property/1-bed-suite-in-little-tokyo#availability",
+    "total": 542.0,
+    "currency": "USD",
+    "total_cad": 758.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 157,
+    "rating": 4.4,
+    "stars": null,
+    "km": 1.1,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 81,
+    "trip_total_cad": 1883.8
+   },
+   {
+    "kind": "hotel",
+    "name": "The Hoxton, Downtown LA",
+    "link": "https://thehoxton.com/downtown-la",
+    "total": 590.0,
+    "currency": "USD",
+    "total_cad": 826.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 169,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.9,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "2:00 PM",
+    "trip_score": 78,
+    "trip_total_cad": 1951.0
+   },
+   {
+    "kind": "rental",
+    "name": "Modern DTLA 1 bedroom Loft Apartment",
+    "link": "https://www.booking.com/hotel/us/modern-dtla-1-bedroom-loft-apartment.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-17586060&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-17586060_grp-0_gendate-20261204",
+    "total": 595.0,
+    "currency": "USD",
+    "total_cad": 833.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 176,
+    "rating": 5.0,
+    "stars": null,
+    "km": 1.4,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 3",
+    "trip_score": 77,
+    "trip_total_cad": 1958.0
+   },
+   {
+    "kind": "rental",
+    "name": "City View Suite - DTLA by Monthier - One-Bedroom Apartment",
+    "link": "",
+    "total": 601.0,
+    "currency": "USD",
+    "total_cad": 841.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 200,
+    "rating": 4.45,
+    "stars": null,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 77,
+    "trip_total_cad": 1966.4
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 45.0,
+   "time": 14.95,
+   "convenience": 8.0,
+   "city": 10.5,
+   "weather": 9.0
+  },
+  "score": 87,
+  "total_cad": 1764.8,
+  "share": 0.6991,
+  "lodging_cad": 639.8,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,765 for two, 70% of what this route normally costs (~$2,525)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 14.95,
+    "max": 20,
+    "input": "23 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 8.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 50 min from downtown (\u22122) \u00b7 no car needed \u00b7 lands 21:20 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Los Angeles, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 9.0,
+    "max": 10,
+    "input": "January/February normals: highs 20 \u00b0C, rain on 6 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "STILE Downtown Los Angeles, hotel, $213 a night all-in, total $640"
+   }
+  ]
+ },
+ "pass3": null,
+ "final_score": null,
+ "score": 87,
+ "total_cad": 1764.8,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 45.0,
+   "max": 45,
+   "input": "complete trip $1,765 for two, 70% of what this route normally costs (~$2,525)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 14.95,
+   "max": 20,
+   "input": "23 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 8.0,
+   "max": 10,
+   "input": "non-stop both ways (10) \u00b7 airport 50 min from downtown (\u22122) \u00b7 no car needed \u00b7 lands 21:20 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 10.5,
+   "max": 15,
+   "input": "Los Angeles, rank 7/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 9.0,
+   "max": 10,
+   "input": "January/February normals: highs 20 \u00b0C, rain on 6 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "STILE Downtown Los Angeles, hotel, $213 a night all-in, total $640"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20LAX%20from%20YYC%20on%202027-01-29%20through%202027-02-01",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Downtown%20Los%20Angeles%2C%20Los%20Angeles%202027-01-29%20to%202027-02-01",
+  "airbnb": "https://www.airbnb.ca/s/Downtown%20Los%20Angeles%2C%20Los%20Angeles/homes?checkin=2027-01-29&checkout=2027-02-01&adults=2"
+ }
+}
