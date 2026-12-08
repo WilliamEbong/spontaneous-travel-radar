@@ -48,3 +48,11 @@ Every item stays inside section C's allowed files; none touches anything on C's 
 **Where:** `README.md`, "Run locally". Add the `.venv/bin/python` form under each scan command.
 
 **Done when:** both scan commands show both forms and no other README line changes.
+
+## 6. Pause the scan when Google answers with its error page
+
+**Who notices:** William, on most days since 4 Dec: trips found fell from about 175 a day (1-3 Dec) to 27, 67, 26 and 70 (4-7 Dec), while coverage stayed at 99-100%. The first scan to count them (7 Dec, after #14) shows 426 of the 443 empty flight answers were Google's error-status page (`errorHasStatus`), not real empty days; the weekend class found 0 trips. Today `fetch_leg` treats that page as a normal answer and goes straight on to the next query, 3-7 s later.
+
+**Where:** `radar/flights.py`, `fetch_leg` (not the Day-1 query or the window rule). After a fresh page that was an error status, sleep longer before the next query (for example 20-40 s, growing while error pages come in a row and resetting on a good page), with a total extra-pause cap per scan of about 30 minutes so the scan (55-86 min from 3 to 8 Dec) stays well inside the workflow's 150-minute limit. No extra requests: the page is not fetched again and the budget is untouched.
+
+**Done when:** a test in `tests/` shows an error-status page triggers the longer pause, a good page resets it, and the per-scan cap stops further pauses; `python -m pytest -q` passes; the next scans' `error_status_answers` in `data/latest.json` show whether it helped (if not, retrying error pages costs requests and is William's call).
