@@ -210,3 +210,37 @@ def test_unreadable_price_drops_the_item(price):
     raw = json.loads(json.dumps(load_fixture("ff_yyc_yvr_oneway.json")[0]))
     raw[1][0][1] = price
     assert to_leg(raw, "YYC", "YVR", "America/Edmonton", "America/Vancouver") is None
+
+
+def test_error_status_page_pauses_longer_resets_and_caps(tmp_path, monkeypatch):
+    """Backlog item 6: an error-status page earns a longer pause that grows in a row, a good page resets it, and the
+    per-scan cap stops further pauses. Cache reads never pause and no page is fetched twice."""
+    import radar.flights as fl
+    err = ('<html><script class="ds:1">AF_initDataCallback({key: "ds:1", hash: "1", data:null, '
+           'errorHasStatus: true, sideChannel: {}});</script></html>')
+    pages = iter(["err", "err", "ok", "err", "err"])
+    calls = []
+
+    def fake_fetch(q):
+        calls.append(q.key())
+        return fl.parse_items(err) if next(pages) == "err" else []
+    monkeypatch.setattr(fl, "_fetch_items", fake_fetch)
+    sleeps = []
+    monkeypatch.setattr(fl.time, "sleep", sleeps.append)
+    fl.reset_error_pause()
+    budget = Budget(max_attempts=10)
+
+    def leg(n):
+        return fetch_leg(LegQuery("YYC", "YVR", date(2026, 12, 1) + timedelta(days=n)), budget,
+                         sleep_range=(0, 0), cache_dir=tmp_path, error_pause_step=20.0)
+
+    leg(0); leg(1); leg(2)
+    assert [s for s in sleeps if s] == [20.0, 40.0]           # grows while error pages come in a row; good page: none
+    assert fl.ERROR_PAUSE["in_a_row"] == 0                     # the good page reset the row
+    monkeypatch.setattr(fl, "ERROR_PAUSE_CAP_S", 70.0)        # 60 s used: only 10 s left under the cap
+    leg(3); leg(4)
+    assert [s for s in sleeps if s] == [20.0, 40.0, 10.0]     # capped, then no further pause
+    assert fl.ERROR_PAUSE["total_s"] == 70.0
+    n = len(sleeps)
+    leg(0)                                                     # cache hit: no fetch, no pause
+    assert len(sleeps) == n and len(calls) == 5 and budget.used == 5
