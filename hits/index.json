@@ -1,5 +1,221 @@
 [
  {
+  "id": "2026-12-09_denver_2027-03-27_mon-off",
+  "city": "denver",
+  "city_name": "Denver",
+  "window_id": "2027-03-27_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-09",
+  "pass": 2,
+  "score_p1": 76,
+  "score_p2": 75,
+  "events_pts": null,
+  "final_score": null,
+  "score": 75,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 1133,
+  "price_pp": 566,
+  "ladder": "exceptional",
+  "total_cad": 1581.0,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-09T11:23:29+00:00",
+  "path_json": "hits/candidates/2026-12-09_denver_2027-03-27_mon-off.json",
+  "path_md": "hits/candidates/2026-12-09_denver_2027-03-27_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.35,
+    "max": 45,
+    "input": "complete trip $1,581 for two, 71% of what this route normally costs (~$2,219)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.6,
+    "max": 20,
+    "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 2.0,
+    "max": 10,
+    "input": "one stop each way, 282-min layover (2) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 15:04 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Denver, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.23,
+    "max": 10,
+    "input": "March normals: highs 13 \u00b0C, rain on 6 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Grand Hyatt Denver, hotel, $196 a night all-in, total $392"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09_denver_2027-03-06_mon-off",
+  "city": "denver",
+  "city_name": "Denver",
+  "window_id": "2027-03-06_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-09",
+  "pass": 2,
+  "score_p1": 76,
+  "score_p2": 76,
+  "events_pts": null,
+  "final_score": null,
+  "score": 76,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 1056,
+  "price_pp": 528,
+  "ladder": "exceptional",
+  "total_cad": 1348.6,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-09T11:23:26+00:00",
+  "path_json": "hits/candidates/2026-12-09_denver_2027-03-06_mon-off.json",
+  "path_md": "hits/candidates/2026-12-09_denver_2027-03-06_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,349 for two, 69% of what this route normally costs (~$1,968)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.14,
+    "max": 20,
+    "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 2.0,
+    "max": 10,
+    "input": "one stop, 279-min layover (2) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:36 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Denver, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.23,
+    "max": 10,
+    "input": "March normals: highs 13 \u00b0C, rain on 6 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Le M\u00e9ridien Denver Downtown, hotel, $237 a night all-in, total $237 (Google: 24% less than usual)"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09_los_angeles_2027-02-27_mon-off",
+  "city": "los_angeles",
+  "city_name": "Los Angeles",
+  "window_id": "2027-02-27_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-09",
+  "pass": 2,
+  "score_p1": 80,
+  "score_p2": 80,
+  "events_pts": null,
+  "final_score": null,
+  "score": 80,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 816,
+  "price_pp": 408,
+  "ladder": "exceptional",
+  "total_cad": 1370.4,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-09T11:23:18+00:00",
+  "path_json": "hits/candidates/2026-12-09_los_angeles_2027-02-27_mon-off.json",
+  "path_md": "hits/candidates/2026-12-09_los_angeles_2027-02-27_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,370 for two, 64% of what this route normally costs (~$2,155)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 12.04,
+    "max": 20,
+    "input": "19 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 3.0,
+    "max": 10,
+    "input": "one stop each way, 43-min layover (5) \u00b7 airport 50 min from downtown (\u22122) \u00b7 no car needed \u00b7 lands 10:45 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Los Angeles, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 9.06,
+    "max": 10,
+    "input": "February/March normals: highs 20\u201321 \u00b0C, rain on 6 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "STILE Downtown Los Angeles, hotel, $221 a night all-in, total $442 (Google: 19% less than usual)"
+   }
+  ]
+ },
+ {
   "id": "2026-12-08_denver_2027-02-27_mon-off",
   "city": "denver",
   "city_name": "Denver",

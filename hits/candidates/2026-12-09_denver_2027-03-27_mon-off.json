@@ -1,0 +1,450 @@
+{
+ "id": "2026-12-09_denver_2027-03-27_mon-off",
+ "scan_date": "2026-12-09",
+ "created": "2026-12-09T11:23:29+00:00",
+ "mode": "dry-run",
+ "stage": "candidate",
+ "status": "awaiting_pass3",
+ "drop_reason": null,
+ "is_hit": false,
+ "city": "denver",
+ "city_name": "Denver",
+ "window_id": "2027-03-27_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-03-27",
+  "check_out": "2027-03-29",
+  "nights": 2
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "DEN",
+   "dep": "2027-03-27T06:25:00-06:00",
+   "arr": "2027-03-27T15:04:00-06:00",
+   "airlines": [
+    "DL"
+   ],
+   "flight_numbers": [
+    "DL 4072",
+    "DL 1623"
+   ],
+   "stops": 1,
+   "layover_min": 282,
+   "duration_min": 519,
+   "price_cad_2pax": 491
+  },
+  "back": {
+   "from": "DEN",
+   "to": "YYC",
+   "dep": "2027-03-29T08:00:00-06:00",
+   "arr": "2027-03-29T14:02:00-06:00",
+   "airlines": [
+    "AC"
+   ],
+   "flight_numbers": [
+    "AC 575",
+    "AC 212"
+   ],
+   "stops": 1,
+   "layover_min": 80,
+   "duration_min": 362,
+   "price_cad_2pax": 642
+  },
+  "cad_2pax": 1133,
+  "price_pp": 566
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 660,
+  "good": 753,
+  "typical": 830,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 2219.44,
+ "transfers_cad": 56,
+ "conv_pts": 2,
+ "hours_on_ground": 16.4,
+ "airport_to_core_min": 40,
+ "weather": {
+  "score": 8.2,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 16.4,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   1,
+   1
+  ],
+  "layover_min": 282,
+  "airport_to_core_min": 40,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "one stop each way, 282-min layover (2)",
+   "airport 40 min from downtown",
+   "no car needed",
+   "lands 15:04"
+  ],
+  "city_name": "Denver",
+  "rank": 7,
+  "nights": 2,
+  "weather": {
+   "score": 8.233333333333333,
+   "source": "normals",
+   "highs": [
+    12.7,
+    12.7,
+    12.7
+   ],
+   "precip": [
+    20.0,
+    20.0,
+    20.0
+   ],
+   "months": [
+    "March"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 660,
+   "good": 753,
+   "typical": 830
+  }
+ },
+ "pass1": {
+  "score": 76,
+  "components": {
+   "price": 44.46,
+   "time": 10.6,
+   "convenience": 2.0,
+   "city": 10.5,
+   "weather": 8.23
+  },
+  "lodging_cad": 373.52,
+  "lodging_source": "estimate",
+  "total_cad": 1562.52,
+  "share": 0.704,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 44.46,
+    "max": 45,
+    "input": "complete trip $1,563 for two, 70% of what this route normally costs (~$2,219)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.6,
+    "max": 20,
+    "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 2.0,
+    "max": 10,
+    "input": "one stop each way, 282-min layover (2) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 15:04"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Denver, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.23,
+    "max": 10,
+    "input": "March normals: highs 13 \u00b0C, rain on 6 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "Grand Hyatt Denver",
+    "link": "https://www.hyatt.com/grand-hyatt/en-US/denrd-grand-hyatt-denver?src=corp_lclb_google_seo_denrd&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "total": 280.0,
+    "currency": "USD",
+    "total_cad": 392.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 121,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 0.7,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 75,
+    "trip_total_cad": 1581.0
+   },
+   {
+    "kind": "hotel",
+    "name": "Renaissance Denver Downtown City Center Hotel",
+    "link": "https://www.marriott.com/en-us/hotels/dendr-renaissance-denver-downtown-city-center-hotel/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 328.0,
+    "currency": "USD",
+    "total_cad": 459.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 142,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 0.9,
+    "fringe": false,
+    "deal": "18% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 71,
+    "trip_total_cad": 1648.2
+   },
+   {
+    "kind": "hotel",
+    "name": "Le M\u00e9ridien Denver Downtown",
+    "link": "https://www.marriott.com/en-us/hotels/denmd-le-meridien-denver-downtown/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 329.0,
+    "currency": "USD",
+    "total_cad": 460.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 142,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 0.6,
+    "fringe": false,
+    "deal": "19% less than usual",
+    "deal_label": "Deal",
+    "detail": "4:00 PM",
+    "trip_score": 71,
+    "trip_total_cad": 1649.6
+   },
+   {
+    "kind": "hotel",
+    "name": "Populus Denver",
+    "link": "https://populusdenver.com/",
+    "total": 335.0,
+    "currency": "USD",
+    "total_cad": 469.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 145,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 0.1,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 70,
+    "trip_total_cad": 1658.0
+   },
+   {
+    "kind": "rental",
+    "name": "Good Hotels Downtown Denver - Studio with Terrace",
+    "link": "",
+    "total": 347.0,
+    "currency": "USD",
+    "total_cad": 485.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 174,
+    "rating": 5.0,
+    "stars": null,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 4",
+    "trip_score": 69,
+    "trip_total_cad": 1674.8
+   },
+   {
+    "kind": "hotel",
+    "name": "AC Hotel Denver Downtown",
+    "link": "https://www.marriott.com/en-us/hotels/denac-ac-hotel-denver-downtown/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 368.0,
+    "currency": "USD",
+    "total_cad": 515.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 157,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 0.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 67,
+    "trip_total_cad": 1704.2
+   },
+   {
+    "kind": "hotel",
+    "name": "The Source Hotel",
+    "link": "https://www.thesourcehotel.com/",
+    "total": 354.0,
+    "currency": "USD",
+    "total_cad": 495.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 153,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 3.4,
+    "fringe": true,
+    "deal": "21% less than usual",
+    "deal_label": "Deal",
+    "detail": "4:00 PM",
+    "trip_score": 66,
+    "trip_total_cad": 1684.6
+   },
+   {
+    "kind": "hotel",
+    "name": "Gravity Haus Denver Hotel",
+    "link": "https://gravityhaus.com/locations/gravity-haus-denver-hotel",
+    "total": 361.0,
+    "currency": "USD",
+    "total_cad": 505.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 159,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 3.4,
+    "fringe": true,
+    "deal": "19% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 66,
+    "trip_total_cad": 1694.4
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 43.35,
+   "time": 10.6,
+   "convenience": 2.0,
+   "city": 10.5,
+   "weather": 8.23
+  },
+  "score": 75,
+  "total_cad": 1581.0,
+  "share": 0.7123,
+  "lodging_cad": 392.0,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.35,
+    "max": 45,
+    "input": "complete trip $1,581 for two, 71% of what this route normally costs (~$2,219)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.6,
+    "max": 20,
+    "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 2.0,
+    "max": 10,
+    "input": "one stop each way, 282-min layover (2) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 15:04 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Denver, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.23,
+    "max": 10,
+    "input": "March normals: highs 13 \u00b0C, rain on 6 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Grand Hyatt Denver, hotel, $196 a night all-in, total $392"
+   }
+  ]
+ },
+ "pass3": null,
+ "final_score": null,
+ "score": 75,
+ "total_cad": 1581.0,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 43.35,
+   "max": 45,
+   "input": "complete trip $1,581 for two, 71% of what this route normally costs (~$2,219)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 10.6,
+   "max": 20,
+   "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 2.0,
+   "max": 10,
+   "input": "one stop each way, 282-min layover (2) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 15:04 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 10.5,
+   "max": 15,
+   "input": "Denver, rank 7/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 8.23,
+   "max": 10,
+   "input": "March normals: highs 13 \u00b0C, rain on 6 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "Grand Hyatt Denver, hotel, $196 a night all-in, total $392"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20DEN%20from%20YYC%20on%202027-03-27%20through%202027-03-29",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20LoDo%2C%20Denver%202027-03-27%20to%202027-03-29",
+  "airbnb": "https://www.airbnb.ca/s/LoDo%2C%20Denver/homes?checkin=2027-03-27&checkout=2027-03-29&adults=2"
+ }
+}
