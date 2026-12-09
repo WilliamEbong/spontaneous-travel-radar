@@ -1,0 +1,77 @@
+{
+ "city": "los_angeles",
+ "window_id": "2027-02-27_mon-off",
+ "researched": "2026-12-09",
+ "items": [
+  {
+   "name": "Reggie Burrows Hodges: A Theater of Miracles, California African American Museum",
+   "url": "https://www.frieze.com/article/must-see-shows-frieze-los-angeles-2027",
+   "uniqueness": 3,
+   "fit": 1.0,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Three-part show across CAAM, Art + Practice and the Getty, last weekend (closes 28 Feb); CAAM is free.",
+   "date": "2027-02-27"
+  },
+  {
+   "name": "Huguette Caland: A Life in a Few Lines, Hammer Museum",
+   "url": "https://www.frieze.com/article/must-see-shows-frieze-los-angeles-2027",
+   "uniqueness": 2,
+   "fit": 0.6,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Closing weekend (until 28 Feb) at the free Hammer.",
+   "date": "2027-02-28"
+  },
+  {
+   "name": "Carl Cheng: Nature Never Loses, ICA LA",
+   "url": "https://www.frieze.com/article/must-see-shows-frieze-los-angeles-2027",
+   "uniqueness": 2,
+   "fit": 0.5,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Closing weekend in the Arts District, near downtown lodging; free entry.",
+   "date": "2027-02-28"
+  },
+  {
+   "name": "Afterlives: Japanese American Artists and the Postwar Era, MOCA Grand Avenue",
+   "url": "https://www.frieze.com/article/must-see-shows-frieze-los-angeles-2027",
+   "uniqueness": 2,
+   "fit": 0.6,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Opens 28 Feb, walking distance from Downtown lodging; general admission free.",
+   "date": "2027-02-28"
+  },
+  {
+   "name": "Skyline Festival (Factory 93), Ace Mission Studios",
+   "url": "https://app.discotech.me/events/38295680-skyline-la-2027-at-skyline-festival",
+   "uniqueness": 2,
+   "fit": 0.5,
+   "price_cad": 150,
+   "famous": true,
+   "reason": "Two-day downtown house festival with Honey Dijon and Kerri Chandler; ticket price estimated, well over the concert cap.",
+   "date": "2027-02-27"
+  },
+  {
+   "name": "Frieze Los Angeles, Santa Monica Airport",
+   "url": "https://www.frieze.com/article/must-see-shows-frieze-los-angeles-2027",
+   "uniqueness": 2,
+   "fit": 0.6,
+   "price_cad": 120,
+   "famous": true,
+   "reason": "Big international art fair, last days 27-28 Feb; day ticket estimated near $120.",
+   "date": "2027-02-27"
+  }
+ ],
+ "negatives": [
+  "One stop each way on Delta, with a 05:55 start home on Monday.",
+  "Frieze LA week (25-28 Feb) can push hotel prices up, mostly on the Westside.",
+  "Several of the best shows close on 28 Feb, so it is a last-chance weekend, not a fresh one.",
+  "Airbnb could not be checked from this session.",
+  "Skyline and Frieze prices were estimated, not read from a ticket page."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}

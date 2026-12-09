@@ -4,7 +4,7 @@
  "created": "2026-12-09T11:23:26+00:00",
  "mode": "dry-run",
  "stage": "candidate",
- "status": "awaiting_pass3",
+ "status": "done",
  "drop_reason": null,
  "is_hit": false,
  "city": "denver",

@@ -1,0 +1,52 @@
+{
+ "city": "denver",
+ "window_id": "2027-03-27_mon-off",
+ "researched": "2026-12-09",
+ "items": [
+  {
+   "name": "Tools of the Trade: A Lifetime of Materials and Techniques, Clyfford Still Museum",
+   "url": "https://clyffordstillmuseum.org/exhibitions/tools-of-the-trade/",
+   "uniqueness": 2,
+   "fit": 0.7,
+   "price_cad": 25,
+   "famous": false,
+   "reason": "On view from 27 Feb 2027; a museum devoted to one painter exists only here."
+  },
+  {
+   "name": "RiNo Art District murals",
+   "url": "https://rinoartdistrict.org/",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Free self-guided walk through Denver's street-art district, next to the lodging area."
+  },
+  {
+   "name": "Nocturne jazz supper club, RiNo",
+   "url": "https://www.exploretock.com/nocturnejazz/",
+   "uniqueness": 2,
+   "fit": 1.0,
+   "price_cad": 30,
+   "famous": false,
+   "reason": "Nightly live jazz from Denver players; artist fee $5-30 USD a guest, that night's programme not posted yet."
+  },
+  {
+   "name": "I Follow Rivers: Indigenous Worlds in Latin America, Denver Art Museum",
+   "url": "https://www.denverartmuseum.org/en/exhibitions",
+   "uniqueness": 2,
+   "fit": 0.5,
+   "price_cad": 35,
+   "famous": false,
+   "reason": "Major show on view through July 2027, only at DAM."
+  }
+ ],
+ "negatives": [
+  "Easter weekend (Easter Sunday 28 Mar): some restaurants, galleries and shops close or keep short hours on Sunday.",
+  "Outbound has a 4.7-hour layover and lands 15:04, so day 1 is mostly travel.",
+  "No hip-hop, R&B or jazz show with a fixed date found yet for 26-28 Mar 2027.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}

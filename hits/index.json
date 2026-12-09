@@ -6,16 +6,16 @@
   "window_id": "2027-03-27_mon-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-09",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 76,
   "score_p2": 75,
-  "events_pts": null,
-  "final_score": null,
-  "score": 75,
+  "events_pts": 4.9,
+  "final_score": 80,
+  "score": 80,
   "hit_threshold": 80,
   "flights_cad_2pax": 1133,
   "price_pp": 566,
@@ -23,9 +23,9 @@
   "total_cad": 1581.0,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-09T11:23:29+00:00",
-  "path_json": "hits/candidates/2026-12-09_denver_2027-03-27_mon-off.json",
-  "path_md": "hits/candidates/2026-12-09_denver_2027-03-27_mon-off.md",
+  "created": "2026-12-09T14:40:56+00:00",
+  "path_json": "hits/dry-run/2026-12-09_denver_2027-03-27_mon-off.json",
+  "path_md": "hits/dry-run/2026-12-09_denver_2027-03-27_mon-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -68,6 +68,13 @@
     "points": null,
     "max": null,
     "input": "Grand Hyatt Denver, hotel, $196 a night all-in, total $392"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 4.9,
+    "max": 10,
+    "input": "+4.9: RiNo Art District murals (+1.6), Nocturne jazz supper club, RiNo (+1.6), Tools of the Trade: A Lifetime of Materials and Techniques, Clyfford Still Museum (+1.12), I Follow Rivers: Indigenous Worlds in Latin America, Denver Art Museum (+0.6)"
    }
   ]
  },
@@ -78,16 +85,16 @@
   "window_id": "2027-03-06_mon-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-09",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 76,
   "score_p2": 76,
-  "events_pts": null,
-  "final_score": null,
-  "score": 76,
+  "events_pts": 5.5,
+  "final_score": 82,
+  "score": 82,
   "hit_threshold": 80,
   "flights_cad_2pax": 1056,
   "price_pp": 528,
@@ -95,9 +102,9 @@
   "total_cad": 1348.6,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-09T11:23:26+00:00",
-  "path_json": "hits/candidates/2026-12-09_denver_2027-03-06_mon-off.json",
-  "path_md": "hits/candidates/2026-12-09_denver_2027-03-06_mon-off.md",
+  "created": "2026-12-09T14:40:55+00:00",
+  "path_json": "hits/dry-run/2026-12-09_denver_2027-03-06_mon-off.json",
+  "path_md": "hits/dry-run/2026-12-09_denver_2027-03-06_mon-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -140,6 +147,13 @@
     "points": null,
     "max": null,
     "input": "Le M\u00e9ridien Denver Downtown, hotel, $237 a night all-in, total $237 (Google: 24% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 5.5,
+    "max": 10,
+    "input": "+5.5: RiNo Art District murals (+1.6), Nocturne jazz supper club, RiNo (+1.6), Tools of the Trade: A Lifetime of Materials and Techniques, Clyfford Still Museum (+1.12), 'Round the Clock: 24 Hours of Colorado in Prints, Denver Art Museum (+0.6), I Follow Rivers: Indigenous Worlds in Latin America, Denver Art Museum (+0.6)"
    }
   ]
  },
@@ -150,16 +164,16 @@
   "window_id": "2027-02-27_mon-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-09",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 80,
   "score_p2": 80,
-  "events_pts": null,
-  "final_score": null,
-  "score": 80,
+  "events_pts": 6.4,
+  "final_score": 86,
+  "score": 86,
   "hit_threshold": 80,
   "flights_cad_2pax": 816,
   "price_pp": 408,
@@ -167,9 +181,9 @@
   "total_cad": 1370.4,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-09T11:23:18+00:00",
-  "path_json": "hits/candidates/2026-12-09_los_angeles_2027-02-27_mon-off.json",
-  "path_md": "hits/candidates/2026-12-09_los_angeles_2027-02-27_mon-off.md",
+  "created": "2026-12-09T14:40:55+00:00",
+  "path_json": "hits/dry-run/2026-12-09_los_angeles_2027-02-27_mon-off.json",
+  "path_md": "hits/dry-run/2026-12-09_los_angeles_2027-02-27_mon-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -212,6 +226,13 @@
     "points": null,
     "max": null,
     "input": "STILE Downtown Los Angeles, hotel, $221 a night all-in, total $442 (Google: 19% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 6.4,
+    "max": 10,
+    "input": "+6.4: Reggie Burrows Hodges: A Theater of Miracles, California African American Museum (+3), Huguette Caland: A Life in a Few Lines, Hammer Museum (+1.2), Afterlives: Japanese American Artists and the Postwar Era, MOCA Grand Avenue (+1.2), Carl Cheng: Nature Never Loses, ICA LA (+1)"
    }
   ]
  },
