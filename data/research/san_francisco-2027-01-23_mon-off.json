@@ -1,0 +1,81 @@
+{
+ "city": "san_francisco",
+ "window_id": "2027-01-23_mon-off",
+ "researched": "2026-12-10",
+ "items": [
+  {
+   "name": "Eliane Elias Quartet: Jobim Centennial, SFJAZZ Center",
+   "url": "https://www.sfjazz.org/tickets/productions/26-27/season-overview/",
+   "uniqueness": 2,
+   "fit": 0.7,
+   "price_cad": 85,
+   "famous": true,
+   "date": "2027-01-23",
+   "reason": "Brazilian jazz pianist's Jobim 100th-birthday show at SFJAZZ, 22 and 23 Jan 2027; ticket estimated about US$60."
+  },
+  {
+   "name": "Museum of the African Diaspora: Dewey Crumpler, Sonic Lineages",
+   "url": "https://moadsf.org/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 21,
+   "famous": false,
+   "reason": "Oakland painter's solo show with new kinetic sculptures, plus the Jamaican-diaspora ceramics show, both on to 30 May 2027; admission estimated about US$15."
+  },
+  {
+   "name": "FOG Design+Art fair, Fort Mason",
+   "url": "https://www.sfstation.com/art/calendar/01-21-2027",
+   "uniqueness": 3,
+   "fit": 0.8,
+   "price_cad": 56,
+   "famous": false,
+   "reason": "The city's big design and contemporary art fair, 21 to 25 Jan 2027, with galleries showing around town the same week; day ticket estimated."
+  },
+  {
+   "name": "Treasures of the Pharaohs, de Young Museum",
+   "url": "https://www.famsf.org/whats-on",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 45,
+   "famous": true,
+   "reason": "Egyptian objects across 3,000 years, last weeks (closes 31 Jan 2027); ticket estimated."
+  },
+  {
+   "name": "Rose B. Simpson: LEXICON, de Young Museum",
+   "url": "https://www.famsf.org/whats-on",
+   "uniqueness": 2,
+   "fit": 0.6,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Two customised lowriders in the de Young's free courtyard, through 7 Feb 2027."
+  },
+  {
+   "name": "Ferry Plaza Farmers Market, Ferry Building",
+   "url": "https://www.ferrybuildingmarketplace.com/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 0,
+   "famous": true,
+   "date": "2027-01-23",
+   "reason": "The city's landmark Saturday farmers market on the waterfront, free to browse (Sat 23 Jan)."
+  },
+  {
+   "name": "Sarah Sze: Forever is Composed of Nows, SFMOMA",
+   "url": "https://www.sfmoma.org/exhibitions-events",
+   "uniqueness": 2,
+   "fit": 0.6,
+   "price_cad": 0,
+   "famous": true,
+   "reason": "Installation on SFMOMA's free first floor, listed for January 2027."
+  }
+ ],
+ "negatives": [
+  "One stop on the way there (68-minute layover), non-stop home.",
+  "No hip-hop, R&B or Afrobeats show with a date found for these days yet; club calendars are not posted this far ahead.",
+  "FOG Design+Art week (21 to 25 Jan) may push hotel prices up.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}

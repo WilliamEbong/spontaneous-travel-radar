@@ -1,0 +1,595 @@
+{
+ "id": "2026-12-10_san_francisco_2027-01-23_mon-off",
+ "scan_date": "2026-12-10",
+ "created": "2026-12-10T14:40:43+00:00",
+ "mode": "dry-run",
+ "stage": "hit",
+ "status": "done",
+ "drop_reason": null,
+ "is_hit": true,
+ "city": "san_francisco",
+ "city_name": "San Francisco",
+ "window_id": "2027-01-23_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-01-23",
+  "check_out": "2027-01-25",
+  "nights": 2
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "SFO",
+   "dep": "2027-01-23T09:00:00-06:00",
+   "arr": "2027-01-23T12:16:00-08:00",
+   "airlines": [
+    "AS"
+   ],
+   "flight_numbers": [
+    "AS 1460",
+    "AS 528"
+   ],
+   "stops": 1,
+   "layover_min": 68,
+   "duration_min": 316,
+   "price_cad_2pax": 397
+  },
+  "back": {
+   "from": "SFO",
+   "to": "YYC",
+   "dep": "2027-01-25T08:34:00-08:00",
+   "arr": "2027-01-25T13:26:00-06:00",
+   "airlines": [
+    "UA"
+   ],
+   "flight_numbers": [
+    "UA 2626"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 172,
+   "price_cad_2pax": 439
+  },
+  "cad_2pax": 836,
+  "price_pp": 418
+ },
+ "ladder": {
+  "label": "good",
+  "exceptional": 400,
+  "good": 504,
+  "typical": 595,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 1867.12,
+ "transfers_cad": 60,
+ "conv_pts": 5,
+ "hours_on_ground": 19.8,
+ "airport_to_core_min": 35,
+ "weather": {
+  "score": 7.9,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 19.8,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   1,
+   0
+  ],
+  "layover_min": 68,
+  "airport_to_core_min": 35,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "one stop, 68-min layover (5)",
+   "airport 35 min from downtown",
+   "no car needed",
+   "lands 12:16"
+  ],
+  "city_name": "San Francisco",
+  "rank": 8,
+  "nights": 2,
+  "weather": {
+   "score": 7.9333333333333345,
+   "source": "normals",
+   "highs": [
+    14.3,
+    14.3,
+    14.3
+   ],
+   "precip": [
+    36.666666666666664,
+    36.666666666666664,
+    36.666666666666664
+   ],
+   "months": [
+    "January"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 400,
+   "good": 504,
+   "typical": 595
+  }
+ },
+ "pass1": {
+  "score": 80,
+  "components": {
+   "price": 41.88,
+   "time": 12.77,
+   "convenience": 5.0,
+   "city": 12.0,
+   "weather": 7.93
+  },
+  "lodging_cad": 454.72,
+  "lodging_source": "estimate",
+  "total_cad": 1350.72,
+  "share": 0.7234,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 41.88,
+    "max": 45,
+    "input": "complete trip $1,351 for two, 72% of what this route normally costs (~$1,867)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 12.77,
+    "max": 20,
+    "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop, 68-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 12:16"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 7.93,
+    "max": 10,
+    "input": "January normals: highs 14 \u00b0C, rain on 11 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "citizenM San Francisco Union Square",
+    "link": "https://www.marriott.com/en-us/hotels/sfofu-citizenm-san-francisco-union-square/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 333.0,
+    "currency": "USD",
+    "total_cad": 466.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 141,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 1.6,
+    "fringe": false,
+    "deal": "21% less than usual",
+    "deal_label": "Deal",
+    "detail": "2:00 PM",
+    "trip_score": 79,
+    "trip_total_cad": 1362.2
+   },
+   {
+    "kind": "hotel",
+    "name": "Hotel Emblem San Francisco",
+    "link": "https://www.hotelemblem.com/?utm_source=google-gbp&utm_medium=organic&utm_campaign=gbp",
+    "total": 334.0,
+    "currency": "USD",
+    "total_cad": 467.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 142,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 1.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 79,
+    "trip_total_cad": 1363.6
+   },
+   {
+    "kind": "hotel",
+    "name": "The Orchard Garden Hotel",
+    "link": "https://www.theorchardgardenhotel.com/?utm_source=google&utm_medium=organic&utm_campaign=business-listing",
+    "total": 348.0,
+    "currency": "USD",
+    "total_cad": 487.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 146,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 2.2,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 77,
+    "trip_total_cad": 1383.2
+   },
+   {
+    "kind": "rental",
+    "name": "Luxury Studio | Prime San Francisco Spot",
+    "link": "https://www.vrbo.com/pdp/lo/106433667?MDPCID=VRBO-META.HPA.WEB-ORGANIC.VR",
+    "total": 394.0,
+    "currency": "USD",
+    "total_cad": 551.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 197,
+    "rating": 4.9,
+    "stars": null,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Sleeps 4, 1 bathroom",
+    "trip_score": 73,
+    "trip_total_cad": 1447.6
+   },
+   {
+    "kind": "hotel",
+    "name": "Galleria Park Hotel",
+    "link": "https://www.galleriapark.com/",
+    "total": 395.0,
+    "currency": "USD",
+    "total_cad": 553.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 168,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 2.2,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 73,
+    "trip_total_cad": 1449.0
+   },
+   {
+    "kind": "hotel",
+    "name": "Grand Hyatt San Francisco",
+    "link": "https://www.hyatt.com/grand-hyatt/en-US/sfous-grand-hyatt-san-francisco?src=corp_lclb_google_seo_sfous&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "total": 422.0,
+    "currency": "USD",
+    "total_cad": 590.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 177,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.9,
+    "fringe": false,
+    "deal": "21% less than usual",
+    "deal_label": "Deal",
+    "detail": "4:00 PM",
+    "trip_score": 70,
+    "trip_total_cad": 1486.8
+   },
+   {
+    "kind": "rental",
+    "name": "Cozy studio in San Francisco's Union Square neighborhood with great amenities!",
+    "link": "",
+    "total": 917.0,
+    "currency": "USD",
+    "total_cad": 1283.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 459,
+    "rating": 4.5,
+    "stars": null,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 4",
+    "trip_score": 32,
+    "trip_total_cad": 2179.8
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 41.06,
+   "time": 12.77,
+   "convenience": 5.0,
+   "city": 12.0,
+   "weather": 7.93
+  },
+  "score": 79,
+  "total_cad": 1362.2,
+  "share": 0.7296,
+  "lodging_cad": 466.2,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 41.06,
+    "max": 45,
+    "input": "complete trip $1,362 for two, 73% of what this route normally costs (~$1,867)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 12.77,
+    "max": 20,
+    "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop, 68-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 12:16 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 7.93,
+    "max": 10,
+    "input": "January normals: highs 14 \u00b0C, rain on 11 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "citizenM San Francisco Union Square, hotel, $233 a night all-in, total $466 (Google: 21% less than usual)"
+   }
+  ]
+ },
+ "pass3": {
+  "events_pts": 10,
+  "items": [
+   {
+    "name": "Eliane Elias Quartet: Jobim Centennial, SFJAZZ Center",
+    "url": "https://www.sfjazz.org/tickets/productions/26-27/season-overview/",
+    "uniqueness": 2,
+    "fit": 0.7,
+    "price_cad": 85,
+    "famous": true,
+    "date": "2027-01-23",
+    "reason": "Brazilian jazz pianist's Jobim 100th-birthday show at SFJAZZ, 22 and 23 Jan 2027; ticket estimated about US$60.",
+    "affordability": 0.3,
+    "points": 0.42
+   },
+   {
+    "name": "Museum of the African Diaspora: Dewey Crumpler, Sonic Lineages",
+    "url": "https://moadsf.org/",
+    "uniqueness": 3,
+    "fit": 1,
+    "price_cad": 21,
+    "famous": false,
+    "reason": "Oakland painter's solo show with new kinetic sculptures, plus the Jamaican-diaspora ceramics show, both on to 30 May 2027; admission estimated about US$15.",
+    "affordability": 0.8,
+    "points": 2.4
+   },
+   {
+    "name": "FOG Design+Art fair, Fort Mason",
+    "url": "https://www.sfstation.com/art/calendar/01-21-2027",
+    "uniqueness": 3,
+    "fit": 0.8,
+    "price_cad": 56,
+    "famous": false,
+    "reason": "The city's big design and contemporary art fair, 21 to 25 Jan 2027, with galleries showing around town the same week; day ticket estimated.",
+    "affordability": 0.6,
+    "points": 1.44
+   },
+   {
+    "name": "Treasures of the Pharaohs, de Young Museum",
+    "url": "https://www.famsf.org/whats-on",
+    "uniqueness": 2,
+    "fit": 0.8,
+    "price_cad": 45,
+    "famous": true,
+    "reason": "Egyptian objects across 3,000 years, last weeks (closes 31 Jan 2027); ticket estimated.",
+    "affordability": 0.6,
+    "points": 0.96
+   },
+   {
+    "name": "Rose B. Simpson: LEXICON, de Young Museum",
+    "url": "https://www.famsf.org/whats-on",
+    "uniqueness": 2,
+    "fit": 0.6,
+    "price_cad": 0,
+    "famous": false,
+    "reason": "Two customised lowriders in the de Young's free courtyard, through 7 Feb 2027.",
+    "affordability": 1.0,
+    "points": 1.2
+   },
+   {
+    "name": "Ferry Plaza Farmers Market, Ferry Building",
+    "url": "https://www.ferrybuildingmarketplace.com/",
+    "uniqueness": 3,
+    "fit": 1,
+    "price_cad": 0,
+    "famous": true,
+    "date": "2027-01-23",
+    "reason": "The city's landmark Saturday farmers market on the waterfront, free to browse (Sat 23 Jan).",
+    "affordability": 1.0,
+    "points": 3.0
+   },
+   {
+    "name": "Sarah Sze: Forever is Composed of Nows, SFMOMA",
+    "url": "https://www.sfmoma.org/exhibitions-events",
+    "uniqueness": 2,
+    "fit": 0.6,
+    "price_cad": 0,
+    "famous": true,
+    "reason": "Installation on SFMOMA's free first floor, listed for January 2027.",
+    "affordability": 1.0,
+    "points": 1.2
+   }
+  ],
+  "negatives": [
+   "One stop on the way there (68-minute layover), non-stop home.",
+   "No hip-hop, R&B or Afrobeats show with a date found for these days yet; club calendars are not posted this far ahead.",
+   "FOG Design+Art week (21 to 25 Jan) may push hotel prices up.",
+   "Airbnb could not be checked from this session."
+  ],
+  "airbnb": {
+   "hint": "Airbnb not reachable"
+  },
+  "airbnb_used": false,
+  "research": "data/research/san_francisco-2027-01-23_mon-off.json",
+  "researched": "2026-12-10",
+  "components": {
+   "price": 41.06,
+   "time": 12.77,
+   "convenience": 5.0,
+   "city": 12.0,
+   "weather": 7.93
+  },
+  "score": 79,
+  "total_cad": 1362.2,
+  "share": 0.7296,
+  "lodging_cad": 466.2,
+  "lodging_source": "hotel",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 41.06,
+    "max": 45,
+    "input": "complete trip $1,362 for two, 73% of what this route normally costs (~$1,867)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 12.77,
+    "max": 20,
+    "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop, 68-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 12:16 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 7.93,
+    "max": 10,
+    "input": "January normals: highs 14 \u00b0C, rain on 11 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "citizenM San Francisco Union Square, hotel, $233 a night all-in, total $466 (Google: 21% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 10,
+    "max": 10,
+    "input": "+10: Ferry Plaza Farmers Market, Ferry Building (+3), Museum of the African Diaspora: Dewey Crumpler, Sonic Lineages (+2.4), FOG Design+Art fair, Fort Mason (+1.44), Rose B. Simpson: LEXICON, de Young Museum (+1.2), Sarah Sze: Forever is Composed of Nows, SFMOMA (+1.2), Treasures of the Pharaohs, de Young Museum (+0.96), Eliane Elias Quartet: Jobim Centennial, SFJAZZ Center (+0.42)"
+   }
+  ]
+ },
+ "final_score": 89,
+ "score": 89,
+ "total_cad": 1362.2,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 41.06,
+   "max": 45,
+   "input": "complete trip $1,362 for two, 73% of what this route normally costs (~$1,867)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 12.77,
+   "max": 20,
+   "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 5.0,
+   "max": 10,
+   "input": "one stop, 68-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 12:16 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 12.0,
+   "max": 15,
+   "input": "San Francisco, rank 8/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 7.93,
+   "max": 10,
+   "input": "January normals: highs 14 \u00b0C, rain on 11 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "citizenM San Francisco Union Square, hotel, $233 a night all-in, total $466 (Google: 21% less than usual)"
+  },
+  {
+   "key": "whats_on",
+   "label": "What's on",
+   "points": 10,
+   "max": 10,
+   "input": "+10: Ferry Plaza Farmers Market, Ferry Building (+3), Museum of the African Diaspora: Dewey Crumpler, Sonic Lineages (+2.4), FOG Design+Art fair, Fort Mason (+1.44), Rose B. Simpson: LEXICON, de Young Museum (+1.2), Sarah Sze: Forever is Composed of Nows, SFMOMA (+1.2), Treasures of the Pharaohs, de Young Museum (+0.96), Eliane Elias Quartet: Jobim Centennial, SFJAZZ Center (+0.42)"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20SFO%20from%20YYC%20on%202027-01-23%20through%202027-01-25",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Union%20Square%2C%20San%20Francisco%202027-01-23%20to%202027-01-25",
+  "airbnb": "https://www.airbnb.ca/s/Union%20Square%2C%20San%20Francisco/homes?checkin=2027-01-23&checkout=2027-01-25&adults=2"
+ }
+}

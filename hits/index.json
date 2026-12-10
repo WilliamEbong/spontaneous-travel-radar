@@ -1,93 +1,21 @@
 [
  {
-  "id": "2026-12-10_toronto_2027-02-05_fri-off",
-  "city": "toronto",
-  "city_name": "Toronto",
-  "window_id": "2027-02-05_fri-off",
-  "trip_class": "dayoff",
-  "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
-  "scan_date": "2026-12-10",
-  "pass": 2,
-  "score_p1": 79,
-  "score_p2": 77,
-  "events_pts": null,
-  "final_score": null,
-  "score": 77,
-  "hit_threshold": 80,
-  "flights_cad_2pax": 763,
-  "price_pp": 382,
-  "ladder": "exceptional",
-  "total_cad": 981,
-  "lodging_source": "rental",
-  "drop_reason": null,
-  "created": "2026-12-10T11:45:25+00:00",
-  "path_json": "hits/candidates/2026-12-10_toronto_2027-02-05_fri-off.json",
-  "path_md": "hits/candidates/2026-12-10_toronto_2027-02-05_fri-off.md",
-  "breakdown": [
-   {
-    "key": "price",
-    "label": "Price",
-    "points": 36.86,
-    "max": 45,
-    "input": "complete trip $981 for two, 76% of what this route normally costs (~$1,289)"
-   },
-   {
-    "key": "time",
-    "label": "Time there",
-    "points": 15.43,
-    "max": 20,
-    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-   },
-   {
-    "key": "convenience",
-    "label": "Convenience",
-    "points": 10.0,
-    "max": 10,
-    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
-   },
-   {
-    "key": "city",
-    "label": "City",
-    "points": 12.0,
-    "max": 15,
-    "input": "Toronto, rank 8/10"
-   },
-   {
-    "key": "weather",
-    "label": "Weather",
-    "points": 3.13,
-    "max": 10,
-    "input": "February normals: highs 0 \u00b0C, rain on 12 of 30 days"
-   },
-   {
-    "key": "lodging",
-    "label": "Lodging",
-    "points": null,
-    "max": null,
-    "input": "Home in Downtown - Double Room, rental, $166 a night all-in, total $166"
-   }
-  ]
- },
- {
   "id": "2026-12-10_san_francisco_2027-01-23_mon-off",
   "city": "san_francisco",
   "city_name": "San Francisco",
   "window_id": "2027-01-23_mon-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-10",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 80,
   "score_p2": 79,
-  "events_pts": null,
-  "final_score": null,
-  "score": 79,
+  "events_pts": 10,
+  "final_score": 89,
+  "score": 89,
   "hit_threshold": 80,
   "flights_cad_2pax": 836,
   "price_pp": 418,
@@ -95,9 +23,9 @@
   "total_cad": 1362.2,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-10T11:45:21+00:00",
-  "path_json": "hits/candidates/2026-12-10_san_francisco_2027-01-23_mon-off.json",
-  "path_md": "hits/candidates/2026-12-10_san_francisco_2027-01-23_mon-off.md",
+  "created": "2026-12-10T14:40:43+00:00",
+  "path_json": "hits/dry-run/2026-12-10_san_francisco_2027-01-23_mon-off.json",
+  "path_md": "hits/dry-run/2026-12-10_san_francisco_2027-01-23_mon-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -140,6 +68,92 @@
     "points": null,
     "max": null,
     "input": "citizenM San Francisco Union Square, hotel, $233 a night all-in, total $466 (Google: 21% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 10,
+    "max": 10,
+    "input": "+10: Ferry Plaza Farmers Market, Ferry Building (+3), Museum of the African Diaspora: Dewey Crumpler, Sonic Lineages (+2.4), FOG Design+Art fair, Fort Mason (+1.44), Rose B. Simpson: LEXICON, de Young Museum (+1.2), Sarah Sze: Forever is Composed of Nows, SFMOMA (+1.2), Treasures of the Pharaohs, de Young Museum (+0.96), Eliane Elias Quartet: Jobim Centennial, SFJAZZ Center (+0.42)"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-10_toronto_2027-02-05_fri-off",
+  "city": "toronto",
+  "city_name": "Toronto",
+  "window_id": "2027-02-05_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
+  "scan_date": "2026-12-10",
+  "pass": 3,
+  "score_p1": 79,
+  "score_p2": 77,
+  "events_pts": 6.3,
+  "final_score": 83,
+  "score": 83,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 763,
+  "price_pp": 382,
+  "ladder": "exceptional",
+  "total_cad": 981,
+  "lodging_source": "rental",
+  "drop_reason": null,
+  "created": "2026-12-10T14:40:43+00:00",
+  "path_json": "hits/dry-run/2026-12-10_toronto_2027-02-05_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-10_toronto_2027-02-05_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 36.86,
+    "max": 45,
+    "input": "complete trip $981 for two, 76% of what this route normally costs (~$1,289)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 3.13,
+    "max": 10,
+    "input": "February normals: highs 0 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Home in Downtown - Double Room, rental, $166 a night all-in, total $166"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 6.3,
+    "max": 10,
+    "input": "+6.3: AGO: Dawoud Bey, Material Histories, Living Landscapes (+3), AGO: Sunday Best: The Power & The Glory of Black Style (+2.4), Winterlicious (+0.72), The Winter Chocolate Show, Toronto Reference Library (+0.18)"
    }
   ]
  },
@@ -150,16 +164,16 @@
   "window_id": "2027-01-22_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-10",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 81,
   "score_p2": 80,
-  "events_pts": null,
-  "final_score": null,
-  "score": 80,
+  "events_pts": 10,
+  "final_score": 90,
+  "score": 90,
   "hit_threshold": 80,
   "flights_cad_2pax": 731,
   "price_pp": 366,
@@ -167,9 +181,9 @@
   "total_cad": 1323.0,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-10T11:45:18+00:00",
-  "path_json": "hits/candidates/2026-12-10_san_francisco_2027-01-22_fri-off.json",
-  "path_md": "hits/candidates/2026-12-10_san_francisco_2027-01-22_fri-off.md",
+  "created": "2026-12-10T14:40:42+00:00",
+  "path_json": "hits/dry-run/2026-12-10_san_francisco_2027-01-22_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-10_san_francisco_2027-01-22_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -212,6 +226,13 @@
     "points": null,
     "max": null,
     "input": "The Orchard Garden Hotel, hotel, $266 a night all-in, total $532"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 10,
+    "max": 10,
+    "input": "+10: Ferry Plaza Farmers Market, Ferry Building (+3), Museum of the African Diaspora: Dewey Crumpler, Sonic Lineages (+2.4), FOG Design+Art fair, Fort Mason (+1.44), Rose B. Simpson: LEXICON, de Young Museum (+1.2), Sarah Sze: Forever is Composed of Nows, SFMOMA (+1.2), Treasures of the Pharaohs, de Young Museum (+0.96), Eliane Elias Quartet: Jobim Centennial, SFJAZZ Center (+0.42)"
    }
   ]
  },
