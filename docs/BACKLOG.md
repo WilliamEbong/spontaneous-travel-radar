@@ -56,3 +56,11 @@ Every item stays inside section C's allowed files; none touches anything on C's 
 **Where:** `radar/flights.py`, `fetch_leg` (not the Day-1 query or the window rule). After a fresh page that was an error status, sleep longer before the next query (for example 20-40 s, growing while error pages come in a row and resetting on a good page), with a total extra-pause cap per scan of about 30 minutes so the scan (55-86 min from 3 to 8 Dec) stays well inside the workflow's 150-minute limit. No extra requests: the page is not fetched again and the budget is untouched.
 
 **Done when:** a test in `tests/` shows an error-status page triggers the longer pause, a good page resets it, and the per-scan cap stops further pauses; `python -m pytest -q` passes; the next scans' `error_status_answers` in `data/latest.json` show whether it helped (if not, retrying error pages costs requests and is William's call).
+
+## 7. Retry waits can push the scan past its deadline
+
+**Who notices:** William, on 11 Dec: coverage fell from 99.5% to 55.7% and trips logged from 232 to 130, the first time the scan hit its 110-minute deadline (`--deadline-min`, `radar/main.py`); 262 queries were skipped, all on the farthest weekends. The scan made 520 attempts for 371 answers: about 116 first attempts failed ("no data script in page") and each retry waits 30 s (`retry_wait`, `fetch_leg`), so roughly 58 of the 111 minutes went on retry waits, plus 7 minutes of error-page pauses (item 6). On 30 Nov to 10 Dec retries ran 15-49 a scan and scans took 55-87 minutes.
+
+**Where:** `radar/flights.py`, `fetch_leg` (not the Day-1 query or the window rule), or `radar/main.py`'s scan loop. One option: cap the total retry waiting per scan (like `ERROR_PAUSE_CAP_S`), or wait less once past a share of the deadline, so a bad day costs retries rather than whole weekends. No extra requests, no change to `--budget` or the deadline itself.
+
+**Done when:** do it only if a second scan in the next week hits the deadline (`budget_skipped` > 0 in `data/latest.json`); then a test in `tests/` shows the retry-wait cap stops further waits within a scan, and `python -m pytest -q` passes. If the deadline is not hit again by 18 Dec, mark it `dropped (one-off)`.
