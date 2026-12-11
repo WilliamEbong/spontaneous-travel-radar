@@ -1,0 +1,566 @@
+{
+ "id": "2026-12-11_seattle_2027-01-22_fri-off",
+ "scan_date": "2026-12-11",
+ "created": "2026-12-11T14:40:36+00:00",
+ "mode": "dry-run",
+ "stage": "hit",
+ "status": "done",
+ "drop_reason": null,
+ "is_hit": true,
+ "city": "seattle",
+ "city_name": "Seattle",
+ "window_id": "2027-01-22_fri-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-01-22",
+  "check_out": "2027-01-23",
+  "nights": 1
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "SEA",
+   "dep": "2027-01-22T09:00:00-06:00",
+   "arr": "2027-01-22T08:52:00-08:00",
+   "airlines": [
+    "AS"
+   ],
+   "flight_numbers": [
+    "AS 1460"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 112,
+   "price_cad_2pax": 520
+  },
+  "back": {
+   "from": "SEA",
+   "to": "YYC",
+   "dep": "2027-01-23T17:52:00-08:00",
+   "arr": "2027-01-23T21:30:00-06:00",
+   "airlines": [
+    "AS"
+   ],
+   "flight_numbers": [
+    "AS 1448"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 98,
+   "price_cad_2pax": 442
+  },
+  "cad_2pax": 962,
+  "price_pp": 481
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 536,
+  "good": 614,
+  "typical": 649,
+  "confidence": "medium",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 1525.12,
+ "transfers_cad": 16,
+ "conv_pts": 10,
+ "hours_on_ground": 18.5,
+ "airport_to_core_min": 40,
+ "weather": {
+  "score": 4.8,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 18.5,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   0
+  ],
+  "layover_min": 0,
+  "airport_to_core_min": 40,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "non-stop both ways (10)",
+   "airport 40 min from downtown",
+   "no car needed",
+   "lands 08:52"
+  ],
+  "city_name": "Seattle",
+  "rank": 8,
+  "nights": 1,
+  "weather": {
+   "score": 4.800000000000001,
+   "source": "normals",
+   "highs": [
+    8.4,
+    8.4,
+    8.4
+   ],
+   "precip": [
+    60.0,
+    60.0,
+    60.0
+   ],
+   "months": [
+    "January"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 536,
+   "good": 614,
+   "typical": 649
+  }
+ },
+ "pass1": {
+  "score": 77,
+  "components": {
+   "price": 38.63,
+   "time": 11.94,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 4.8
+  },
+  "lodging_cad": 162.4,
+  "lodging_source": "estimate",
+  "total_cad": 1140.4,
+  "share": 0.7477,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 38.63,
+    "max": 45,
+    "input": "complete trip $1,140 for two, 75% of what this route normally costs (~$1,525)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 11.94,
+    "max": 20,
+    "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:52"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Seattle, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 4.8,
+    "max": 10,
+    "input": "January normals: highs 8 \u00b0C, rain on 18 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "citizenM Seattle Pioneer Square",
+    "link": "https://www.marriott.com/en-us/hotels/seazp-citizenm-seattle-pioneer-square/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 87.0,
+    "currency": "USD",
+    "total_cad": 121.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 73,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 0.5,
+    "fringe": false,
+    "deal": "37% less than usual",
+    "deal_label": "Great Deal",
+    "detail": "2:00 PM",
+    "trip_score": 81,
+    "trip_total_cad": 1099.8
+   },
+   {
+    "kind": "hotel",
+    "name": "citizenM Seattle South Lake",
+    "link": "https://www.marriott.com/en-us/hotels/seazs-citizenm-seattle-south-lake/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 102.0,
+    "currency": "USD",
+    "total_cad": 142.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 87,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.6,
+    "fringe": false,
+    "deal": "21% less than usual",
+    "deal_label": "Deal",
+    "detail": "2:00 PM",
+    "trip_score": 79,
+    "trip_total_cad": 1120.8
+   },
+   {
+    "kind": "hotel",
+    "name": "Kasa Capitol Hill Seattle",
+    "link": "https://kasa.com/properties/kasa-capitol-hill-seattle?utm_source=Google&utm_medium=nonpaid&utm_campaign=GMB&utm_term=VisitHotelWebsiteButton&utm_content=CHS",
+    "total": 104.0,
+    "currency": "USD",
+    "total_cad": 145.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 90,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 1.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 79,
+    "trip_total_cad": 1123.6
+   },
+   {
+    "kind": "rental",
+    "name": "Kasa Capitol Hill Seattle",
+    "link": "",
+    "total": 122.0,
+    "currency": "USD",
+    "total_cad": 170.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 105,
+    "rating": 4.5,
+    "stars": null,
+    "km": 1.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 77,
+    "trip_total_cad": 1148.8
+   },
+   {
+    "kind": "hotel",
+    "name": "EVEN Hotel Seattle Downtown - Lake Union by IHG",
+    "link": "https://www.ihg.com/evenhotels/hotels/us/en/seattle/seasw/hoteldetail?cm_mmc=GoogleMaps-_-VN-_-US-_-SEASW",
+    "total": 123.0,
+    "currency": "USD",
+    "total_cad": 172.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 104,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 2.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 77,
+    "trip_total_cad": 1150.2
+   },
+   {
+    "kind": "hotel",
+    "name": "Crowne Plaza Seattle-Downtown by IHG",
+    "link": "https://www.ihg.com/crowneplaza/hotels/us/en/seattle/seadt/hoteldetail?cm_mmc=GoogleMaps-_-CP-_-US-_-SEADT",
+    "total": 131.0,
+    "currency": "USD",
+    "total_cad": 183.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 111,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 0.2,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 76,
+    "trip_total_cad": 1161.4
+   },
+   {
+    "kind": "rental",
+    "name": "The Boylston Hotel Capitol Hill",
+    "link": "",
+    "total": 132.0,
+    "currency": "USD",
+    "total_cad": 184.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 114,
+    "rating": 4.6,
+    "stars": null,
+    "km": 1.1,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Sleeps 2, 1 bedroom",
+    "trip_score": 75,
+    "trip_total_cad": 1162.8
+   },
+   {
+    "kind": "rental",
+    "name": "Belltown Inn - Queen Room",
+    "link": "",
+    "total": 136.0,
+    "currency": "USD",
+    "total_cad": 190.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 136,
+    "rating": 5.0,
+    "stars": null,
+    "km": 1.4,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 75,
+    "trip_total_cad": 1168.4
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 42.18,
+   "time": 11.94,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 4.8
+  },
+  "score": 81,
+  "total_cad": 1099.8,
+  "share": 0.7211,
+  "lodging_cad": 121.8,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 42.18,
+    "max": 45,
+    "input": "complete trip $1,100 for two, 72% of what this route normally costs (~$1,525)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 11.94,
+    "max": 20,
+    "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:52 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Seattle, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 4.8,
+    "max": 10,
+    "input": "January normals: highs 8 \u00b0C, rain on 18 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "citizenM Seattle Pioneer Square, hotel, $122 a night all-in, total $122 (Google: 37% less than usual)"
+   }
+  ]
+ },
+ "pass3": {
+  "events_pts": 6.2,
+  "items": [
+   {
+    "name": "Karon Davis: Not My Circus, Seattle Art Museum",
+    "url": "https://www.seattleartmuseum.org/",
+    "uniqueness": 3,
+    "fit": 1,
+    "price_cad": 45,
+    "famous": false,
+    "reason": "LA artist's plaster-cast circus on Black life and performance, on at SAM downtown 5 Nov 2026 to 4 Jul 2027; adult ticket about US$32.",
+    "affordability": 0.6,
+    "points": 1.8
+   },
+   {
+    "name": "Pike Place Market",
+    "url": "https://www.pikeplacemarket.org/",
+    "uniqueness": 3,
+    "fit": 1,
+    "price_cad": 0,
+    "famous": true,
+    "reason": "Seattle's century-old public market, a short walk from Pioneer Square; free to wander.",
+    "affordability": 1.0,
+    "points": 3.0
+   },
+   {
+    "name": "Ai Weiwei: Circle of Animals/Zodiac Heads, Olympic Sculpture Park",
+    "url": "https://www.seattleartmuseum.org/",
+    "uniqueness": 2,
+    "fit": 0.7,
+    "price_cad": 0,
+    "famous": true,
+    "reason": "Twelve bronze zodiac heads outdoors on the waterfront, free, listed through 2027.",
+    "affordability": 1.0,
+    "points": 1.4
+   }
+  ],
+  "negatives": [
+   "Wet winter: January highs around 8 C, rain on about 18 of 30 days.",
+   "No hip-hop, R&B, jazz or Afrobeats show found for 21 to 23 Jan 2027; Jazz Alley, Crocodile and Neumos calendars are not posted that far ahead.",
+   "Airbnb could not be checked from this session."
+  ],
+  "airbnb": {
+   "hint": "Airbnb not reachable"
+  },
+  "airbnb_used": false,
+  "research": "data/research/seattle-2027-01-22_fri-off.json",
+  "researched": "2026-12-11",
+  "components": {
+   "price": 42.18,
+   "time": 11.94,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 4.8
+  },
+  "score": 81,
+  "total_cad": 1099.8,
+  "share": 0.7211,
+  "lodging_cad": 121.8,
+  "lodging_source": "hotel",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 42.18,
+    "max": 45,
+    "input": "complete trip $1,100 for two, 72% of what this route normally costs (~$1,525)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 11.94,
+    "max": 20,
+    "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:52 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Seattle, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 4.8,
+    "max": 10,
+    "input": "January normals: highs 8 \u00b0C, rain on 18 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "citizenM Seattle Pioneer Square, hotel, $122 a night all-in, total $122 (Google: 37% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 6.2,
+    "max": 10,
+    "input": "+6.2: Pike Place Market (+3), Karon Davis: Not My Circus, Seattle Art Museum (+1.8), Ai Weiwei: Circle of Animals/Zodiac Heads, Olympic Sculpture Park (+1.4)"
+   }
+  ]
+ },
+ "final_score": 87,
+ "score": 87,
+ "total_cad": 1099.8,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 42.18,
+   "max": 45,
+   "input": "complete trip $1,100 for two, 72% of what this route normally costs (~$1,525)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 11.94,
+   "max": 20,
+   "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 10.0,
+   "max": 10,
+   "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:52 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 12.0,
+   "max": 15,
+   "input": "Seattle, rank 8/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 4.8,
+   "max": 10,
+   "input": "January normals: highs 8 \u00b0C, rain on 18 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "citizenM Seattle Pioneer Square, hotel, $122 a night all-in, total $122 (Google: 37% less than usual)"
+  },
+  {
+   "key": "whats_on",
+   "label": "What's on",
+   "points": 6.2,
+   "max": 10,
+   "input": "+6.2: Pike Place Market (+3), Karon Davis: Not My Circus, Seattle Art Museum (+1.8), Ai Weiwei: Circle of Animals/Zodiac Heads, Olympic Sculpture Park (+1.4)"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20SEA%20from%20YYC%20on%202027-01-22%20through%202027-01-23",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Downtown%20Seattle%2C%20Seattle%202027-01-22%20to%202027-01-23",
+  "airbnb": "https://www.airbnb.ca/s/Downtown%20Seattle%2C%20Seattle/homes?checkin=2027-01-22&checkout=2027-01-23&adults=2"
+ }
+}

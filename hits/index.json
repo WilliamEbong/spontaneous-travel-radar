@@ -1,93 +1,21 @@
 [
  {
-  "id": "2026-12-11_seattle_2027-01-22_fri-off",
-  "city": "seattle",
-  "city_name": "Seattle",
-  "window_id": "2027-01-22_fri-off",
-  "trip_class": "dayoff",
-  "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
-  "scan_date": "2026-12-11",
-  "pass": 2,
-  "score_p1": 77,
-  "score_p2": 81,
-  "events_pts": null,
-  "final_score": null,
-  "score": 81,
-  "hit_threshold": 80,
-  "flights_cad_2pax": 962,
-  "price_pp": 481,
-  "ladder": "exceptional",
-  "total_cad": 1099.8,
-  "lodging_source": "hotel",
-  "drop_reason": null,
-  "created": "2026-12-11T12:08:38+00:00",
-  "path_json": "hits/candidates/2026-12-11_seattle_2027-01-22_fri-off.json",
-  "path_md": "hits/candidates/2026-12-11_seattle_2027-01-22_fri-off.md",
-  "breakdown": [
-   {
-    "key": "price",
-    "label": "Price",
-    "points": 42.18,
-    "max": 45,
-    "input": "complete trip $1,100 for two, 72% of what this route normally costs (~$1,525)"
-   },
-   {
-    "key": "time",
-    "label": "Time there",
-    "points": 11.94,
-    "max": 20,
-    "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-   },
-   {
-    "key": "convenience",
-    "label": "Convenience",
-    "points": 10.0,
-    "max": 10,
-    "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:52 \u00b7 central room"
-   },
-   {
-    "key": "city",
-    "label": "City",
-    "points": 12.0,
-    "max": 15,
-    "input": "Seattle, rank 8/10"
-   },
-   {
-    "key": "weather",
-    "label": "Weather",
-    "points": 4.8,
-    "max": 10,
-    "input": "January normals: highs 8 \u00b0C, rain on 18 of 30 days"
-   },
-   {
-    "key": "lodging",
-    "label": "Lodging",
-    "points": null,
-    "max": null,
-    "input": "citizenM Seattle Pioneer Square, hotel, $122 a night all-in, total $122 (Google: 37% less than usual)"
-   }
-  ]
- },
- {
   "id": "2026-12-11_san_francisco_2027-01-29_fri-off",
   "city": "san_francisco",
   "city_name": "San Francisco",
   "window_id": "2027-01-29_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-11",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 78,
   "score_p2": 72,
-  "events_pts": null,
-  "final_score": null,
-  "score": 72,
+  "events_pts": 10,
+  "final_score": 82,
+  "score": 82,
   "hit_threshold": 80,
   "flights_cad_2pax": 799,
   "price_pp": 400,
@@ -95,9 +23,9 @@
   "total_cad": 1407.8,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-11T12:08:35+00:00",
-  "path_json": "hits/candidates/2026-12-11_san_francisco_2027-01-29_fri-off.json",
-  "path_md": "hits/candidates/2026-12-11_san_francisco_2027-01-29_fri-off.md",
+  "created": "2026-12-11T14:40:36+00:00",
+  "path_json": "hits/dry-run/2026-12-11_san_francisco_2027-01-29_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-11_san_francisco_2027-01-29_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -140,6 +68,92 @@
     "points": null,
     "max": null,
     "input": "Hotel Emblem San Francisco, hotel, $274 a night all-in, total $549"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 10,
+    "max": 10,
+    "input": "+10: Chinatown Flower Market Fair, Grant Avenue (+3), Ferry Plaza Farmers Market, Ferry Building (+3), Museum of the African Diaspora: Dewey Crumpler, Sonic Lineages (+2.4), Terence Blanchard residency, SFJAZZ Center (+1.2), Treasures of the Pharaohs, de Young Museum (+0.96), Ponte City: Mikhael Subotzky and Patrick Waterhouse, SFMOMA (+0.96)"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11_seattle_2027-01-22_fri-off",
+  "city": "seattle",
+  "city_name": "Seattle",
+  "window_id": "2027-01-22_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
+  "scan_date": "2026-12-11",
+  "pass": 3,
+  "score_p1": 77,
+  "score_p2": 81,
+  "events_pts": 6.2,
+  "final_score": 87,
+  "score": 87,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 962,
+  "price_pp": 481,
+  "ladder": "exceptional",
+  "total_cad": 1099.8,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-11T14:40:36+00:00",
+  "path_json": "hits/dry-run/2026-12-11_seattle_2027-01-22_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-11_seattle_2027-01-22_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 42.18,
+    "max": 45,
+    "input": "complete trip $1,100 for two, 72% of what this route normally costs (~$1,525)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 11.94,
+    "max": 20,
+    "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:52 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Seattle, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 4.8,
+    "max": 10,
+    "input": "January normals: highs 8 \u00b0C, rain on 18 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "citizenM Seattle Pioneer Square, hotel, $122 a night all-in, total $122 (Google: 37% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 6.2,
+    "max": 10,
+    "input": "+6.2: Pike Place Market (+3), Karon Davis: Not My Circus, Seattle Art Museum (+1.8), Ai Weiwei: Circle of Animals/Zodiac Heads, Olympic Sculpture Park (+1.4)"
    }
   ]
  },
@@ -150,16 +164,16 @@
   "window_id": "2027-01-23_mon-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-11",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 78,
   "score_p2": 76,
-  "events_pts": null,
-  "final_score": null,
-  "score": 76,
+  "events_pts": 6.6,
+  "final_score": 83,
+  "score": 83,
   "hit_threshold": 80,
   "flights_cad_2pax": 763,
   "price_pp": 382,
@@ -167,9 +181,9 @@
   "total_cad": 981,
   "lodging_source": "rental",
   "drop_reason": null,
-  "created": "2026-12-11T12:08:32+00:00",
-  "path_json": "hits/candidates/2026-12-11_toronto_2027-01-23_mon-off.json",
-  "path_md": "hits/candidates/2026-12-11_toronto_2027-01-23_mon-off.md",
+  "created": "2026-12-11T14:40:36+00:00",
+  "path_json": "hits/dry-run/2026-12-11_toronto_2027-01-23_mon-off.json",
+  "path_md": "hits/dry-run/2026-12-11_toronto_2027-01-23_mon-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -212,6 +226,13 @@
     "points": null,
     "max": null,
     "input": "Home in Downtown - Twin Room, rental, $166 a night all-in, total $166"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 6.6,
+    "max": 10,
+    "input": "+6.6: AGO: Dawoud Bey, Material Histories, Living Landscapes (+3), AGO: Sunday Best: The Power & The Glory of Black Style (+2.4), DesignTO Festival (+1.2)"
    }
   ]
  },

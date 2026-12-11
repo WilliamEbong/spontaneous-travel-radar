@@ -1,0 +1,42 @@
+{
+ "city": "seattle",
+ "window_id": "2027-01-22_fri-off",
+ "researched": "2026-12-11",
+ "items": [
+  {
+   "name": "Karon Davis: Not My Circus, Seattle Art Museum",
+   "url": "https://www.seattleartmuseum.org/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 45,
+   "famous": false,
+   "reason": "LA artist's plaster-cast circus on Black life and performance, on at SAM downtown 5 Nov 2026 to 4 Jul 2027; adult ticket about US$32."
+  },
+  {
+   "name": "Pike Place Market",
+   "url": "https://www.pikeplacemarket.org/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 0,
+   "famous": true,
+   "reason": "Seattle's century-old public market, a short walk from Pioneer Square; free to wander."
+  },
+  {
+   "name": "Ai Weiwei: Circle of Animals/Zodiac Heads, Olympic Sculpture Park",
+   "url": "https://www.seattleartmuseum.org/",
+   "uniqueness": 2,
+   "fit": 0.7,
+   "price_cad": 0,
+   "famous": true,
+   "reason": "Twelve bronze zodiac heads outdoors on the waterfront, free, listed through 2027."
+  }
+ ],
+ "negatives": [
+  "Wet winter: January highs around 8 C, rain on about 18 of 30 days.",
+  "No hip-hop, R&B, jazz or Afrobeats show found for 21 to 23 Jan 2027; Jazz Alley, Crocodile and Neumos calendars are not posted that far ahead.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}

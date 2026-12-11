@@ -1,17 +1,17 @@
 {
  "city": "san_francisco",
  "window_id": "2027-01-29_fri-off",
- "researched": "2026-12-02",
+ "researched": "2026-12-11",
  "items": [
   {
-   "name": "Terence Blanchard, SFJAZZ Center (Miner Auditorium)",
-   "url": "https://www.sfjazz.org/tickets/productions/26-27/terence-blanchard/",
-   "uniqueness": 2,
+   "name": "Chinatown Flower Market Fair, Grant Avenue",
+   "url": "https://www.sfstation.com/calendar/chinatown/san-francisco/01-30-2027",
+   "uniqueness": 3,
    "fit": 1,
-   "price_cad": 49,
-   "famous": true,
-   "reason": "Grammy-winning trumpeter and SFJAZZ's artistic director on his home stage, Fri 29 Jan 19:30; tickets from US$35.",
-   "date": "2027-01-29"
+   "price_cad": 0,
+   "famous": false,
+   "date": "2027-01-30",
+   "reason": "Free street fair the weekend before Lunar New Year, Sat-Sun 30-31 Jan, flowers, citrus and sweets on Grant Ave."
   },
   {
    "name": "Ferry Plaza Farmers Market, Ferry Building",
@@ -20,8 +20,27 @@
    "fit": 1,
    "price_cad": 0,
    "famous": true,
-   "reason": "The city's landmark Saturday waterfront market, free to browse (Sat 30 Jan).",
-   "date": "2027-01-30"
+   "date": "2027-01-30",
+   "reason": "The city's landmark Saturday waterfront market, free to browse (Sat 30 Jan)."
+  },
+  {
+   "name": "Terence Blanchard residency, SFJAZZ Center",
+   "url": "https://www.sfjazz.org/tickets/productions/26-27/terence-blanchard/",
+   "uniqueness": 2,
+   "fit": 1,
+   "price_cad": 49,
+   "famous": true,
+   "date": "2027-01-29",
+   "reason": "Grammy-winning trumpeter and SFJAZZ's artistic director on his home stage, 29-31 Jan 2027; tickets from US$35."
+  },
+  {
+   "name": "Museum of the African Diaspora: Dewey Crumpler, Sonic Lineages",
+   "url": "https://moadsf.org/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 21,
+   "famous": false,
+   "reason": "Oakland painter's solo show with new kinetic sculptures, on to 30 May 2027; admission about US$15."
   },
   {
    "name": "Treasures of the Pharaohs, de Young Museum",
@@ -30,7 +49,7 @@
    "fit": 0.8,
    "price_cad": 45,
    "famous": true,
-   "reason": "Egyptian treasures across 3,000 years in its final two days (closes 31 Jan 2027); ticket estimated."
+   "reason": "Egyptian objects across 3,000 years in its final weekend (closes 31 Jan 2027); ticket estimated."
   },
   {
    "name": "Ponte City: Mikhael Subotzky and Patrick Waterhouse, SFMOMA",
@@ -39,20 +58,12 @@
    "fit": 0.8,
    "price_cad": 42,
    "famous": true,
-   "reason": "Photo project on a Johannesburg tower block, opening 23 Jan 2027; admission about US$30."
-  },
-  {
-   "name": "Rose B. Simpson: LEXICON, de Young Museum",
-   "url": "https://www.famsf.org/whats-on",
-   "uniqueness": 2,
-   "fit": 0.6,
-   "price_cad": 0,
-   "famous": false,
-   "reason": "Two customised lowriders in the de Young's free courtyard, through 7 Feb 2027."
+   "reason": "Photo project on a Johannesburg tower block, opened 23 Jan 2027; admission about US$30."
   }
  ],
  "negatives": [
-  "One stop each way on Alaska, about 11 waking hours on the ground.",
+  "Home leg leaves SFO at 05:45 Sunday with a stop; only about 13 waking hours on the ground.",
+  "Pharaohs show's closing weekend may mean crowds at the de Young.",
   "Airbnb could not be checked from this session."
  ],
  "airbnb": {
