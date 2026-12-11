@@ -1,0 +1,448 @@
+{
+ "id": "2026-12-11_toronto_2027-01-23_mon-off",
+ "scan_date": "2026-12-11",
+ "created": "2026-12-11T12:08:32+00:00",
+ "mode": "dry-run",
+ "stage": "candidate",
+ "status": "awaiting_pass3",
+ "drop_reason": null,
+ "is_hit": false,
+ "city": "toronto",
+ "city_name": "Toronto",
+ "window_id": "2027-01-23_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-01-23",
+  "check_out": "2027-01-24",
+  "nights": 1
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "YYZ",
+   "dep": "2027-01-23T01:45:00-06:00",
+   "arr": "2027-01-23T06:40:00-05:00",
+   "airlines": [
+    "F8"
+   ],
+   "flight_numbers": [
+    "F8 628"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 235,
+   "price_cad_2pax": 372
+  },
+  "back": {
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-01-24T21:05:00-05:00",
+   "arr": "2027-01-25T00:45:00-06:00",
+   "airlines": [
+    "F8"
+   ],
+   "flight_numbers": [
+    "F8 629"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 280,
+   "price_cad_2pax": 391
+  },
+  "cad_2pax": 763,
+  "price_pp": 382
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 386,
+  "good": 456,
+  "typical": 515,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 1289.0,
+ "transfers_cad": 52,
+ "conv_pts": 10,
+ "hours_on_ground": 23.9,
+ "airport_to_core_min": 30,
+ "weather": {
+  "score": 2.1,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 23.9,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   0
+  ],
+  "layover_min": 0,
+  "airport_to_core_min": 30,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "non-stop both ways (10)",
+   "airport 30 min from downtown",
+   "no car needed",
+   "lands 06:40"
+  ],
+  "city_name": "Toronto",
+  "rank": 8,
+  "nights": 1,
+  "weather": {
+   "score": 2.0999999999999996,
+   "source": "normals",
+   "highs": [
+    -0.7,
+    -0.7,
+    -0.7
+   ],
+   "precip": [
+    53.333333333333336,
+    53.333333333333336,
+    53.333333333333336
+   ],
+   "months": [
+    "January"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 386,
+   "good": 456,
+   "typical": 515
+  }
+ },
+ "pass1": {
+  "score": 78,
+  "components": {
+   "price": 37.97,
+   "time": 15.43,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 2.1
+  },
+  "lodging_cad": 155.25,
+  "lodging_source": "estimate",
+  "total_cad": 970.25,
+  "share": 0.7527,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 37.97,
+    "max": 45,
+    "input": "complete trip $970 for two, 75% of what this route normally costs (~$1,289)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 2.1,
+    "max": 10,
+    "input": "January normals: highs \u22121 \u00b0C, rain on 16 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "rental",
+    "name": "Home in Downtown - Twin Room",
+    "link": "",
+    "total": 166.0,
+    "currency": "CAD",
+    "total_cad": 166,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 166,
+    "rating": 4.71,
+    "stars": null,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire house, Sleeps 2",
+    "trip_score": 76,
+    "trip_total_cad": 981
+   },
+   {
+    "kind": "hotel",
+    "name": "One King West Hotel & Residence",
+    "link": "https://www.onekingwest.com/",
+    "total": 181.0,
+    "currency": "CAD",
+    "total_cad": 181,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 149,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 0.6,
+    "fringe": false,
+    "deal": "23% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 75,
+    "trip_total_cad": 996
+   },
+   {
+    "kind": "hotel",
+    "name": "Novotel Toronto Centre",
+    "link": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=0931&merchantid=seo-maps-CA-0931&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+    "total": 189.0,
+    "currency": "CAD",
+    "total_cad": 189,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 158,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 74,
+    "trip_total_cad": 1004
+   },
+   {
+    "kind": "hotel",
+    "name": "The Anndore House - JDV by Hyatt",
+    "link": "https://www.hyatt.com/jdv-by-hyatt/en-US/torjd-the-anndore-house?src=corp_lclb_google_seo_torjd&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "total": 194.0,
+    "currency": "CAD",
+    "total_cad": 194,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 163,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 1.7,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 73,
+    "trip_total_cad": 1009
+   },
+   {
+    "kind": "rental",
+    "name": "Downtown Toronto Condo - One-Bedroom Apartment",
+    "link": "https://www.booking.com/hotel/ca/downtown-toronto-condo-toronto10.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-16487529&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-16487529_grp-1_gendate-20261208",
+    "total": 199.0,
+    "currency": "CAD",
+    "total_cad": 199,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 165,
+    "rating": 4.3,
+    "stars": null,
+    "km": 1.1,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 3",
+    "trip_score": 73,
+    "trip_total_cad": 1014
+   },
+   {
+    "kind": "hotel",
+    "name": "Residence Inn by Marriott Toronto Downtown/Entertainment District",
+    "link": "https://www.marriott.com/en-us/hotels/yyztd-residence-inn-toronto-downtown-entertainment-district/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 223.0,
+    "currency": "CAD",
+    "total_cad": 223,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 187,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.1,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 70,
+    "trip_total_cad": 1038
+   },
+   {
+    "kind": "hotel",
+    "name": "Hotel Riu Plaza Toronto",
+    "link": "https://www.riu.com/en/hotel/canada/toronto/hotel-riu-plaza-toronto?utm_source=google&utm_medium=organic&utm_campaign=my_business&utm_content=ZTO",
+    "total": 231.0,
+    "currency": "CAD",
+    "total_cad": 231,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 193,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 70,
+    "trip_total_cad": 1046
+   },
+   {
+    "kind": "hotel",
+    "name": "Hilton Toronto",
+    "link": "https://www.hilton.com/en/hotels/torhihh-hilton-toronto/?SEO_id=GMB-AMER-HH-TORHIHH",
+    "total": 234.0,
+    "currency": "CAD",
+    "total_cad": 234,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 192,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 0.4,
+    "fringe": false,
+    "deal": "18% less than usual",
+    "deal_label": "Deal",
+    "detail": "4:00 PM",
+    "trip_score": 69,
+    "trip_total_cad": 1049
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 36.86,
+   "time": 15.43,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 2.1
+  },
+  "score": 76,
+  "total_cad": 981,
+  "share": 0.7611,
+  "lodging_cad": 166,
+  "lodging_source": "rental",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 36.86,
+    "max": 45,
+    "input": "complete trip $981 for two, 76% of what this route normally costs (~$1,289)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 2.1,
+    "max": 10,
+    "input": "January normals: highs \u22121 \u00b0C, rain on 16 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Home in Downtown - Twin Room, rental, $166 a night all-in, total $166"
+   }
+  ]
+ },
+ "pass3": null,
+ "final_score": null,
+ "score": 76,
+ "total_cad": 981,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 36.86,
+   "max": 45,
+   "input": "complete trip $981 for two, 76% of what this route normally costs (~$1,289)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 15.43,
+   "max": 20,
+   "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 10.0,
+   "max": 10,
+   "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 12.0,
+   "max": 15,
+   "input": "Toronto, rank 8/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 2.1,
+   "max": 10,
+   "input": "January normals: highs \u22121 \u00b0C, rain on 16 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "Home in Downtown - Twin Room, rental, $166 a night all-in, total $166"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20YYZ%20from%20YYC%20on%202027-01-23%20through%202027-01-24",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Downtown%20Toronto%2C%20Toronto%202027-01-23%20to%202027-01-24",
+  "airbnb": "https://www.airbnb.ca/s/Downtown%20Toronto%2C%20Toronto/homes?checkin=2027-01-23&checkout=2027-01-24&adults=2"
+ }
+}

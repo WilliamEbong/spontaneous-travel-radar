@@ -1,0 +1,411 @@
+{
+ "id": "2026-12-11_san_francisco_2027-01-29_fri-off",
+ "scan_date": "2026-12-11",
+ "created": "2026-12-11T12:08:35+00:00",
+ "mode": "dry-run",
+ "stage": "candidate",
+ "status": "awaiting_pass3",
+ "drop_reason": null,
+ "is_hit": false,
+ "city": "san_francisco",
+ "city_name": "San Francisco",
+ "window_id": "2027-01-29_fri-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-01-29",
+  "check_out": "2027-01-31",
+  "nights": 2
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "SFO",
+   "dep": "2027-01-29T14:45:00-06:00",
+   "arr": "2027-01-29T15:50:00-08:00",
+   "airlines": [
+    "WS"
+   ],
+   "flight_numbers": [
+    "WS 1500"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 185,
+   "price_cad_2pax": 486
+  },
+  "back": {
+   "from": "SFO",
+   "to": "YYC",
+   "dep": "2027-01-31T05:45:00-08:00",
+   "arr": "2027-01-31T12:55:00-06:00",
+   "airlines": [
+    "DL"
+   ],
+   "flight_numbers": [
+    "DL 1331",
+    "DL 3705"
+   ],
+   "stops": 1,
+   "layover_min": 46,
+   "duration_min": 310,
+   "price_cad_2pax": 313
+  },
+  "cad_2pax": 799,
+  "price_pp": 400
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 400,
+  "good": 500,
+  "typical": 597,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 1871.12,
+ "transfers_cad": 60,
+ "conv_pts": 5,
+ "hours_on_ground": 13.4,
+ "airport_to_core_min": 35,
+ "weather": {
+  "score": 7.9,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 13.4,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   1
+  ],
+  "layover_min": 46,
+  "airport_to_core_min": 35,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "one stop, 46-min layover (5)",
+   "airport 35 min from downtown",
+   "no car needed",
+   "lands 15:50"
+  ],
+  "city_name": "San Francisco",
+  "rank": 8,
+  "nights": 2,
+  "weather": {
+   "score": 7.9333333333333345,
+   "source": "normals",
+   "highs": [
+    14.3,
+    14.3,
+    14.3
+   ],
+   "precip": [
+    36.666666666666664,
+    36.666666666666664,
+    36.666666666666664
+   ],
+   "months": [
+    "January"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 400,
+   "good": 500,
+   "typical": 597
+  }
+ },
+ "pass1": {
+  "score": 78,
+  "components": {
+   "price": 44.72,
+   "time": 8.66,
+   "convenience": 5.0,
+   "city": 12.0,
+   "weather": 7.93
+  },
+  "lodging_cad": 454.72,
+  "lodging_source": "estimate",
+  "total_cad": 1313.72,
+  "share": 0.7021,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 44.72,
+    "max": 45,
+    "input": "complete trip $1,314 for two, 70% of what this route normally costs (~$1,871)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 8.66,
+    "max": 20,
+    "input": "13 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop, 46-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 15:50"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 7.93,
+    "max": 10,
+    "input": "January normals: highs 14 \u00b0C, rain on 11 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "Hotel Emblem San Francisco",
+    "link": "https://www.hotelemblem.com/?utm_source=google-gbp&utm_medium=organic&utm_campaign=gbp",
+    "total": 392.0,
+    "currency": "USD",
+    "total_cad": 548.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 167,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 1.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 72,
+    "trip_total_cad": 1407.8
+   },
+   {
+    "kind": "hotel",
+    "name": "Galleria Park Hotel",
+    "link": "https://www.galleriapark.com/",
+    "total": 413.0,
+    "currency": "USD",
+    "total_cad": 578.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 175,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 2.2,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 70,
+    "trip_total_cad": 1437.2
+   },
+   {
+    "kind": "hotel",
+    "name": "Grand Hyatt San Francisco",
+    "link": "https://www.hyatt.com/grand-hyatt/en-US/sfous-grand-hyatt-san-francisco?src=corp_lclb_google_seo_sfous&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "total": 436.0,
+    "currency": "USD",
+    "total_cad": 610.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 183,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.9,
+    "fringe": false,
+    "deal": "25% less than usual",
+    "deal_label": "Deal",
+    "detail": "4:00 PM",
+    "trip_score": 67,
+    "trip_total_cad": 1469.4
+   },
+   {
+    "kind": "hotel",
+    "name": "InterContinental Mark Hopkins San Francisco by IHG",
+    "link": "https://www.ihg.com/intercontinental/hotels/us/en/san-francisco/sfoha/hoteldetail?cm_mmc=GoogleMaps-_-IC-_-US-_-SFOHA",
+    "total": 438.0,
+    "currency": "USD",
+    "total_cad": 613.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 187,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 2.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 67,
+    "trip_total_cad": 1472.2
+   },
+   {
+    "kind": "rental",
+    "name": "Luxury Studio | Prime San Francisco Spot",
+    "link": "https://www.vrbo.com/pdp/lo/106433667?MDPCID=VRBO-META.HPA.WEB-ORGANIC.VR",
+    "total": 469.0,
+    "currency": "USD",
+    "total_cad": 656.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 235,
+    "rating": 4.9,
+    "stars": null,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Sleeps 4, 1 bathroom",
+    "trip_score": 64,
+    "trip_total_cad": 1515.6
+   },
+   {
+    "kind": "rental",
+    "name": "Cozy studio in San Francisco's Union Square neighborhood with great amenities!",
+    "link": "",
+    "total": 1099.0,
+    "currency": "USD",
+    "total_cad": 1538.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 550,
+    "rating": 4.5,
+    "stars": null,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 4",
+    "trip_score": 24,
+    "trip_total_cad": 2397.6
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 38.02,
+   "time": 8.66,
+   "convenience": 5.0,
+   "city": 12.0,
+   "weather": 7.93
+  },
+  "score": 72,
+  "total_cad": 1407.8,
+  "share": 0.7524,
+  "lodging_cad": 548.8,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 38.02,
+    "max": 45,
+    "input": "complete trip $1,408 for two, 75% of what this route normally costs (~$1,871)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 8.66,
+    "max": 20,
+    "input": "13 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop, 46-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 15:50 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 7.93,
+    "max": 10,
+    "input": "January normals: highs 14 \u00b0C, rain on 11 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Hotel Emblem San Francisco, hotel, $274 a night all-in, total $549"
+   }
+  ]
+ },
+ "pass3": null,
+ "final_score": null,
+ "score": 72,
+ "total_cad": 1407.8,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 38.02,
+   "max": 45,
+   "input": "complete trip $1,408 for two, 75% of what this route normally costs (~$1,871)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 8.66,
+   "max": 20,
+   "input": "13 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 5.0,
+   "max": 10,
+   "input": "one stop, 46-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 15:50 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 12.0,
+   "max": 15,
+   "input": "San Francisco, rank 8/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 7.93,
+   "max": 10,
+   "input": "January normals: highs 14 \u00b0C, rain on 11 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "Hotel Emblem San Francisco, hotel, $274 a night all-in, total $549"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20SFO%20from%20YYC%20on%202027-01-29%20through%202027-01-31",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Union%20Square%2C%20San%20Francisco%202027-01-29%20to%202027-01-31",
+  "airbnb": "https://www.airbnb.ca/s/Union%20Square%2C%20San%20Francisco/homes?checkin=2027-01-29&checkout=2027-01-31&adults=2"
+ }
+}
