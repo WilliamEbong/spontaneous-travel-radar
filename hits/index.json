@@ -1,165 +1,21 @@
 [
  {
-  "id": "2026-12-12_toronto_2027-01-30_mon-off",
-  "city": "toronto",
-  "city_name": "Toronto",
-  "window_id": "2027-01-30_mon-off",
-  "trip_class": "dayoff",
-  "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
-  "scan_date": "2026-12-12",
-  "pass": 2,
-  "score_p1": 78,
-  "score_p2": 77,
-  "events_pts": null,
-  "final_score": null,
-  "score": 77,
-  "hit_threshold": 80,
-  "flights_cad_2pax": 763,
-  "price_pp": 382,
-  "ladder": "exceptional",
-  "total_cad": 981,
-  "lodging_source": "rental",
-  "drop_reason": null,
-  "created": "2026-12-12T12:08:56+00:00",
-  "path_json": "hits/candidates/2026-12-12_toronto_2027-01-30_mon-off.json",
-  "path_md": "hits/candidates/2026-12-12_toronto_2027-01-30_mon-off.md",
-  "breakdown": [
-   {
-    "key": "price",
-    "label": "Price",
-    "points": 36.86,
-    "max": 45,
-    "input": "complete trip $981 for two, 76% of what this route normally costs (~$1,289)"
-   },
-   {
-    "key": "time",
-    "label": "Time there",
-    "points": 15.43,
-    "max": 20,
-    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-   },
-   {
-    "key": "convenience",
-    "label": "Convenience",
-    "points": 10.0,
-    "max": 10,
-    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
-   },
-   {
-    "key": "city",
-    "label": "City",
-    "points": 12.0,
-    "max": 15,
-    "input": "Toronto, rank 8/10"
-   },
-   {
-    "key": "weather",
-    "label": "Weather",
-    "points": 2.44,
-    "max": 10,
-    "input": "January/February normals: highs \u22121\u20130 \u00b0C, rain on 15 of 30 days"
-   },
-   {
-    "key": "lodging",
-    "label": "Lodging",
-    "points": null,
-    "max": null,
-    "input": "Home in Downtown - Twin Room, rental, $166 a night all-in, total $166"
-   }
-  ]
- },
- {
-  "id": "2026-12-12_toronto_2027-01-29_fri-off",
-  "city": "toronto",
-  "city_name": "Toronto",
-  "window_id": "2027-01-29_fri-off",
-  "trip_class": "dayoff",
-  "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
-  "scan_date": "2026-12-12",
-  "pass": 2,
-  "score_p1": 78,
-  "score_p2": 76,
-  "events_pts": null,
-  "final_score": null,
-  "score": 76,
-  "hit_threshold": 80,
-  "flights_cad_2pax": 763,
-  "price_pp": 382,
-  "ladder": "exceptional",
-  "total_cad": 981,
-  "lodging_source": "rental",
-  "drop_reason": null,
-  "created": "2026-12-12T12:08:53+00:00",
-  "path_json": "hits/candidates/2026-12-12_toronto_2027-01-29_fri-off.json",
-  "path_md": "hits/candidates/2026-12-12_toronto_2027-01-29_fri-off.md",
-  "breakdown": [
-   {
-    "key": "price",
-    "label": "Price",
-    "points": 36.86,
-    "max": 45,
-    "input": "complete trip $981 for two, 76% of what this route normally costs (~$1,289)"
-   },
-   {
-    "key": "time",
-    "label": "Time there",
-    "points": 15.43,
-    "max": 20,
-    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-   },
-   {
-    "key": "convenience",
-    "label": "Convenience",
-    "points": 10.0,
-    "max": 10,
-    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
-   },
-   {
-    "key": "city",
-    "label": "City",
-    "points": 12.0,
-    "max": 15,
-    "input": "Toronto, rank 8/10"
-   },
-   {
-    "key": "weather",
-    "label": "Weather",
-    "points": 2.1,
-    "max": 10,
-    "input": "January normals: highs \u22121 \u00b0C, rain on 16 of 30 days"
-   },
-   {
-    "key": "lodging",
-    "label": "Lodging",
-    "points": null,
-    "max": null,
-    "input": "Home in Downtown - Double Room, rental, $166 a night all-in, total $166"
-   }
-  ]
- },
- {
   "id": "2026-12-12_san_francisco_2027-02-06_mon-off",
   "city": "san_francisco",
   "city_name": "San Francisco",
   "window_id": "2027-02-06_mon-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-12",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 81,
   "score_p2": 81,
-  "events_pts": null,
-  "final_score": null,
-  "score": 81,
+  "events_pts": 6.0,
+  "final_score": 87,
+  "score": 87,
   "hit_threshold": 80,
   "flights_cad_2pax": 711,
   "price_pp": 356,
@@ -167,9 +23,9 @@
   "total_cad": 1219.0,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-12T12:08:50+00:00",
-  "path_json": "hits/candidates/2026-12-12_san_francisco_2027-02-06_mon-off.json",
-  "path_md": "hits/candidates/2026-12-12_san_francisco_2027-02-06_mon-off.md",
+  "created": "2026-12-12T14:35:58+00:00",
+  "path_json": "hits/dry-run/2026-12-12_san_francisco_2027-02-06_mon-off.json",
+  "path_md": "hits/dry-run/2026-12-12_san_francisco_2027-02-06_mon-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -212,6 +68,171 @@
     "points": null,
     "max": null,
     "input": "Hotel Emblem San Francisco, hotel, $224 a night all-in, total $448 (Google: 16% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 6.0,
+    "max": 10,
+    "input": "+6: Ferry Plaza Farmers Market, Ferry Building (+3), Rose B. Simpson: LEXICON, de Young Museum (+1.2), Lunar New Year's Day in Chinatown (+1.2), C\u00e9cile McLorin Salvant, SFJAZZ Center (Miner Auditorium) (+0.6)"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12_toronto_2027-01-29_fri-off",
+  "city": "toronto",
+  "city_name": "Toronto",
+  "window_id": "2027-01-29_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
+  "scan_date": "2026-12-12",
+  "pass": 3,
+  "score_p1": 78,
+  "score_p2": 76,
+  "events_pts": 7.8,
+  "final_score": 84,
+  "score": 84,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 763,
+  "price_pp": 382,
+  "ladder": "exceptional",
+  "total_cad": 981,
+  "lodging_source": "rental",
+  "drop_reason": null,
+  "created": "2026-12-12T14:35:58+00:00",
+  "path_json": "hits/dry-run/2026-12-12_toronto_2027-01-29_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-12_toronto_2027-01-29_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 36.86,
+    "max": 45,
+    "input": "complete trip $981 for two, 76% of what this route normally costs (~$1,289)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 2.1,
+    "max": 10,
+    "input": "January normals: highs \u22121 \u00b0C, rain on 16 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Home in Downtown - Double Room, rental, $166 a night all-in, total $166"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 7.8,
+    "max": 10,
+    "input": "+7.8: AGO: Dawoud Bey, Material Histories, Living Landscapes (+3), AGO: Sunday Best: The Power & The Glory of Black Style (+2.4), DesignTO Festival, closing weekend (+1.2), Winterlicious opening weekend (+0.72), Bang On A Can All-Stars: Reich and Glass at 90, Koerner Hall (+0.48)"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12_toronto_2027-01-30_mon-off",
+  "city": "toronto",
+  "city_name": "Toronto",
+  "window_id": "2027-01-30_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
+  "scan_date": "2026-12-12",
+  "pass": 3,
+  "score_p1": 78,
+  "score_p2": 77,
+  "events_pts": 7.8,
+  "final_score": 85,
+  "score": 85,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 763,
+  "price_pp": 382,
+  "ladder": "exceptional",
+  "total_cad": 981,
+  "lodging_source": "rental",
+  "drop_reason": null,
+  "created": "2026-12-12T14:35:58+00:00",
+  "path_json": "hits/dry-run/2026-12-12_toronto_2027-01-30_mon-off.json",
+  "path_md": "hits/dry-run/2026-12-12_toronto_2027-01-30_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 36.86,
+    "max": 45,
+    "input": "complete trip $981 for two, 76% of what this route normally costs (~$1,289)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 2.44,
+    "max": 10,
+    "input": "January/February normals: highs \u22121\u20130 \u00b0C, rain on 15 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Home in Downtown - Twin Room, rental, $166 a night all-in, total $166"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 7.8,
+    "max": 10,
+    "input": "+7.8: AGO: Dawoud Bey, Material Histories, Living Landscapes (+3), AGO: Sunday Best: The Power & The Glory of Black Style (+2.4), DesignTO Festival, closing weekend (+1.2), Winterlicious opening weekend (+0.72), Bang On A Can All-Stars: Reich and Glass at 90, Koerner Hall (+0.48)"
    }
   ]
  },

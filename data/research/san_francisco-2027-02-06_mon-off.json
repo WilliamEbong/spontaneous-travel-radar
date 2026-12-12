@@ -1,7 +1,7 @@
 {
  "city": "san_francisco",
  "window_id": "2027-02-06_mon-off",
- "researched": "2026-12-03",
+ "researched": "2026-12-12",
  "items": [
   {
    "name": "Cécile McLorin Salvant, SFJAZZ Center (Miner Auditorium)",
@@ -44,8 +44,9 @@
   }
  ],
  "negatives": [
-  "Flight out has one stop (68-minute layover in Seattle).",
+  "Flight out has one stop (68-minute layover in Seattle); the flight home leaves at 05:45.",
   "The Chinese New Year parade is 20 Feb, two weeks after this trip.",
+  "San Francisco Symphony's Lunar New Year concert (Sat 6 Feb, 5 pm) is from about US$72, over the concert price line.",
   "Airbnb could not be checked from this session."
  ],
  "airbnb": {

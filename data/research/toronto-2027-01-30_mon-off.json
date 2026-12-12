@@ -1,7 +1,7 @@
 {
  "city": "toronto",
  "window_id": "2027-01-30_mon-off",
- "researched": "2026-11-30",
+ "researched": "2026-12-12",
  "items": [
   {
    "name": "AGO: Sunday Best: The Power & The Glory of Black Style",
@@ -20,7 +20,7 @@
    "fit": 0.6,
    "price_cad": 45,
    "famous": false,
-   "reason": "The city's prix-fixe restaurant festival starts 29 Jan 2027 (runs to 11 Feb); a set dinner at a place you would not normally get into, about $45 a head estimated."
+   "reason": "The city's prix-fixe restaurant festival runs 29 Jan to 11 Feb 2027; a set dinner at a place you would not normally get into, about $45 a head estimated."
   },
   {
    "name": "Bang On A Can All-Stars: Reich and Glass at 90, Koerner Hall",
