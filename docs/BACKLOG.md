@@ -57,7 +57,7 @@ Every item stays inside section C's allowed files; none touches anything on C's 
 
 **Done when:** a test in `tests/` shows an error-status page triggers the longer pause, a good page resets it, and the per-scan cap stops further pauses; `python -m pytest -q` passes; the next scans' `error_status_answers` in `data/latest.json` show whether it helped (if not, retrying error pages costs requests and is William's call).
 
-## 7. Retry waits can push the scan past its deadline
+## 7. Retry waits can push the scan past its deadline (done (iter 2026-12-12))
 
 **Who notices:** William, on 11 Dec: coverage fell from 99.5% to 55.7% and trips logged from 232 to 130, the first time the scan hit its 110-minute deadline (`--deadline-min`, `radar/main.py`); 262 queries were skipped, all on the farthest weekends. The scan made 520 attempts for 371 answers: about 116 first attempts failed ("no data script in page") and each retry waits 30 s (`retry_wait`, `fetch_leg`), so roughly 58 of the 111 minutes went on retry waits, plus 7 minutes of error-page pauses (item 6). On 30 Nov to 10 Dec retries ran 6-44 a scan and scans took 55-87 minutes. It happened again on 12 Dec: coverage 54.4%, 272 queries skipped, 496 attempts for 360 answers, 13.7 minutes of error-page pauses, 111 minutes in all.
 
