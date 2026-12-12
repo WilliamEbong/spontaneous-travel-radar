@@ -244,3 +244,32 @@ def test_error_status_page_pauses_longer_resets_and_caps(tmp_path, monkeypatch):
     n = len(sleeps)
     leg(0)                                                     # cache hit: no fetch, no pause
     assert len(sleeps) == n and len(calls) == 5 and budget.used == 5
+
+
+def test_retry_waits_stop_at_the_per_scan_cap(tmp_path, monkeypatch):
+    """Backlog item 7: each retry waits retry_wait until the scan's total reaches RETRY_WAIT_CAP_S; after that a
+    retry gets no extra wait. Every attempt still takes one unit of budget and nothing is fetched more than twice."""
+    import radar.flights as fl
+    good = load_fixture("ff_yyc_yvr_oneway.json")[0]
+    attempts = []
+
+    def flaky(q):   # every query fails once, then answers
+        attempts.append(q.key())
+        if attempts.count(q.key()) == 1:
+            raise FetchError("no data script in page (blocked, consent page or layout change)")
+        return [good]
+    monkeypatch.setattr(fl, "_fetch_items", flaky)
+    sleeps = []
+    monkeypatch.setattr(fl.time, "sleep", sleeps.append)
+    monkeypatch.setattr(fl, "RETRY_WAIT_CAP_S", 70.0)
+    fl.reset_error_pause()
+    budget = Budget(max_attempts=10)
+    for n in range(4):
+        legs = fetch_leg(LegQuery("YYC", "YVR", date(2026, 12, 1) + timedelta(days=n), origin_tz="America/Edmonton",
+                                  dest_tz="America/Vancouver"), budget, sleep_range=(0, 0), cache_dir=tmp_path,
+                         retry_wait=30.0)
+        assert len(legs) == 1
+    assert [s for s in sleeps if s] == [30.0, 30.0, 10.0]     # capped at 70 s, then no further retry wait
+    assert fl.RETRY_WAIT["total_s"] == 70.0 and budget.used == 8
+    fl.reset_error_pause()
+    assert fl.RETRY_WAIT["total_s"] == 0.0                    # a new scan starts with the full allowance

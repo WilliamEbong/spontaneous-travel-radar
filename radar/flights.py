@@ -88,9 +88,24 @@ ERROR_PAUSE_MAX_S = 60.0
 ERROR_PAUSE_CAP_S = 30 * 60.0
 ERROR_PAUSE = {"in_a_row": 0, "total_s": 0.0}
 
+# Backlog item 7: the wait before a retry counts against RETRY_WAIT_CAP_S per scan; past it a retry goes after the
+# normal short pause only. On 11 and 12 Dec about 116 retries x 30 s ran the scan into its 110-minute deadline.
+# No extra requests: the retry was already allowed and still takes one unit of budget. Reset per scan.
+RETRY_WAIT_CAP_S = 15 * 60.0
+RETRY_WAIT = {"total_s": 0.0}
+
 
 def reset_error_pause() -> None:
+    """Per-scan reset of the error-page pauses and the retry-wait total."""
     ERROR_PAUSE.update(in_a_row=0, total_s=0.0)
+    RETRY_WAIT.update(total_s=0.0)
+
+
+def _retry_wait(retry_wait: float) -> None:
+    wait = min(retry_wait, RETRY_WAIT_CAP_S - RETRY_WAIT["total_s"])
+    if wait > 0:
+        RETRY_WAIT["total_s"] += wait
+        time.sleep(wait)
 
 
 def _pause_after_page(was_error: bool, step_s: float) -> None:
@@ -269,7 +284,7 @@ def fetch_leg(q: LegQuery, budget: Budget, *, sleep_range=(3.0, 7.0), cache_dir=
             if not budget.take():
                 raise FetchError("budget")
             if attempt:
-                time.sleep(retry_wait)
+                _retry_wait(retry_wait)
             time.sleep(random.uniform(*sleep_range))
             try:
                 items = [x for it in _fetch_items(q) if (x := slim(it)) is not None]

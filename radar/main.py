@@ -15,7 +15,7 @@ from pathlib import Path
 
 from radar.config import load_cities, load_days_off, load_holidays, load_interests, load_references, load_scoring
 from radar.export import write_digests_index, write_history_csvs, write_hits_index, write_latest, write_series, write_weekly_summary
-from radar.flights import ERROR_PAUSE, HOME, STATUS_ANSWERS, Budget, FetchError, build_queries, fetch_leg, reset_error_pause
+from radar.flights import ERROR_PAUSE, HOME, RETRY_WAIT, STATUS_ANSWERS, Budget, FetchError, build_queries, fetch_leg, reset_error_pause
 from radar.hits import candidate_id, fare_dropped, finalize, pass2, previous_candidate, write_candidate
 from radar.hotels import check_lodging, used_this_month
 from radar.itineraries import assemble, back_ok, out_ok
@@ -181,6 +181,7 @@ def scan(args) -> int:
         "windows": len(windows), "city_windows_with_trips": len(winners), "history_rows": len(rows),
         "funnel": funnel, "error_status_answers": STATUS_ANSWERS["error_status"],
         "error_pause_min": round(ERROR_PAUSE["total_s"] / 60, 1),
+        "retry_wait_min": round(RETRY_WAIT["total_s"] / 60, 1),
         "candidates": sum(x.candidate for x in winners), "pass2_checks": checks, "serpapi_lookups": lookups,
         "serpapi_used_this_month": used_this_month(today.strftime("%Y-%m")), "serpapi_cap": s.serpapi_monthly_cap,
         "host": "github-actions" if os.environ.get("GITHUB_ACTIONS") else ("offline" if args.offline else "local"),
