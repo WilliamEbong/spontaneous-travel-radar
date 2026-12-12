@@ -273,3 +273,25 @@ def test_retry_waits_stop_at_the_per_scan_cap(tmp_path, monkeypatch):
     assert fl.RETRY_WAIT["total_s"] == 70.0 and budget.used == 8
     fl.reset_error_pause()
     assert fl.RETRY_WAIT["total_s"] == 0.0                    # a new scan starts with the full allowance
+
+
+def test_waits_shrink_to_the_slack_before_the_deadline(monkeypatch):
+    """Deadline guard: an optional wait is cut to the time the deadline can spare after EST_QUERY_S per query still
+    to fetch, so waiting never pushes a query past the deadline. No deadline set: the wait is untouched."""
+    import radar.flights as fl
+    fl.reset_error_pause()
+    assert fl._within_slack(30.0) == 30.0                       # no deadline (tests, other callers)
+    monkeypatch.setattr(fl.time, "time", lambda: 1000.0)
+    fl.SCAN_CLOCK.update(deadline_ts=1000.0 + 10 * fl.EST_QUERY_S + 12.0, remaining=10)
+    assert fl._within_slack(30.0) == 12.0                       # 12 s to spare: cut from 30
+    assert fl.SCAN_CLOCK["waits_cut_s"] == 18.0
+    fl.SCAN_CLOCK["remaining"] = 20                             # more left to fetch than time allows: no wait at all
+    assert fl._within_slack(30.0) == 0.0
+    sleeps = []
+    monkeypatch.setattr(fl.time, "sleep", sleeps.append)
+    fl._retry_wait(30.0)
+    fl.ERROR_PAUSE["in_a_row"] = 0
+    fl._pause_after_page(True, 20.0)
+    assert sleeps == [] and fl.RETRY_WAIT["total_s"] == 0.0 and fl.ERROR_PAUSE["total_s"] == 0.0
+    fl.reset_error_pause()
+    assert fl.SCAN_CLOCK["deadline_ts"] is None

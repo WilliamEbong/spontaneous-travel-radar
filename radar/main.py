@@ -15,7 +15,7 @@ from pathlib import Path
 
 from radar.config import load_cities, load_days_off, load_holidays, load_interests, load_references, load_scoring
 from radar.export import write_digests_index, write_history_csvs, write_hits_index, write_latest, write_series, write_weekly_summary
-from radar.flights import ERROR_PAUSE, HOME, RETRY_WAIT, STATUS_ANSWERS, Budget, FetchError, build_queries, fetch_leg, reset_error_pause
+from radar.flights import ERROR_PAUSE, HOME, RETRY_WAIT, SCAN_CLOCK, STATUS_ANSWERS, Budget, FetchError, build_queries, fetch_leg, reset_error_pause
 from radar.hits import candidate_id, fare_dropped, finalize, pass2, previous_candidate, write_candidate
 from radar.hotels import check_lodging, used_this_month
 from radar.itineraries import assemble, back_ok, out_ok
@@ -62,8 +62,14 @@ def scan(args) -> int:
     budget = Budget(0 if args.offline else args.budget)
     STATUS_ANSWERS["error_status"] = 0
     reset_error_pause()
+    if not args.offline:   # optional waits only spend time the deadline can spare (radar/flights.py, SCAN_CLOCK)
+        SCAN_CLOCK["deadline_ts"] = t0 + args.deadline_min * 60
+    uncached = [not (flight_cache / f"{q.key()}.json").exists() for q in queries]
+    to_fetch = sum(uncached)
     legs, errors, skipped, cache_hits, streak, blocked = {}, [], 0, 0, 0, False
-    for q in queries:
+    for i, q in enumerate(queries):
+        SCAN_CLOCK["remaining"] = to_fetch
+        to_fetch -= uncached[i]
         cached = (flight_cache / f"{q.key()}.json").exists()
         if (blocked or time.time() - t0 > args.deadline_min * 60) and not cached:
             skipped += 1   # past the deadline: score what we have rather than lose the day to the job timeout
@@ -182,6 +188,7 @@ def scan(args) -> int:
         "funnel": funnel, "error_status_answers": STATUS_ANSWERS["error_status"],
         "error_pause_min": round(ERROR_PAUSE["total_s"] / 60, 1),
         "retry_wait_min": round(RETRY_WAIT["total_s"] / 60, 1),
+        "waits_cut_min": round(SCAN_CLOCK["waits_cut_s"] / 60, 1),
         "candidates": sum(x.candidate for x in winners), "pass2_checks": checks, "serpapi_lookups": lookups,
         "serpapi_used_this_month": used_this_month(today.strftime("%Y-%m")), "serpapi_cap": s.serpapi_monthly_cap,
         "host": "github-actions" if os.environ.get("GITHUB_ACTIONS") else ("offline" if args.offline else "local"),

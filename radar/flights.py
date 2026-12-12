@@ -94,15 +94,34 @@ ERROR_PAUSE = {"in_a_row": 0, "total_s": 0.0}
 RETRY_WAIT_CAP_S = 15 * 60.0
 RETRY_WAIT = {"total_s": 0.0}
 
+# Deadline guard: the two optional waits above (retry wait, error-page pause) only spend time the scan can spare.
+# The scan loop sets SCAN_CLOCK["deadline_ts"] and, before each query, how many uncached queries are left (this one
+# included). A wait is cut to the slack: time to the deadline minus EST_QUERY_S per query still to fetch (5.3 s
+# an attempt on 11-12 Dec, plus about 30% retries, with a margin). So waiting can never push a query past the
+# deadline; only the fetching itself can. No deadline set (tests, other callers): the caps above are the only limit.
+EST_QUERY_S = 8.0
+SCAN_CLOCK = {"deadline_ts": None, "remaining": 0, "waits_cut_s": 0.0}
+
 
 def reset_error_pause() -> None:
-    """Per-scan reset of the error-page pauses and the retry-wait total."""
+    """Per-scan reset of the error-page pauses, the retry-wait total and the deadline guard."""
     ERROR_PAUSE.update(in_a_row=0, total_s=0.0)
     RETRY_WAIT.update(total_s=0.0)
+    SCAN_CLOCK.update(deadline_ts=None, remaining=0, waits_cut_s=0.0)
+
+
+def _within_slack(wait: float) -> float:
+    """The part of an optional wait the deadline can spare (all of it when no deadline is set)."""
+    if wait <= 0 or SCAN_CLOCK["deadline_ts"] is None:
+        return wait
+    slack = SCAN_CLOCK["deadline_ts"] - time.time() - SCAN_CLOCK["remaining"] * EST_QUERY_S
+    allowed = max(0.0, min(wait, slack))
+    SCAN_CLOCK["waits_cut_s"] += wait - allowed
+    return allowed
 
 
 def _retry_wait(retry_wait: float) -> None:
-    wait = min(retry_wait, RETRY_WAIT_CAP_S - RETRY_WAIT["total_s"])
+    wait = _within_slack(min(retry_wait, RETRY_WAIT_CAP_S - RETRY_WAIT["total_s"]))
     if wait > 0:
         RETRY_WAIT["total_s"] += wait
         time.sleep(wait)
@@ -114,7 +133,7 @@ def _pause_after_page(was_error: bool, step_s: float) -> None:
         ERROR_PAUSE["in_a_row"] = 0
         return
     ERROR_PAUSE["in_a_row"] += 1
-    wait = min(step_s * ERROR_PAUSE["in_a_row"], ERROR_PAUSE_MAX_S, ERROR_PAUSE_CAP_S - ERROR_PAUSE["total_s"])
+    wait = _within_slack(min(step_s * ERROR_PAUSE["in_a_row"], ERROR_PAUSE_MAX_S, ERROR_PAUSE_CAP_S - ERROR_PAUSE["total_s"]))
     if wait > 0:
         ERROR_PAUSE["total_s"] += wait
         time.sleep(wait)
