@@ -1,0 +1,42 @@
+{
+ "city": "denver",
+ "window_id": "2027-04-03_mon-off",
+ "researched": "2026-12-13",
+ "items": [
+  {
+   "name": "I Follow Rivers: Indigenous Worlds in Latin America, Denver Art Museum",
+   "url": "https://www.denverartmuseum.org/en/exhibitions",
+   "uniqueness": 2,
+   "fit": 0.5,
+   "price_cad": 35,
+   "famous": false,
+   "reason": "Major Indigenous Latin American art show, on view to July 2027; admission estimated."
+  },
+  {
+   "name": "RiNo Art District murals",
+   "url": "https://rinoartdistrict.org/",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Free walk through Denver's street-art district, bars and breweries around it."
+  },
+  {
+   "name": "Nocturne jazz supper club, RiNo",
+   "url": "https://www.exploretock.com/nocturnejazz/",
+   "uniqueness": 2,
+   "fit": 1.0,
+   "price_cad": 30,
+   "famous": false,
+   "reason": "Intimate jazz supper club in RiNo; cover estimated about $30."
+  }
+ ],
+ "negatives": [
+  "Return leaves Denver at 05:30 with a 2 h 15 min layover, so the last morning is lost.",
+  "No hip-hop, R&B or jazz show with a fixed date found yet for 3-4 Apr 2027.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}
