@@ -1,0 +1,449 @@
+{
+ "id": "2026-12-13_denver_2027-04-03_mon-off",
+ "scan_date": "2026-12-13",
+ "created": "2026-12-13T12:08:17+00:00",
+ "mode": "dry-run",
+ "stage": "candidate",
+ "status": "awaiting_pass3",
+ "drop_reason": null,
+ "is_hit": false,
+ "city": "denver",
+ "city_name": "Denver",
+ "window_id": "2027-04-03_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-04-03",
+  "check_out": "2027-04-05",
+  "nights": 2
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "DEN",
+   "dep": "2027-04-03T06:00:00-06:00",
+   "arr": "2027-04-03T08:38:00-06:00",
+   "airlines": [
+    "UA"
+   ],
+   "flight_numbers": [
+    "UA 2251"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 158,
+   "price_cad_2pax": 604
+  },
+  "back": {
+   "from": "DEN",
+   "to": "YYC",
+   "dep": "2027-04-05T05:30:00-06:00",
+   "arr": "2027-04-05T11:44:00-06:00",
+   "airlines": [
+    "DL"
+   ],
+   "flight_numbers": [
+    "DL 2544",
+    "DL 3705"
+   ],
+   "stops": 1,
+   "layover_min": 135,
+   "duration_min": 374,
+   "price_cad_2pax": 404
+  },
+  "cad_2pax": 1008,
+  "price_pp": 504
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 650,
+  "good": 752,
+  "typical": 830,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 2511.76,
+ "transfers_cad": 56,
+ "conv_pts": 5,
+ "hours_on_ground": 20.4,
+ "airport_to_core_min": 40,
+ "weather": {
+  "score": 8.8,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 20.4,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   1
+  ],
+  "layover_min": 135,
+  "airport_to_core_min": 40,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "one stop, 135-min layover (5)",
+   "airport 40 min from downtown",
+   "no car needed",
+   "lands 08:38"
+  ],
+  "city_name": "Denver",
+  "rank": 7,
+  "nights": 2,
+  "weather": {
+   "score": 8.833333333333334,
+   "source": "normals",
+   "highs": [
+    15.9,
+    15.9,
+    15.9
+   ],
+   "precip": [
+    23.333333333333332,
+    23.333333333333332,
+    23.333333333333332
+   ],
+   "months": [
+    "April"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 650,
+   "good": 752,
+   "typical": 830
+  }
+ },
+ "pass1": {
+  "score": 82,
+  "components": {
+   "price": 45.0,
+   "time": 13.14,
+   "convenience": 5.0,
+   "city": 10.5,
+   "weather": 8.83
+  },
+  "lodging_cad": 600.88,
+  "lodging_source": "estimate",
+  "total_cad": 1664.88,
+  "share": 0.6628,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,665 for two, 66% of what this route normally costs (~$2,512)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 13.14,
+    "max": 20,
+    "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop, 135-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:38"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Denver, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.83,
+    "max": 10,
+    "input": "April normals: highs 16 \u00b0C, rain on 7 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "rental",
+    "name": "Good Hotels Downtown Denver - Studio with Terrace",
+    "link": "",
+    "total": 383.0,
+    "currency": "USD",
+    "total_cad": 536.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 191,
+    "rating": 5.0,
+    "stars": null,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 4",
+    "trip_score": 82,
+    "trip_total_cad": 1600.2
+   },
+   {
+    "kind": "hotel",
+    "name": "Grand Hyatt Denver",
+    "link": "https://www.hyatt.com/grand-hyatt/en-US/denrd-grand-hyatt-denver?src=corp_lclb_google_seo_denrd&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "total": 434.0,
+    "currency": "USD",
+    "total_cad": 607.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 187,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 0.7,
+    "fringe": false,
+    "deal": "15% less than usual",
+    "deal_label": "Deal",
+    "detail": "4:00 PM",
+    "trip_score": 82,
+    "trip_total_cad": 1671.6
+   },
+   {
+    "kind": "hotel",
+    "name": "Kasa Union Station Denver",
+    "link": "https://www.kasa.com/properties/kasa-union-station-denver?utm_source=Google&utm_medium=nonpaid&utm_campaign=GMB&utm_term=VisitHotelWebsiteButton&utm_content=ARG",
+    "total": 450.0,
+    "currency": "USD",
+    "total_cad": 630.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 171,
+    "rating": 4.7,
+    "stars": 4,
+    "km": 2.3,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 82,
+    "trip_total_cad": 1694.0
+   },
+   {
+    "kind": "rental",
+    "name": "Kasa Union Station Denver",
+    "link": "",
+    "total": 450.0,
+    "currency": "USD",
+    "total_cad": 630.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 196,
+    "rating": 4.6,
+    "stars": null,
+    "km": 2.3,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 3",
+    "trip_score": 82,
+    "trip_total_cad": 1694.0
+   },
+   {
+    "kind": "rental",
+    "name": "Kasa | Studio, Close to Coors Field | Denver",
+    "link": "",
+    "total": 450.0,
+    "currency": "USD",
+    "total_cad": 630.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 196,
+    "rating": 4.6,
+    "stars": null,
+    "km": 2.3,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 3",
+    "trip_score": 82,
+    "trip_total_cad": 1694.0
+   },
+   {
+    "kind": "hotel",
+    "name": "The Source Hotel",
+    "link": "https://www.thesourcehotel.com/",
+    "total": 404.0,
+    "currency": "USD",
+    "total_cad": 565.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 174,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 3.4,
+    "fringe": true,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 79,
+    "trip_total_cad": 1629.6
+   },
+   {
+    "kind": "rental",
+    "name": "Sentral Union Station",
+    "link": "",
+    "total": 586.0,
+    "currency": "USD",
+    "total_cad": 820.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 253,
+    "rating": 4.6,
+    "stars": null,
+    "km": 2.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Sleeps 2, 1 bedroom",
+    "trip_score": 76,
+    "trip_total_cad": 1884.4
+   },
+   {
+    "kind": "rental",
+    "name": "Downtown Denver Union Station",
+    "link": "",
+    "total": 629.0,
+    "currency": "USD",
+    "total_cad": 880.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 274,
+    "rating": 5.0,
+    "stars": null,
+    "km": 1.9,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 73,
+    "trip_total_cad": 1944.6
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 45.0,
+   "time": 13.14,
+   "convenience": 5.0,
+   "city": 10.5,
+   "weather": 8.83
+  },
+  "score": 82,
+  "total_cad": 1600.2,
+  "share": 0.6371,
+  "lodging_cad": 536.2,
+  "lodging_source": "rental",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,600 for two, 64% of what this route normally costs (~$2,512)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 13.14,
+    "max": 20,
+    "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop, 135-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:38 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Denver, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.83,
+    "max": 10,
+    "input": "April normals: highs 16 \u00b0C, rain on 7 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Good Hotels Downtown Denver - Studio with Terrace, rental, $268 a night all-in, total $536"
+   }
+  ]
+ },
+ "pass3": null,
+ "final_score": null,
+ "score": 82,
+ "total_cad": 1600.2,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 45.0,
+   "max": 45,
+   "input": "complete trip $1,600 for two, 64% of what this route normally costs (~$2,512)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 13.14,
+   "max": 20,
+   "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 5.0,
+   "max": 10,
+   "input": "one stop, 135-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:38 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 10.5,
+   "max": 15,
+   "input": "Denver, rank 7/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 8.83,
+   "max": 10,
+   "input": "April normals: highs 16 \u00b0C, rain on 7 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "Good Hotels Downtown Denver - Studio with Terrace, rental, $268 a night all-in, total $536"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20DEN%20from%20YYC%20on%202027-04-03%20through%202027-04-05",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20LoDo%2C%20Denver%202027-04-03%20to%202027-04-05",
+  "airbnb": "https://www.airbnb.ca/s/LoDo%2C%20Denver/homes?checkin=2027-04-03&checkout=2027-04-05&adults=2"
+ }
+}
