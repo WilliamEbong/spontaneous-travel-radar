@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-13T12:08:26+00:00",
+ "generated": "2026-12-14T12:08:22+00:00",
  "period": [
-  "2026-12-06",
-  "2026-12-13"
+  "2026-12-07",
+  "2026-12-14"
  ],
  "scan_days": 8,
- "history_days_total": 35,
+ "history_days_total": 36,
  "passes": {
-  "candidates": 20,
+  "candidates": 22,
   "awaiting_pass3": 3,
-  "near_misses": 1,
-  "hits": 16,
-  "pass2_lookups": 40
+  "near_misses": 0,
+  "hits": 19,
+  "pass2_lookups": 44
  },
  "hits": [
   {
@@ -109,79 +109,90 @@
    "final_score": 85,
    "total_cad": 981,
    "trip_class": "dayoff"
-  }
- ],
- "near_misses": [
+  },
   {
-   "id": "2026-12-06_san_francisco_2027-02-27_mon-off",
-   "score": 63,
-   "pass": 2,
-   "why": "pass-2 score 63 cannot reach the hit line 80 even with 10 what's-on points"
+   "id": "2026-12-13_denver_2027-04-03_mon-off",
+   "final_score": 86,
+   "total_cad": 1600.2,
+   "trip_class": "dayoff"
+  },
+  {
+   "id": "2026-12-13_toronto_2027-02-06_mon-off",
+   "final_score": 87,
+   "total_cad": 981,
+   "trip_class": "dayoff"
+  },
+  {
+   "id": "2026-12-13_toronto_2027-02-26_fri-off",
+   "final_score": 86,
+   "total_cad": 981,
+   "trip_class": "dayoff"
   }
  ],
+ "near_misses": [],
  "ladder_distribution": {
   "austin": {
    "good": 8,
-   "above": 15,
+   "above": 17,
    "exceptional": 4,
-   "typical": 2
+   "typical": 3
   },
   "boston": {
-   "exceptional": 10,
+   "exceptional": 11,
    "typical": 5,
    "above": 6,
-   "good": 3
+   "good": 5
   },
   "chicago": {
-   "above": 17,
+   "above": 21,
    "exceptional": 2,
-   "typical": 11,
+   "typical": 13,
    "good": 4
   },
   "denver": {
-   "above": 27,
+   "above": 33,
    "typical": 5,
-   "exceptional": 13,
+   "exceptional": 15,
    "good": 3
   },
   "las_vegas": {
-   "good": 11,
-   "above": 32,
-   "exceptional": 1,
-   "typical": 5
+   "above": 37,
+   "exceptional": 2,
+   "good": 16,
+   "typical": 6
   },
   "los_angeles": {
-   "good": 9,
-   "typical": 6,
-   "above": 17,
-   "exceptional": 4
+   "typical": 7,
+   "above": 21,
+   "good": 10,
+   "exceptional": 5
   },
   "mexico_city": {
-   "above": 13,
-   "good": 8,
+   "good": 9,
+   "above": 17,
    "typical": 4
   },
   "montreal": {
-   "good": 3,
-   "above": 27,
-   "typical": 1
-  },
-  "nashville": {
-   "good": 7,
-   "exceptional": 7,
-   "above": 6,
+   "above": 28,
+   "good": 2,
    "typical": 3
   },
+  "nashville": {
+   "exceptional": 7,
+   "good": 6,
+   "above": 7,
+   "typical": 5
+  },
   "new_orleans": {
-   "above": 14,
+   "above": 18,
    "good": 7,
    "exceptional": 1,
    "typical": 1
   },
   "new_york": {
-   "above": 40,
-   "typical": 4,
+   "above": 45,
    "exceptional": 1,
+   "typical": 6,
    "good": 4
   },
   "palm_springs": {
@@ -191,99 +202,99 @@
    "exceptional": 1
   },
   "portland": {
-   "typical": 9,
-   "above": 16
+   "typical": 11,
+   "above": 20
   },
   "quebec_city": {
    "typical": 8,
-   "above": 18
+   "above": 23
   },
   "san_diego": {
-   "above": 14,
-   "typical": 5,
+   "above": 16,
+   "typical": 7,
    "good": 4,
    "exceptional": 5
   },
   "san_francisco": {
-   "good": 9,
    "exceptional": 7,
-   "above": 23,
-   "typical": 1
+   "above": 25,
+   "good": 11,
+   "typical": 4
   },
   "seattle": {
    "above": 14,
-   "typical": 2,
+   "typical": 1,
    "good": 3,
-   "exceptional": 16
+   "exceptional": 18
   },
   "toronto": {
    "above": 14,
-   "good": 9,
+   "good": 12,
    "typical": 2,
    "exceptional": 9
   },
   "vancouver": {
-   "above": 37,
-   "good": 10,
-   "typical": 7,
+   "good": 12,
+   "above": 41,
+   "typical": 9,
    "exceptional": 4
   },
   "washington_dc": {
    "good": 10,
-   "above": 15,
+   "above": 18,
    "exceptional": 1,
-   "typical": 7
+   "typical": 9
   }
  },
  "share_of_typical": {
   "austin": {
    "min": 0.7587,
-   "p25": 0.8258,
-   "p50": 0.9614
+   "p25": 0.826,
+   "p50": 1.003
   },
   "boston": {
    "min": 0.7536,
-   "p25": 0.7973,
-   "p50": 0.8874
+   "p25": 0.7914,
+   "p50": 0.815
   },
   "chicago": {
    "min": 0.772,
-   "p25": 0.8797,
+   "p25": 0.8825,
    "p50": 0.9664
   },
   "denver": {
    "min": 0.66,
    "p25": 0.7861,
-   "p50": 1.0742
+   "p50": 1.1052
   },
   "las_vegas": {
-   "min": 0.7966,
-   "p25": 0.8675,
-   "p50": 1.0395
+   "min": 0.7401,
+   "p25": 0.8552,
+   "p50": 1.031
   },
   "los_angeles": {
    "min": 0.667,
-   "p25": 0.8157,
+   "p25": 0.8097,
    "p50": 0.9229
   },
   "mexico_city": {
    "min": 0.857,
    "p25": 0.8988,
-   "p50": 1.0106
+   "p50": 1.059
   },
   "montreal": {
    "min": 0.856,
-   "p25": 0.9833,
-   "p50": 1.1292
+   "p25": 0.9796,
+   "p50": 1.0738
   },
   "nashville": {
    "min": 0.6453,
-   "p25": 0.7799,
-   "p50": 0.865
+   "p25": 0.7812,
+   "p50": 0.8841
   },
   "new_orleans": {
    "min": 0.8616,
-   "p25": 0.8992,
+   "p25": 0.9113,
    "p50": 0.9909
   },
   "new_york": {
@@ -299,57 +310,57 @@
   "portland": {
    "min": 0.9337,
    "p25": 0.9585,
-   "p50": 0.9943
+   "p50": 0.9967
   },
   "quebec_city": {
    "min": 0.943,
-   "p25": 0.9682,
-   "p50": 1.0849
+   "p25": 0.9688,
+   "p50": 1.101
   },
   "san_diego": {
    "min": 0.7154,
-   "p25": 0.8006,
+   "p25": 0.8264,
    "p50": 0.9518
   },
   "san_francisco": {
    "min": 0.6565,
-   "p25": 0.7604,
-   "p50": 1.0219
+   "p25": 0.7373,
+   "p50": 0.9746
   },
   "seattle": {
    "min": 0.7477,
-   "p25": 0.814,
-   "p50": 0.8645
+   "p25": 0.7972,
+   "p50": 0.8533
   },
   "toronto": {
    "min": 0.7527,
-   "p25": 0.7527,
+   "p25": 0.7651,
    "p50": 0.8543
   },
   "vancouver": {
    "min": 0.7638,
-   "p25": 0.8494,
-   "p50": 0.9101
+   "p25": 0.8427,
+   "p50": 0.9059
   },
   "washington_dc": {
    "min": 0.7451,
-   "p25": 0.8074,
-   "p50": 0.9388
+   "p25": 0.8226,
+   "p50": 0.9408
   }
  },
  "price_pp": {
   "austin": {
    "min": 506,
    "p10": 556,
-   "p25": 566,
-   "p50": 724,
+   "p25": 590,
+   "p50": 775,
    "p90": 1195
   },
   "boston": {
    "min": 643,
    "p10": 654,
-   "p25": 680,
-   "p50": 775,
+   "p25": 671,
+   "p50": 699,
    "p90": 952
   },
   "chicago": {
@@ -362,62 +373,62 @@
   "denver": {
    "min": 455,
    "p10": 528,
-   "p25": 606,
-   "p50": 834,
+   "p25": 583,
+   "p50": 838,
    "p90": 1233
   },
   "las_vegas": {
-   "min": 481,
+   "min": 447,
    "p10": 513,
-   "p25": 560,
-   "p50": 659,
+   "p25": 552,
+   "p50": 646,
    "p90": 1447
   },
   "los_angeles": {
    "min": 378,
    "p10": 494,
-   "p25": 543,
+   "p25": 526,
    "p50": 656,
-   "p90": 1003
+   "p90": 997
   },
   "mexico_city": {
    "min": 944,
    "p10": 974,
    "p25": 1010,
-   "p50": 1123,
-   "p90": 1386
+   "p50": 1198,
+   "p90": 1390
   },
   "montreal": {
    "min": 569,
    "p10": 632,
    "p25": 662,
-   "p50": 751,
+   "p50": 740,
    "p90": 944
   },
   "nashville": {
    "min": 398,
    "p10": 500,
    "p25": 504,
-   "p50": 584,
-   "p90": 982
+   "p50": 599,
+   "p90": 1010
   },
   "new_orleans": {
    "min": 953,
-   "p10": 975,
-   "p25": 1016,
+   "p10": 978,
+   "p25": 1020,
    "p50": 1144,
-   "p90": 1410
+   "p90": 1468
   },
   "new_york": {
    "min": 706,
-   "p10": 854,
+   "p10": 880,
    "p25": 946,
-   "p50": 1024,
-   "p90": 1260
+   "p50": 1026,
+   "p90": 1272
   },
   "palm_springs": {
    "min": 514,
-   "p10": 585,
+   "p10": 578,
    "p25": 712,
    "p50": 840,
    "p90": 1234
@@ -427,118 +438,118 @@
    "p10": 624,
    "p25": 630,
    "p50": 674,
-   "p90": 830
+   "p90": 761
   },
   "quebec_city": {
    "min": 812,
    "p10": 812,
    "p25": 818,
-   "p50": 920,
-   "p90": 1098
+   "p50": 944,
+   "p90": 1156
   },
   "san_diego": {
    "min": 466,
    "p10": 548,
    "p25": 642,
    "p50": 775,
-   "p90": 1159
+   "p90": 1186
   },
   "san_francisco": {
    "min": 356,
-   "p10": 386,
-   "p25": 448,
-   "p50": 652,
-   "p90": 1050
+   "p10": 387,
+   "p25": 419,
+   "p50": 646,
+   "p90": 952
   },
   "seattle": {
    "min": 481,
-   "p10": 502,
-   "p25": 536,
-   "p50": 570,
-   "p90": 745
+   "p10": 499,
+   "p25": 532,
+   "p50": 562,
+   "p90": 755
   },
   "toronto": {
    "min": 382,
    "p10": 382,
-   "p25": 406,
-   "p50": 543,
-   "p90": 710
+   "p25": 426,
+   "p50": 541,
+   "p90": 702
   },
   "vancouver": {
    "min": 237,
    "p10": 256,
    "p25": 286,
    "p50": 326,
-   "p90": 614
+   "p90": 611
   },
   "washington_dc": {
    "min": 584,
-   "p10": 633,
-   "p25": 651,
-   "p50": 788,
-   "p90": 1080
+   "p10": 635,
+   "p25": 662,
+   "p50": 814,
+   "p90": 1073
   }
  },
  "nonstop_share": {
   "austin": 0.0,
   "boston": 0.0,
-  "chicago": 0.17,
-  "denver": 0.42,
-  "las_vegas": 0.4,
-  "los_angeles": 0.09,
+  "chicago": 0.18,
+  "denver": 0.43,
+  "las_vegas": 0.39,
+  "los_angeles": 0.1,
   "mexico_city": 0.0,
-  "montreal": 0.39,
+  "montreal": 0.35,
   "nashville": 0.0,
   "new_orleans": 0.0,
   "new_york": 0.02,
-  "palm_springs": 0.1,
+  "palm_springs": 0.08,
   "portland": 0.0,
   "quebec_city": 0.0,
-  "san_diego": 0.05,
-  "san_francisco": 0.12,
-  "seattle": 0.69,
-  "toronto": 0.57,
+  "san_diego": 0.04,
+  "san_francisco": 0.14,
+  "seattle": 0.71,
+  "toronto": 0.59,
   "vancouver": 1.0,
   "washington_dc": 0.0
  },
  "request_health": {
   "queries_planned": 606,
-  "queries_answered": 570,
-  "queries_attempted": 758,
+  "queries_answered": 548,
+  "queries_attempted": 773,
   "budget_max": 900,
-  "coverage_pct": 94.1,
+  "coverage_pct": 90.4,
   "cache_hits": 0,
   "budget_skipped": 0,
-  "fetch_error_count": 36,
+  "fetch_error_count": 58,
   "fetch_errors": [
    {
-    "route": "LAS-YYC",
+    "route": "YYC-PSP",
+    "day": "2026-12-18",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-PDX",
+    "day": "2026-12-25",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-DEN",
+    "day": "2026-12-25",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-SEA",
     "day": "2026-12-26",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
-    "route": "DEN-YYC",
-    "day": "2026-12-26",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
-   },
-   {
-    "route": "PSP-YYC",
-    "day": "2026-12-26",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
-   },
-   {
-    "route": "YVR-YYC",
+    "route": "SFO-YYC",
     "day": "2026-12-27",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "PSP-YYC",
-    "day": "2027-01-02",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
-   },
-   {
-    "route": "YYC-YVR",
-    "day": "2027-01-09",
+    "day": "2026-12-27",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
@@ -547,148 +558,218 @@
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
-    "route": "SFO-YYC",
-    "day": "2027-01-17",
+    "route": "PDX-YYC",
+    "day": "2027-01-16",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "YYC-DEN",
-    "day": "2027-01-23",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
-   },
-   {
-    "route": "YYC-ORD",
-    "day": "2027-01-28",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
-   },
-   {
-    "route": "YYC-BOS",
-    "day": "2027-01-28",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
-   },
-   {
-    "route": "YUL-YYC",
-    "day": "2027-01-30",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
-   },
-   {
-    "route": "DEN-YYC",
-    "day": "2027-02-01",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
-   },
-   {
-    "route": "BOS-YYC",
-    "day": "2027-02-01",
+    "day": "2027-01-16",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "YYC-YVR",
-    "day": "2027-02-05",
+    "day": "2027-01-22",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "YYC-PSP",
-    "day": "2027-02-05",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
-   },
-   {
-    "route": "YVR-YYC",
-    "day": "2027-02-06",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
-   },
-   {
-    "route": "AUS-YYC",
-    "day": "2027-02-08",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
-   },
-   {
-    "route": "YYC-SFO",
-    "day": "2027-02-12",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
-   },
-   {
-    "route": "SFO-YYC",
-    "day": "2027-02-13",
+    "day": "2027-01-23",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "PDX-YYC",
-    "day": "2027-02-15",
+    "day": "2027-01-24",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
-    "route": "YYC-EWR",
-    "day": "2027-02-25",
+    "route": "YYC-SFO",
+    "day": "2027-01-28",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
-    "route": "YYC-PSP",
-    "day": "2027-02-27",
+    "route": "SFO-YYC",
+    "day": "2027-01-30",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
-    "route": "YYC-LGA",
-    "day": "2027-03-04",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
-   },
-   {
-    "route": "YYC-IAD",
-    "day": "2027-03-05",
+    "route": "YYC-LAS",
+    "day": "2027-01-30",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "YYC-MEX",
-    "day": "2027-03-06",
+    "day": "2027-01-30",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "YUL-YYC",
-    "day": "2027-03-13",
+    "day": "2027-02-06",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
-    "route": "DEN-YYC",
-    "day": "2027-03-14",
+    "route": "YYC-BOS",
+    "day": "2027-02-06",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-YVR",
+    "day": "2027-02-11",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "YYC-EWR",
-    "day": "2027-03-18",
+    "day": "2027-02-12",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "YYC-PSP",
-    "day": "2027-03-18",
+    "day": "2027-02-12",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
-    "route": "YYC-YYZ",
-    "day": "2027-03-20",
+    "route": "YYC-YVR",
+    "day": "2027-02-13",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YVR-YYC",
+    "day": "2027-02-14",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "AUS-YYC",
+    "day": "2027-02-15",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-MEX",
+    "day": "2027-02-18",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-SFO",
+    "day": "2027-02-19",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "SFO-YYC",
+    "day": "2027-02-21",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-OAK",
+    "day": "2027-02-25",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-YUL",
+    "day": "2027-02-26",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "ORD-YYC",
+    "day": "2027-02-27",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "OAK-YYC",
+    "day": "2027-02-27",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-ORD",
+    "day": "2027-02-27",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-OAK",
+    "day": "2027-02-27",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-YVR",
+    "day": "2027-03-04",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-YQB",
+    "day": "2027-03-05",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "EWR-YYC",
+    "day": "2027-03-06",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-BNA",
+    "day": "2027-03-06",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YVR-YYC",
+    "day": "2027-03-07",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "PSP-YYC",
+    "day": "2027-03-07",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYZ-YYC",
+    "day": "2027-03-08",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "SAN-YYC",
+    "day": "2027-03-08",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "BNA-YYC",
-    "day": "2027-03-21",
+    "day": "2027-03-08",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
-    "route": "SEA-YYC",
-    "day": "2027-03-22",
+    "route": "YYC-LGA",
+    "day": "2027-03-11",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
-    "route": "LAX-YYC",
-    "day": "2027-03-29",
+    "route": "YYC-LAX",
+    "day": "2027-03-13",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "LAS-YYC",
+    "day": "2027-03-14",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "IAD-YYC",
+    "day": "2027-03-15",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-YUL",
+    "day": "2027-03-20",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "DEN-YYC",
-    "day": "2027-04-03",
+    "day": "2027-03-22",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
-    "route": "YUL-YYC",
-    "day": "2027-04-04",
+    "route": "YYC-AUS",
+    "day": "2027-03-25",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-YQB",
+    "day": "2027-03-25",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    }
   ],
@@ -703,34 +784,34 @@
    "washington_dc"
   ],
   "windows": 26,
-  "city_windows_with_trips": 105,
-  "history_rows": 151,
+  "city_windows_with_trips": 116,
+  "history_rows": 169,
   "funnel": {
    "dayoff": {
-    "empty_answers": 144,
-    "legs": 2395,
-    "legs_in_window": 2010,
-    "trips": 7630,
-    "trips_worth_flying": 4600
+    "empty_answers": 93,
+    "legs": 2717,
+    "legs_in_window": 2206,
+    "trips": 8947,
+    "trips_worth_flying": 5457
    },
    "weekend": {
-    "empty_answers": 86,
-    "legs": 363,
-    "legs_in_window": 249,
-    "trips": 1446,
-    "trips_worth_flying": 672
+    "empty_answers": 69,
+    "legs": 428,
+    "legs_in_window": 289,
+    "trips": 1961,
+    "trips_worth_flying": 944
    }
   },
-  "error_status_answers": 171,
-  "error_pause_min": 29.4,
+  "error_status_answers": 86,
+  "error_pause_min": 27.5,
   "retry_wait_min": 15.0,
-  "waits_cut_min": 57.0,
-  "candidates": 11,
+  "waits_cut_min": 10.2,
+  "candidates": 13,
   "pass2_checks": 3,
   "serpapi_lookups": 6,
-  "serpapi_used_this_month": 62,
+  "serpapi_used_this_month": 68,
   "serpapi_cap": 200,
   "host": "github-actions",
-  "duration_s": 6603
+  "duration_s": 6610
  }
 }

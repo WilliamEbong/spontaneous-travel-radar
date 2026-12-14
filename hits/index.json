@@ -1,5 +1,221 @@
 [
  {
+  "id": "2026-12-14_vancouver_2027-03-06_mon-off",
+  "city": "vancouver",
+  "city_name": "Vancouver",
+  "window_id": "2027-03-06_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-14",
+  "pass": 2,
+  "score_p1": 75,
+  "score_p2": 87,
+  "events_pts": null,
+  "final_score": null,
+  "score": 87,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 504,
+  "price_pp": 252,
+  "ladder": "good",
+  "total_cad": 827,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-14T12:08:21+00:00",
+  "path_json": "hits/candidates/2026-12-14_vancouver_2027-03-06_mon-off.json",
+  "path_md": "hits/candidates/2026-12-14_vancouver_2027-03-06_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $827 for two, 69% of what this route normally costs (~$1,203)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 14.41,
+    "max": 20,
+    "input": "22 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 25 min from downtown \u00b7 no car needed \u00b7 lands 08:10 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Vancouver, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 5.43,
+    "max": 10,
+    "input": "March normals: highs 10 \u00b0C, rain on 18 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Quality Inn & Suites Downtown Vancouver, hotel, $142 a night all-in, total $283"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14_toronto_2027-03-05_fri-off",
+  "city": "toronto",
+  "city_name": "Toronto",
+  "window_id": "2027-03-05_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-14",
+  "pass": 2,
+  "score_p1": 76,
+  "score_p2": 73,
+  "events_pts": null,
+  "final_score": null,
+  "score": 73,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 795,
+  "price_pp": 398,
+  "ladder": "good",
+  "total_cad": 1039,
+  "lodging_source": "rental",
+  "drop_reason": null,
+  "created": "2026-12-14T12:08:19+00:00",
+  "path_json": "hits/candidates/2026-12-14_toronto_2027-03-05_fri-off.json",
+  "path_md": "hits/candidates/2026-12-14_toronto_2027-03-05_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 30.86,
+    "max": 45,
+    "input": "complete trip $1,039 for two, 81% of what this route normally costs (~$1,289)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 4.4,
+    "max": 10,
+    "input": "March normals: highs 5 \u00b0C, rain on 13 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Home in Downtown - Twin Room, rental, $192 a night all-in, total $192"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14_denver_2027-02-26_fri-off",
+  "city": "denver",
+  "city_name": "Denver",
+  "window_id": "2027-02-26_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-14",
+  "pass": 2,
+  "score_p1": 80,
+  "score_p2": 77,
+  "events_pts": null,
+  "final_score": null,
+  "score": 77,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 1114,
+  "price_pp": 557,
+  "ladder": "exceptional",
+  "total_cad": 1599.8,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-14T12:08:16+00:00",
+  "path_json": "hits/candidates/2026-12-14_denver_2027-02-26_fri-off.json",
+  "path_md": "hits/candidates/2026-12-14_denver_2027-02-26_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 42.23,
+    "max": 45,
+    "input": "complete trip $1,600 for two, 72% of what this route normally costs (~$2,219)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 12.73,
+    "max": 20,
+    "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 83-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 11:46 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Denver, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.87,
+    "max": 10,
+    "input": "February normals: highs 8 \u00b0C, rain on 5 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Grand Hyatt Denver, hotel, $215 a night all-in, total $430"
+   }
+  ]
+ },
+ {
   "id": "2026-12-13_denver_2027-04-03_mon-off",
   "city": "denver",
   "city_name": "Denver",

@@ -1,0 +1,448 @@
+{
+ "id": "2026-12-14_vancouver_2027-03-06_mon-off",
+ "scan_date": "2026-12-14",
+ "created": "2026-12-14T12:08:21+00:00",
+ "mode": "dry-run",
+ "stage": "candidate",
+ "status": "awaiting_pass3",
+ "drop_reason": null,
+ "is_hit": false,
+ "city": "vancouver",
+ "city_name": "Vancouver",
+ "window_id": "2027-03-06_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-03-06",
+  "check_out": "2027-03-08",
+  "nights": 2
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "YVR",
+   "dep": "2027-03-06T07:25:00-06:00",
+   "arr": "2027-03-06T08:10:00-07:00",
+   "airlines": [
+    "F8"
+   ],
+   "flight_numbers": [
+    "F8 805"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 105,
+   "price_cad_2pax": 245
+  },
+  "back": {
+   "from": "YVR",
+   "to": "YYC",
+   "dep": "2027-03-08T07:00:00-07:00",
+   "arr": "2027-03-08T09:30:00-06:00",
+   "airlines": [
+    "F8"
+   ],
+   "flight_numbers": [
+    "F8 806"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 90,
+   "price_cad_2pax": 259
+  },
+  "cad_2pax": 504,
+  "price_pp": 252
+ },
+ "ladder": {
+  "label": "good",
+  "exceptional": 248,
+  "good": 282,
+  "typical": 309,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 1203.1,
+ "transfers_cad": 40,
+ "conv_pts": 10,
+ "hours_on_ground": 22.3,
+ "airport_to_core_min": 25,
+ "weather": {
+  "score": 5.4,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 22.3,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   0
+  ],
+  "layover_min": 0,
+  "airport_to_core_min": 25,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "non-stop both ways (10)",
+   "airport 25 min from downtown",
+   "no car needed",
+   "lands 08:10"
+  ],
+  "city_name": "Vancouver",
+  "rank": 8,
+  "nights": 2,
+  "weather": {
+   "score": 5.433333333333334,
+   "source": "normals",
+   "highs": [
+    10.3,
+    10.3,
+    10.3
+   ],
+   "precip": [
+    60.0,
+    60.0,
+    60.0
+   ],
+   "months": [
+    "March"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 248,
+   "good": 282,
+   "typical": 309
+  }
+ },
+ "pass1": {
+  "score": 75,
+  "components": {
+   "price": 33.39,
+   "time": 14.41,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 5.43
+  },
+  "lodging_cad": 402.9,
+  "lodging_source": "estimate",
+  "total_cad": 946.9,
+  "share": 0.7871,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 33.39,
+    "max": 45,
+    "input": "complete trip $947 for two, 79% of what this route normally costs (~$1,203)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 14.41,
+    "max": 20,
+    "input": "22 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 25 min from downtown \u00b7 no car needed \u00b7 lands 08:10"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Vancouver, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 5.43,
+    "max": 10,
+    "input": "March normals: highs 10 \u00b0C, rain on 18 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "Quality Inn & Suites Downtown Vancouver",
+    "link": "https://www.choicehotels.com/british-columbia/vancouver/quality-inn-hotels/cnc12?mc=llgoxxpx",
+    "total": 283.0,
+    "currency": "CAD",
+    "total_cad": 283,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 119,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 0.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 87,
+    "trip_total_cad": 827
+   },
+   {
+    "kind": "rental",
+    "name": "Bright Downtown Loft | City Views & Parking",
+    "link": "",
+    "total": 404.0,
+    "currency": "CAD",
+    "total_cad": 404,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 200,
+    "rating": 4.3,
+    "stars": null,
+    "km": 0.4,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 75,
+    "trip_total_cad": 948
+   },
+   {
+    "kind": "rental",
+    "name": "Downtown Luxury Condo: Walkable Central Location",
+    "link": "",
+    "total": 414.0,
+    "currency": "CAD",
+    "total_cad": 414,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 205,
+    "rating": 4.7,
+    "stars": null,
+    "km": 0.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 3",
+    "trip_score": 74,
+    "trip_total_cad": 958
+   },
+   {
+    "kind": "hotel",
+    "name": "Embarc Vancouver",
+    "link": "https://www.tophotelreservations.com/embarc-vancouver?utm_source=yext&utm_medium=organic&utm_campaign=vsw-yext-listing&utm_content=yext-listing_website_url",
+    "total": 419.0,
+    "currency": "CAD",
+    "total_cad": 419,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 176,
+    "rating": 4.6,
+    "stars": 4,
+    "km": 0.4,
+    "fringe": false,
+    "deal": "22% less than usual",
+    "deal_label": "Deal",
+    "detail": "4:00 PM",
+    "trip_score": 73,
+    "trip_total_cad": 963
+   },
+   {
+    "kind": "hotel",
+    "name": "Sheraton Vancouver Wall Centre",
+    "link": "https://www.marriott.com/en-us/hotels/yvrws-sheraton-vancouver-wall-centre/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 472.0,
+    "currency": "CAD",
+    "total_cad": 472,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 196,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 0.5,
+    "fringe": false,
+    "deal": "23% less than usual",
+    "deal_label": "Deal",
+    "detail": "4:00 PM",
+    "trip_score": 68,
+    "trip_total_cad": 1016
+   },
+   {
+    "kind": "hotel",
+    "name": "Level Vancouver Yaletown - Seymour",
+    "link": "https://stayinglevel.com/vancouver/seymour/",
+    "total": 495.0,
+    "currency": "CAD",
+    "total_cad": 495,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 205,
+    "rating": 4.4,
+    "stars": 5,
+    "km": 0.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 65,
+    "trip_total_cad": 1039
+   },
+   {
+    "kind": "rental",
+    "name": "Vancouver Downtown City view 1 Bedroom & Flex Apartment",
+    "link": "",
+    "total": 496.0,
+    "currency": "CAD",
+    "total_cad": 496,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 209,
+    "rating": 4.4,
+    "stars": null,
+    "km": 0.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 3",
+    "trip_score": 64,
+    "trip_total_cad": 1040
+   },
+   {
+    "kind": "rental",
+    "name": "One Bed Apartment in Downtown Vancouver: Modern Comfort Meets City Vibes!",
+    "link": "",
+    "total": 525.0,
+    "currency": "CAD",
+    "total_cad": 525,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 222,
+    "rating": 4.5,
+    "stars": null,
+    "km": 1.7,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 60,
+    "trip_total_cad": 1069
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 45.0,
+   "time": 14.41,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 5.43
+  },
+  "score": 87,
+  "total_cad": 827,
+  "share": 0.6874,
+  "lodging_cad": 283,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $827 for two, 69% of what this route normally costs (~$1,203)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 14.41,
+    "max": 20,
+    "input": "22 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 25 min from downtown \u00b7 no car needed \u00b7 lands 08:10 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Vancouver, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 5.43,
+    "max": 10,
+    "input": "March normals: highs 10 \u00b0C, rain on 18 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Quality Inn & Suites Downtown Vancouver, hotel, $142 a night all-in, total $283"
+   }
+  ]
+ },
+ "pass3": null,
+ "final_score": null,
+ "score": 87,
+ "total_cad": 827,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 45.0,
+   "max": 45,
+   "input": "complete trip $827 for two, 69% of what this route normally costs (~$1,203)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 14.41,
+   "max": 20,
+   "input": "22 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 10.0,
+   "max": 10,
+   "input": "non-stop both ways (10) \u00b7 airport 25 min from downtown \u00b7 no car needed \u00b7 lands 08:10 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 12.0,
+   "max": 15,
+   "input": "Vancouver, rank 8/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 5.43,
+   "max": 10,
+   "input": "March normals: highs 10 \u00b0C, rain on 18 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "Quality Inn & Suites Downtown Vancouver, hotel, $142 a night all-in, total $283"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20YVR%20from%20YYC%20on%202027-03-06%20through%202027-03-08",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Downtown%20Vancouver%2C%20Vancouver%202027-03-06%20to%202027-03-08",
+  "airbnb": "https://www.airbnb.ca/s/Downtown%20Vancouver%2C%20Vancouver/homes?checkin=2027-03-06&checkout=2027-03-08&adults=2"
+ }
+}
