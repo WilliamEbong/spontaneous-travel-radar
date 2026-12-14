@@ -1,0 +1,592 @@
+{
+ "id": "2026-12-14_denver_2027-02-26_fri-off",
+ "scan_date": "2026-12-14",
+ "created": "2026-12-14T14:35:07+00:00",
+ "mode": "dry-run",
+ "stage": "hit",
+ "status": "done",
+ "drop_reason": null,
+ "is_hit": true,
+ "city": "denver",
+ "city_name": "Denver",
+ "window_id": "2027-02-26_fri-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-02-26",
+  "check_out": "2027-02-28",
+  "nights": 2
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "DEN",
+   "dep": "2027-02-26T07:25:00-06:00",
+   "arr": "2027-02-26T11:46:00-07:00",
+   "airlines": [
+    "DL"
+   ],
+   "flight_numbers": [
+    "DL 4072",
+    "DL 1553"
+   ],
+   "stops": 1,
+   "layover_min": 83,
+   "duration_min": 321,
+   "price_cad_2pax": 515
+  },
+  "back": {
+   "from": "DEN",
+   "to": "YYC",
+   "dep": "2027-02-28T08:00:00-07:00",
+   "arr": "2027-02-28T14:59:00-06:00",
+   "airlines": [
+    "AC"
+   ],
+   "flight_numbers": [
+    "AC 575",
+    "AC 212"
+   ],
+   "stops": 1,
+   "layover_min": 79,
+   "duration_min": 359,
+   "price_cad_2pax": 599
+  },
+  "cad_2pax": 1114,
+  "price_pp": 557
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 632,
+  "good": 751,
+  "typical": 830,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 2219.44,
+ "transfers_cad": 56,
+ "conv_pts": 5,
+ "hours_on_ground": 19.7,
+ "airport_to_core_min": 40,
+ "weather": {
+  "score": 6.9,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 19.7,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   1,
+   1
+  ],
+  "layover_min": 83,
+  "airport_to_core_min": 40,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "one stop each way, 83-min layover (5)",
+   "airport 40 min from downtown",
+   "no car needed",
+   "lands 11:46"
+  ],
+  "city_name": "Denver",
+  "rank": 7,
+  "nights": 2,
+  "weather": {
+   "score": 6.866666666666666,
+   "source": "normals",
+   "highs": [
+    8.1,
+    8.1,
+    8.1
+   ],
+   "precip": [
+    16.666666666666664,
+    16.666666666666664,
+    16.666666666666664
+   ],
+   "months": [
+    "February"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 632,
+   "good": 751,
+   "typical": 830
+  }
+ },
+ "pass1": {
+  "score": 80,
+  "components": {
+   "price": 45.0,
+   "time": 12.73,
+   "convenience": 5.0,
+   "city": 10.5,
+   "weather": 6.87
+  },
+  "lodging_cad": 373.52,
+  "lodging_source": "estimate",
+  "total_cad": 1543.52,
+  "share": 0.6955,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,544 for two, 70% of what this route normally costs (~$2,219)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 12.73,
+    "max": 20,
+    "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 83-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 11:46"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Denver, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.87,
+    "max": 10,
+    "input": "February normals: highs 8 \u00b0C, rain on 5 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "Grand Hyatt Denver",
+    "link": "https://www.hyatt.com/grand-hyatt/en-US/denrd-grand-hyatt-denver?src=corp_lclb_google_seo_denrd&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "total": 307.0,
+    "currency": "USD",
+    "total_cad": 429.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 133,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 0.7,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 77,
+    "trip_total_cad": 1599.8
+   },
+   {
+    "kind": "hotel",
+    "name": "AC Hotel Denver Downtown",
+    "link": "https://www.marriott.com/en-us/hotels/denac-ac-hotel-denver-downtown/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 325.0,
+    "currency": "USD",
+    "total_cad": 455.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 140,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 0.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 76,
+    "trip_total_cad": 1625.0
+   },
+   {
+    "kind": "hotel",
+    "name": "Le M\u00e9ridien Denver Downtown",
+    "link": "https://www.marriott.com/en-us/hotels/denmd-le-meridien-denver-downtown/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 329.0,
+    "currency": "USD",
+    "total_cad": 460.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 142,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 0.6,
+    "fringe": false,
+    "deal": "17% less than usual",
+    "deal_label": "Deal",
+    "detail": "4:00 PM",
+    "trip_score": 75,
+    "trip_total_cad": 1630.6
+   },
+   {
+    "kind": "hotel",
+    "name": "Renaissance Denver Downtown City Center Hotel",
+    "link": "https://www.marriott.com/en-us/hotels/dendr-renaissance-denver-downtown-city-center-hotel/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 336.0,
+    "currency": "USD",
+    "total_cad": 470.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 145,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 0.9,
+    "fringe": false,
+    "deal": "17% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 75,
+    "trip_total_cad": 1640.4
+   },
+   {
+    "kind": "hotel",
+    "name": "The Slate Hotel Denver Downtown, Tapestry by Hilton",
+    "link": "https://www.hilton.com/en/hotels/denvrup-the-slate-hotel-denver-downtown/?SEO_id=GMB-AMER-UP-DENVRUP",
+    "total": 348.0,
+    "currency": "USD",
+    "total_cad": 487.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 149,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 0.4,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 74,
+    "trip_total_cad": 1657.2
+   },
+   {
+    "kind": "rental",
+    "name": "Good Hotels Downtown Denver - Studio with Terrace",
+    "link": "",
+    "total": 376.0,
+    "currency": "USD",
+    "total_cad": 526.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 188,
+    "rating": 5.0,
+    "stars": null,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 4",
+    "trip_score": 72,
+    "trip_total_cad": 1696.4
+   },
+   {
+    "kind": "hotel",
+    "name": "Kasa Union Station Denver",
+    "link": "https://www.kasa.com/properties/kasa-union-station-denver?utm_source=Google&utm_medium=nonpaid&utm_campaign=GMB&utm_term=VisitHotelWebsiteButton&utm_content=ARG",
+    "total": 377.0,
+    "currency": "USD",
+    "total_cad": 527.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 136,
+    "rating": 4.7,
+    "stars": 4,
+    "km": 2.3,
+    "fringe": false,
+    "deal": "16% less than usual",
+    "deal_label": "Deal",
+    "detail": "4:00 PM",
+    "trip_score": 71,
+    "trip_total_cad": 1697.8
+   },
+   {
+    "kind": "rental",
+    "name": "Kasa | Studio, Close to Coors Field | Denver",
+    "link": "",
+    "total": 378.0,
+    "currency": "USD",
+    "total_cad": 529.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 165,
+    "rating": 4.6,
+    "stars": null,
+    "km": 2.3,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 3",
+    "trip_score": 71,
+    "trip_total_cad": 1699.2
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 42.23,
+   "time": 12.73,
+   "convenience": 5.0,
+   "city": 10.5,
+   "weather": 6.87
+  },
+  "score": 77,
+  "total_cad": 1599.8,
+  "share": 0.7208,
+  "lodging_cad": 429.8,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 42.23,
+    "max": 45,
+    "input": "complete trip $1,600 for two, 72% of what this route normally costs (~$2,219)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 12.73,
+    "max": 20,
+    "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 83-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 11:46 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Denver, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.87,
+    "max": 10,
+    "input": "February normals: highs 8 \u00b0C, rain on 5 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Grand Hyatt Denver, hotel, $215 a night all-in, total $430"
+   }
+  ]
+ },
+ "pass3": {
+  "events_pts": 5.9,
+  "items": [
+   {
+    "name": "Tools of the Trade: A Lifetime of Materials and Techniques, Clyfford Still Museum",
+    "url": "https://clyffordstillmuseum.org/exhibitions/tools-of-the-trade/",
+    "uniqueness": 2,
+    "fit": 0.7,
+    "price_cad": 25,
+    "famous": false,
+    "reason": "New show opening Sat 27 Feb 2027 at a museum devoted to one painter, found only in Denver; admission estimated.",
+    "date": "2027-02-27",
+    "affordability": 0.8,
+    "points": 1.12
+   },
+   {
+    "name": "Nocturne jazz supper club, RiNo",
+    "url": "https://www.exploretock.com/nocturnejazz/",
+    "uniqueness": 2,
+    "fit": 1.0,
+    "price_cad": 30,
+    "famous": false,
+    "reason": "Nightly live jazz from Denver players; that night's programme not posted yet, cover estimated about $30.",
+    "affordability": 0.8,
+    "points": 1.6
+   },
+   {
+    "name": "RiNo Art District murals",
+    "url": "https://rinoartdistrict.org/",
+    "uniqueness": 2,
+    "fit": 0.8,
+    "price_cad": 0,
+    "famous": false,
+    "reason": "Free walk through Denver's street-art district, inside one of the lodging neighbourhoods.",
+    "affordability": 1.0,
+    "points": 1.6
+   },
+   {
+    "name": "I Follow Rivers: Indigenous Worlds in Latin America, Denver Art Museum",
+    "url": "https://www.denverartmuseum.org/en/exhibitions",
+    "uniqueness": 2,
+    "fit": 0.5,
+    "price_cad": 35,
+    "famous": false,
+    "reason": "Major show on view through July 2027, only at DAM; admission estimated.",
+    "affordability": 0.6,
+    "points": 0.6
+   },
+   {
+    "name": "'Round the Clock: 24 Hours of Colorado in Prints, Denver Art Museum",
+    "url": "https://www.denverartmuseum.org/en/exhibitions",
+    "uniqueness": 2,
+    "fit": 0.5,
+    "price_cad": 0,
+    "famous": false,
+    "reason": "Colorado-only print show, on through 7 Mar 2027; same ticket as I Follow Rivers.",
+    "affordability": 1.0,
+    "points": 1.0
+   }
+  ],
+  "negatives": [
+   "One stop each way (Delta out, Air Canada home), and only about 20 hours on the ground.",
+   "Denver Art Museum's Atomic Age show closes 21 Feb, the week before.",
+   "No dated hip-hop, R&B or jazz show found for 26-27 Feb 2027; lineups are not posted that far ahead.",
+   "Airbnb could not be checked from this session."
+  ],
+  "airbnb": {
+   "hint": "Airbnb not reachable"
+  },
+  "airbnb_used": false,
+  "research": "data/research/denver-2027-02-26_fri-off.json",
+  "researched": "2026-12-14",
+  "components": {
+   "price": 42.23,
+   "time": 12.73,
+   "convenience": 5.0,
+   "city": 10.5,
+   "weather": 6.87
+  },
+  "score": 77,
+  "total_cad": 1599.8,
+  "share": 0.7208,
+  "lodging_cad": 429.8,
+  "lodging_source": "hotel",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 42.23,
+    "max": 45,
+    "input": "complete trip $1,600 for two, 72% of what this route normally costs (~$2,219)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 12.73,
+    "max": 20,
+    "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 83-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 11:46 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Denver, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.87,
+    "max": 10,
+    "input": "February normals: highs 8 \u00b0C, rain on 5 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Grand Hyatt Denver, hotel, $215 a night all-in, total $430"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 5.9,
+    "max": 10,
+    "input": "+5.9: Nocturne jazz supper club, RiNo (+1.6), RiNo Art District murals (+1.6), Tools of the Trade: A Lifetime of Materials and Techniques, Clyfford Still Museum (+1.12), 'Round the Clock: 24 Hours of Colorado in Prints, Denver Art Museum (+1), I Follow Rivers: Indigenous Worlds in Latin America, Denver Art Museum (+0.6)"
+   }
+  ]
+ },
+ "final_score": 83,
+ "score": 83,
+ "total_cad": 1599.8,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 42.23,
+   "max": 45,
+   "input": "complete trip $1,600 for two, 72% of what this route normally costs (~$2,219)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 12.73,
+   "max": 20,
+   "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 5.0,
+   "max": 10,
+   "input": "one stop each way, 83-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 11:46 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 10.5,
+   "max": 15,
+   "input": "Denver, rank 7/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 6.87,
+   "max": 10,
+   "input": "February normals: highs 8 \u00b0C, rain on 5 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "Grand Hyatt Denver, hotel, $215 a night all-in, total $430"
+  },
+  {
+   "key": "whats_on",
+   "label": "What's on",
+   "points": 5.9,
+   "max": 10,
+   "input": "+5.9: Nocturne jazz supper club, RiNo (+1.6), RiNo Art District murals (+1.6), Tools of the Trade: A Lifetime of Materials and Techniques, Clyfford Still Museum (+1.12), 'Round the Clock: 24 Hours of Colorado in Prints, Denver Art Museum (+1), I Follow Rivers: Indigenous Worlds in Latin America, Denver Art Museum (+0.6)"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20DEN%20from%20YYC%20on%202027-02-26%20through%202027-02-28",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20LoDo%2C%20Denver%202027-02-26%20to%202027-02-28",
+  "airbnb": "https://www.airbnb.ca/s/LoDo%2C%20Denver/homes?checkin=2027-02-26&checkout=2027-02-28&adults=2"
+ }
+}

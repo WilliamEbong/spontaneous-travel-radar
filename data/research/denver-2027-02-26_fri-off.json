@@ -1,7 +1,7 @@
 {
  "city": "denver",
  "window_id": "2027-02-26_fri-off",
- "researched": "2026-12-02",
+ "researched": "2026-12-14",
  "items": [
   {
    "name": "Tools of the Trade: A Lifetime of Materials and Techniques, Clyfford Still Museum",
@@ -14,19 +14,46 @@
    "date": "2027-02-27"
   },
   {
-   "name": "Celebrating 15 Years: 15 New Paintings in 15 Months, Clyfford Still Museum",
-   "url": "https://clyffordstillmuseum.org/exhibitions/15-new-paintings/",
+   "name": "Nocturne jazz supper club, RiNo",
+   "url": "https://www.exploretock.com/nocturnejazz/",
    "uniqueness": 2,
-   "fit": 0.6,
-   "price_cad": 25,
+   "fit": 1.0,
+   "price_cad": 30,
    "famous": false,
-   "reason": "Rotating paintings from the Still collection, on through Sep 2027; same ticket as above."
+   "reason": "Nightly live jazz from Denver players; that night's programme not posted yet, cover estimated about $30."
+  },
+  {
+   "name": "RiNo Art District murals",
+   "url": "https://rinoartdistrict.org/",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Free walk through Denver's street-art district, inside one of the lodging neighbourhoods."
+  },
+  {
+   "name": "I Follow Rivers: Indigenous Worlds in Latin America, Denver Art Museum",
+   "url": "https://www.denverartmuseum.org/en/exhibitions",
+   "uniqueness": 2,
+   "fit": 0.5,
+   "price_cad": 35,
+   "famous": false,
+   "reason": "Major show on view through July 2027, only at DAM; admission estimated."
+  },
+  {
+   "name": "'Round the Clock: 24 Hours of Colorado in Prints, Denver Art Museum",
+   "url": "https://www.denverartmuseum.org/en/exhibitions",
+   "uniqueness": 2,
+   "fit": 0.5,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Colorado-only print show, on through 7 Mar 2027; same ticket as I Follow Rivers."
   }
  ],
  "negatives": [
-  "One stop each way on Alaska, and only about 11 waking hours on the ground.",
-  "No hip-hop, R&B or jazz show found for 26-27 Feb 2027; lineups are not posted that far ahead.",
+  "One stop each way (Delta out, Air Canada home), and only about 20 hours on the ground.",
   "Denver Art Museum's Atomic Age show closes 21 Feb, the week before.",
+  "No dated hip-hop, R&B or jazz show found for 26-27 Feb 2027; lineups are not posted that far ahead.",
   "Airbnb could not be checked from this session."
  ],
  "airbnb": {
