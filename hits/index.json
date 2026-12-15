@@ -1,165 +1,21 @@
 [
  {
-  "id": "2026-12-15_san_diego_2027-01-29_fri-off",
-  "city": "san_diego",
-  "city_name": "San Diego",
-  "window_id": "2027-01-29_fri-off",
-  "trip_class": "dayoff",
-  "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
-  "scan_date": "2026-12-15",
-  "pass": 2,
-  "score_p1": 81,
-  "score_p2": 81,
-  "events_pts": null,
-  "final_score": null,
-  "score": 81,
-  "hit_threshold": 80,
-  "flights_cad_2pax": 952,
-  "price_pp": 476,
-  "ladder": "exceptional",
-  "total_cad": 1302.8,
-  "lodging_source": "rental",
-  "drop_reason": null,
-  "created": "2026-12-15T09:34:14+00:00",
-  "path_json": "hits/candidates/2026-12-15_san_diego_2027-01-29_fri-off.json",
-  "path_md": "hits/candidates/2026-12-15_san_diego_2027-01-29_fri-off.md",
-  "breakdown": [
-   {
-    "key": "price",
-    "label": "Price",
-    "points": 45.0,
-    "max": 45,
-    "input": "complete trip $1,303 for two, 60% of what this route normally costs (~$2,173)"
-   },
-   {
-    "key": "time",
-    "label": "Time there",
-    "points": 9.89,
-    "max": 20,
-    "input": "15 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-   },
-   {
-    "key": "convenience",
-    "label": "Convenience",
-    "points": 5.0,
-    "max": 10,
-    "input": "one stop each way, 83-min layover (5) \u00b7 airport 15 min from downtown \u00b7 no car needed \u00b7 lands 14:55 \u00b7 central room"
-   },
-   {
-    "key": "city",
-    "label": "City",
-    "points": 12.0,
-    "max": 15,
-    "input": "San Diego, rank 8/10"
-   },
-   {
-    "key": "weather",
-    "label": "Weather",
-    "points": 8.83,
-    "max": 10,
-    "input": "January normals: highs 20 \u00b0C, rain on 7 of 30 days"
-   },
-   {
-    "key": "lodging",
-    "label": "Lodging",
-    "points": null,
-    "max": null,
-    "input": "La Ventana Hotel - Gaslamp suite Retreat Queen Bed WiFi, rental, $155 a night all-in, total $311"
-   }
-  ]
- },
- {
-  "id": "2026-12-15_san_francisco_2027-02-26_fri-off",
-  "city": "san_francisco",
-  "city_name": "San Francisco",
-  "window_id": "2027-02-26_fri-off",
-  "trip_class": "dayoff",
-  "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
-  "scan_date": "2026-12-15",
-  "pass": 2,
-  "score_p1": 81,
-  "score_p2": 81,
-  "events_pts": null,
-  "final_score": null,
-  "score": 81,
-  "hit_threshold": 80,
-  "flights_cad_2pax": 734,
-  "price_pp": 367,
-  "ladder": "exceptional",
-  "total_cad": 1205.6,
-  "lodging_source": "hotel",
-  "drop_reason": null,
-  "created": "2026-12-15T09:34:12+00:00",
-  "path_json": "hits/candidates/2026-12-15_san_francisco_2027-02-26_fri-off.json",
-  "path_md": "hits/candidates/2026-12-15_san_francisco_2027-02-26_fri-off.md",
-  "breakdown": [
-   {
-    "key": "price",
-    "label": "Price",
-    "points": 45.0,
-    "max": 45,
-    "input": "complete trip $1,206 for two, 64% of what this route normally costs (~$1,873)"
-   },
-   {
-    "key": "time",
-    "label": "Time there",
-    "points": 10.86,
-    "max": 20,
-    "input": "17 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-   },
-   {
-    "key": "convenience",
-    "label": "Convenience",
-    "points": 5.0,
-    "max": 10,
-    "input": "one stop each way, 133-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 12:20 \u00b7 central room"
-   },
-   {
-    "key": "city",
-    "label": "City",
-    "points": 12.0,
-    "max": 15,
-    "input": "San Francisco, rank 8/10"
-   },
-   {
-    "key": "weather",
-    "label": "Weather",
-    "points": 8.33,
-    "max": 10,
-    "input": "February normals: highs 16 \u00b0C, rain on 10 of 30 days"
-   },
-   {
-    "key": "lodging",
-    "label": "Lodging",
-    "points": null,
-    "max": null,
-    "input": "citizenM San Francisco Union Square, hotel, $206 a night all-in, total $412 (Google: 30% less than usual)"
-   }
-  ]
- },
- {
   "id": "2026-12-15_palm_springs_2027-01-29_fri-off",
   "city": "palm_springs",
   "city_name": "Palm Springs",
   "window_id": "2027-01-29_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-15",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 82,
   "score_p2": 82,
-  "events_pts": null,
-  "final_score": null,
-  "score": 82,
+  "events_pts": 3.6,
+  "final_score": 86,
+  "score": 86,
   "hit_threshold": 80,
   "flights_cad_2pax": 1000,
   "price_pp": 500,
@@ -167,9 +23,9 @@
   "total_cad": 1287.4,
   "lodging_source": "rental",
   "drop_reason": null,
-  "created": "2026-12-15T09:34:07+00:00",
-  "path_json": "hits/candidates/2026-12-15_palm_springs_2027-01-29_fri-off.json",
-  "path_md": "hits/candidates/2026-12-15_palm_springs_2027-01-29_fri-off.md",
+  "created": "2026-12-15T14:35:16+00:00",
+  "path_json": "hits/dry-run/2026-12-15_palm_springs_2027-01-29_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-15_palm_springs_2027-01-29_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -212,6 +68,171 @@
     "points": null,
     "max": null,
     "input": "2 Full Beds | Micfridge, rental, $239 a night all-in, total $239"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 3.6,
+    "max": 10,
+    "input": "+3.6: VillageFest street fair, Palm Canyon Drive (+3), Tierney Sutton (jazz vocalist), Palm Springs (+0.6)"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15_san_diego_2027-01-29_fri-off",
+  "city": "san_diego",
+  "city_name": "San Diego",
+  "window_id": "2027-01-29_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
+  "scan_date": "2026-12-15",
+  "pass": 3,
+  "score_p1": 81,
+  "score_p2": 81,
+  "events_pts": 3.0,
+  "final_score": 84,
+  "score": 84,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 952,
+  "price_pp": 476,
+  "ladder": "exceptional",
+  "total_cad": 1302.8,
+  "lodging_source": "rental",
+  "drop_reason": null,
+  "created": "2026-12-15T14:35:16+00:00",
+  "path_json": "hits/dry-run/2026-12-15_san_diego_2027-01-29_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-15_san_diego_2027-01-29_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,303 for two, 60% of what this route normally costs (~$2,173)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 9.89,
+    "max": 20,
+    "input": "15 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 83-min layover (5) \u00b7 airport 15 min from downtown \u00b7 no car needed \u00b7 lands 14:55 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Diego, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.83,
+    "max": 10,
+    "input": "January normals: highs 20 \u00b0C, rain on 7 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "La Ventana Hotel - Gaslamp suite Retreat Queen Bed WiFi, rental, $155 a night all-in, total $311"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 3.0,
+    "max": 10,
+    "input": "+3: Little Italy Mercato farmers market (+3)"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15_san_francisco_2027-02-26_fri-off",
+  "city": "san_francisco",
+  "city_name": "San Francisco",
+  "window_id": "2027-02-26_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
+  "scan_date": "2026-12-15",
+  "pass": 3,
+  "score_p1": 81,
+  "score_p2": 81,
+  "events_pts": 5.8,
+  "final_score": 87,
+  "score": 87,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 734,
+  "price_pp": 367,
+  "ladder": "exceptional",
+  "total_cad": 1205.6,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-15T14:35:16+00:00",
+  "path_json": "hits/dry-run/2026-12-15_san_francisco_2027-02-26_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-15_san_francisco_2027-02-26_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,206 for two, 64% of what this route normally costs (~$1,873)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.86,
+    "max": 20,
+    "input": "17 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 133-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 12:20 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.33,
+    "max": 10,
+    "input": "February normals: highs 16 \u00b0C, rain on 10 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "citizenM San Francisco Union Square, hotel, $206 a night all-in, total $412 (Google: 30% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 5.8,
+    "max": 10,
+    "input": "+5.8: Ferry Plaza Farmers Market, Ferry Building (+3), Sarah Sze: Forever is Composed of Nows, SFMOMA (+0.96), Black History Month, Museum of the African Diaspora and city listings (+0.96), Noise Pop 2027: Amanda Maga\u00f1a at SFJAZZ Center (+0.9)"
    }
   ]
  },

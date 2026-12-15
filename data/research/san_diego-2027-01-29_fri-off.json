@@ -1,0 +1,25 @@
+{
+ "city": "san_diego",
+ "window_id": "2027-01-29_fri-off",
+ "researched": "2026-12-15",
+ "items": [
+  {
+   "name": "Little Italy Mercato farmers market",
+   "url": "https://www.littleitalysd.com/events/mercato/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 0,
+   "famous": false,
+   "date": "2027-01-30",
+   "reason": "Big Saturday street market on Cedros/Date St in Little Italy, free to browse, a short walk from the lodging found."
+  }
+ ],
+ "negatives": [
+  "One stop each way, and the flight home leaves SAN at 06:45 Sunday.",
+  "No music or festival listing found for 28-31 Jan 2027 yet; most 2027 calendars are not posted.",
+  "Airbnb not reachable from this session; finds come from search listings only (venue pages blocked)."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}

@@ -1,0 +1,568 @@
+{
+ "id": "2026-12-15_palm_springs_2027-01-29_fri-off",
+ "scan_date": "2026-12-15",
+ "created": "2026-12-15T14:35:16+00:00",
+ "mode": "dry-run",
+ "stage": "hit",
+ "status": "done",
+ "drop_reason": null,
+ "is_hit": true,
+ "city": "palm_springs",
+ "city_name": "Palm Springs",
+ "window_id": "2027-01-29_fri-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-01-29",
+  "check_out": "2027-01-30",
+  "nights": 1
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "PSP",
+   "dep": "2027-01-29T11:35:00-06:00",
+   "arr": "2027-01-29T12:55:00-08:00",
+   "airlines": [
+    "WS"
+   ],
+   "flight_numbers": [
+    "WS 1460"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 200,
+   "price_cad_2pax": 528
+  },
+  "back": {
+   "from": "PSP",
+   "to": "YYC",
+   "dep": "2027-01-30T17:00:00-08:00",
+   "arr": "2027-01-30T22:15:00-06:00",
+   "airlines": [
+    "WS"
+   ],
+   "flight_numbers": [
+    "WS 1463"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 195,
+   "price_cad_2pax": 472
+  },
+  "cad_2pax": 1000,
+  "price_pp": 500
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 544,
+  "good": 627,
+  "typical": 748,
+  "confidence": "low",
+  "nonstop": "seasonal"
+ },
+ "typical_cad": 2144.88,
+ "transfers_cad": 48,
+ "conv_pts": 10,
+ "hours_on_ground": 13.6,
+ "airport_to_core_min": 10,
+ "weather": {
+  "score": 9.5,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 13.6,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   0
+  ],
+  "layover_min": 0,
+  "airport_to_core_min": 10,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "non-stop both ways (10)",
+   "airport 10 min from downtown",
+   "no car needed",
+   "lands 12:55"
+  ],
+  "city_name": "Palm Springs",
+  "rank": 6,
+  "nights": 1,
+  "weather": {
+   "score": 9.5,
+   "source": "normals",
+   "highs": [
+    21.3,
+    21.3,
+    21.3
+   ],
+   "precip": [
+    10.0,
+    10.0,
+    10.0
+   ],
+   "months": [
+    "January"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 544,
+   "good": 627,
+   "typical": 748
+  }
+ },
+ "pass1": {
+  "score": 82,
+  "components": {
+   "price": 44.92,
+   "time": 8.76,
+   "convenience": 10.0,
+   "city": 9.0,
+   "weather": 9.5
+  },
+  "lodging_cad": 454.72,
+  "lodging_source": "estimate",
+  "total_cad": 1502.72,
+  "share": 0.7006,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 44.92,
+    "max": 45,
+    "input": "complete trip $1,503 for two, 70% of what this route normally costs (~$2,145)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 8.76,
+    "max": 20,
+    "input": "14 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 10 min from downtown \u00b7 no car needed \u00b7 lands 12:55"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 9.0,
+    "max": 15,
+    "input": "Palm Springs, rank 6/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 9.5,
+    "max": 10,
+    "input": "January normals: highs 21 \u00b0C, rain on 3 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "rental",
+    "name": "2 Full Beds | Micfridge",
+    "link": "",
+    "total": 171.0,
+    "currency": "USD",
+    "total_cad": 239.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 149,
+    "rating": 4.64,
+    "stars": null,
+    "km": 1.9,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 82,
+    "trip_total_cad": 1287.4
+   },
+   {
+    "kind": "rental",
+    "name": "2 Full Beds | Mini Fridge",
+    "link": "",
+    "total": 172.0,
+    "currency": "USD",
+    "total_cad": 240.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 150,
+    "rating": 5.0,
+    "stars": null,
+    "km": 1.9,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 4",
+    "trip_score": 82,
+    "trip_total_cad": 1288.8
+   },
+   {
+    "kind": "rental",
+    "name": "1 Queen Bed | Micfridge",
+    "link": "",
+    "total": 174.0,
+    "currency": "USD",
+    "total_cad": 243.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 152,
+    "rating": 4.67,
+    "stars": null,
+    "km": 1.9,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 82,
+    "trip_total_cad": 1291.6
+   },
+   {
+    "kind": "rental",
+    "name": "1 Queen Bed|Smoking,Mini Fridge",
+    "link": "",
+    "total": 192.0,
+    "currency": "USD",
+    "total_cad": 268.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 192,
+    "rating": 4.71,
+    "stars": null,
+    "km": 1.9,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 82,
+    "trip_total_cad": 1316.8
+   },
+   {
+    "kind": "rental",
+    "name": "2 Full Beds Premium Mini Fridge",
+    "link": "https://www.bonferia.com/holiday-home-america/california/palm-springs/2-full-beds-premium-mini-fridge?utm_source=google&utm_medium=google-travel&utm_campaign=object",
+    "total": 199.0,
+    "currency": "USD",
+    "total_cad": 278.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 199,
+    "rating": 4.62,
+    "stars": null,
+    "km": 1.9,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 4",
+    "trip_score": 82,
+    "trip_total_cad": 1326.6
+   },
+   {
+    "kind": "hotel",
+    "name": "Little Paradise Hotel",
+    "link": "http://www.littleparadisehotel.com/",
+    "total": 276.0,
+    "currency": "USD",
+    "total_cad": 386.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 245,
+    "rating": 4.9,
+    "stars": 4,
+    "km": 3.1,
+    "fringe": true,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 79,
+    "trip_total_cad": 1434.4
+   },
+   {
+    "kind": "hotel",
+    "name": "Hotel Palm Springs",
+    "link": "",
+    "total": 504.0,
+    "currency": "USD",
+    "total_cad": 705.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 446,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.3,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 67,
+    "trip_total_cad": 1753.6
+   },
+   {
+    "kind": "hotel",
+    "name": "Azure Sky Hotel",
+    "link": "https://azureskyhotel.com/",
+    "total": 477.0,
+    "currency": "USD",
+    "total_cad": 667.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 428,
+    "rating": 4.7,
+    "stars": 4,
+    "km": 3.1,
+    "fringe": true,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 66,
+    "trip_total_cad": 1715.8
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 45.0,
+   "time": 8.76,
+   "convenience": 10.0,
+   "city": 9.0,
+   "weather": 9.5
+  },
+  "score": 82,
+  "total_cad": 1287.4,
+  "share": 0.6002,
+  "lodging_cad": 239.4,
+  "lodging_source": "rental",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,287 for two, 60% of what this route normally costs (~$2,145)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 8.76,
+    "max": 20,
+    "input": "14 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 10 min from downtown \u00b7 no car needed \u00b7 lands 12:55 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 9.0,
+    "max": 15,
+    "input": "Palm Springs, rank 6/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 9.5,
+    "max": 10,
+    "input": "January normals: highs 21 \u00b0C, rain on 3 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "2 Full Beds | Micfridge, rental, $239 a night all-in, total $239"
+   }
+  ]
+ },
+ "pass3": {
+  "events_pts": 3.6,
+  "items": [
+   {
+    "name": "VillageFest street fair, Palm Canyon Drive",
+    "url": "https://villagefest.org/",
+    "uniqueness": 3,
+    "fit": 1,
+    "price_cad": 0,
+    "famous": false,
+    "date": "2027-01-28",
+    "reason": "Palm Springs' weekly Thursday-night street fair downtown (market stalls, food, music), free, the evening before the trip's day off.",
+    "affordability": 1.0,
+    "points": 3.0
+   },
+   {
+    "name": "Tierney Sutton (jazz vocalist), Palm Springs",
+    "url": "https://americanarenas.com/city/palm-springs-ca-events/january/",
+    "uniqueness": 1,
+    "fit": 1,
+    "price_cad": 60,
+    "famous": false,
+    "date": "2027-01-30",
+    "reason": "Grammy-nominated jazz singer, Sat 30 Jan 2 pm at a Baristo Rd venue per an aggregator listing; price estimated, venue page not reachable.",
+    "affordability": 0.6,
+    "points": 0.6
+   },
+   {
+    "name": "John Lloyd Young, Historic Plaza Theatre",
+    "url": "https://americanarenas.com/city/palm-springs-ca-events/january/",
+    "uniqueness": 1,
+    "fit": 0.2,
+    "price_cad": 67,
+    "famous": false,
+    "date": "2027-01-29",
+    "reason": "50s/60s doo-wop show in the 1936 downtown Plaza Theatre, from US$48; not his music.",
+    "affordability": 0.0,
+    "points": 0.0
+   }
+  ],
+  "negatives": [
+   "One night only: the flight home leaves 17:00 Saturday, so about 13.6 waking hours there.",
+   "Airbnb not reachable from this session; finds come from search listings only (venue pages blocked)."
+  ],
+  "airbnb": {
+   "hint": "Airbnb not reachable"
+  },
+  "airbnb_used": false,
+  "research": "data/research/palm_springs-2027-01-29_fri-off.json",
+  "researched": "2026-12-15",
+  "components": {
+   "price": 45.0,
+   "time": 8.76,
+   "convenience": 10.0,
+   "city": 9.0,
+   "weather": 9.5
+  },
+  "score": 82,
+  "total_cad": 1287.4,
+  "share": 0.6002,
+  "lodging_cad": 239.4,
+  "lodging_source": "rental",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,287 for two, 60% of what this route normally costs (~$2,145)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 8.76,
+    "max": 20,
+    "input": "14 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 10 min from downtown \u00b7 no car needed \u00b7 lands 12:55 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 9.0,
+    "max": 15,
+    "input": "Palm Springs, rank 6/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 9.5,
+    "max": 10,
+    "input": "January normals: highs 21 \u00b0C, rain on 3 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "2 Full Beds | Micfridge, rental, $239 a night all-in, total $239"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 3.6,
+    "max": 10,
+    "input": "+3.6: VillageFest street fair, Palm Canyon Drive (+3), Tierney Sutton (jazz vocalist), Palm Springs (+0.6)"
+   }
+  ]
+ },
+ "final_score": 86,
+ "score": 86,
+ "total_cad": 1287.4,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 45.0,
+   "max": 45,
+   "input": "complete trip $1,287 for two, 60% of what this route normally costs (~$2,145)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 8.76,
+   "max": 20,
+   "input": "14 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 10.0,
+   "max": 10,
+   "input": "non-stop both ways (10) \u00b7 airport 10 min from downtown \u00b7 no car needed \u00b7 lands 12:55 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 9.0,
+   "max": 15,
+   "input": "Palm Springs, rank 6/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 9.5,
+   "max": 10,
+   "input": "January normals: highs 21 \u00b0C, rain on 3 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "2 Full Beds | Micfridge, rental, $239 a night all-in, total $239"
+  },
+  {
+   "key": "whats_on",
+   "label": "What's on",
+   "points": 3.6,
+   "max": 10,
+   "input": "+3.6: VillageFest street fair, Palm Canyon Drive (+3), Tierney Sutton (jazz vocalist), Palm Springs (+0.6)"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20PSP%20from%20YYC%20on%202027-01-29%20through%202027-01-30",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Downtown%20Palm%20Springs%2C%20Palm%20Springs%202027-01-29%20to%202027-01-30",
+  "airbnb": "https://www.airbnb.ca/s/Downtown%20Palm%20Springs%2C%20Palm%20Springs/homes?checkin=2027-01-29&checkout=2027-01-30&adults=2"
+ }
+}

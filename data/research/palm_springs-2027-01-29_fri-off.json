@@ -1,0 +1,44 @@
+{
+ "city": "palm_springs",
+ "window_id": "2027-01-29_fri-off",
+ "researched": "2026-12-15",
+ "items": [
+  {
+   "name": "VillageFest street fair, Palm Canyon Drive",
+   "url": "https://villagefest.org/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 0,
+   "famous": false,
+   "date": "2027-01-28",
+   "reason": "Palm Springs' weekly Thursday-night street fair downtown (market stalls, food, music), free, the evening before the trip's day off."
+  },
+  {
+   "name": "Tierney Sutton (jazz vocalist), Palm Springs",
+   "url": "https://americanarenas.com/city/palm-springs-ca-events/january/",
+   "uniqueness": 1,
+   "fit": 1,
+   "price_cad": 60,
+   "famous": false,
+   "date": "2027-01-30",
+   "reason": "Grammy-nominated jazz singer, Sat 30 Jan 2 pm at a Baristo Rd venue per an aggregator listing; price estimated, venue page not reachable."
+  },
+  {
+   "name": "John Lloyd Young, Historic Plaza Theatre",
+   "url": "https://americanarenas.com/city/palm-springs-ca-events/january/",
+   "uniqueness": 1,
+   "fit": 0.2,
+   "price_cad": 67,
+   "famous": false,
+   "date": "2027-01-29",
+   "reason": "50s/60s doo-wop show in the 1936 downtown Plaza Theatre, from US$48; not his music."
+  }
+ ],
+ "negatives": [
+  "One night only: the flight home leaves 17:00 Saturday, so about 13.6 waking hours there.",
+  "Airbnb not reachable from this session; finds come from search listings only (venue pages blocked)."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}

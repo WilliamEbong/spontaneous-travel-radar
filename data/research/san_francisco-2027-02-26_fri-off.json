@@ -1,0 +1,54 @@
+{
+ "city": "san_francisco",
+ "window_id": "2027-02-26_fri-off",
+ "researched": "2026-12-15",
+ "items": [
+  {
+   "name": "Ferry Plaza Farmers Market, Ferry Building",
+   "url": "https://www.ferrybuildingmarketplace.com/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 0,
+   "famous": true,
+   "date": "2027-02-27",
+   "reason": "The city's landmark Saturday farmers market on the waterfront, free to browse (Sat 27 Feb)."
+  },
+  {
+   "name": "Noise Pop 2027: Amanda Maga\u00f1a at SFJAZZ Center",
+   "url": "https://www.sfstation.com/calendar/hayes-valley/san-francisco/02-27-2027",
+   "uniqueness": 3,
+   "fit": 0.5,
+   "price_cad": 55,
+   "famous": false,
+   "date": "2027-02-27",
+   "reason": "Part of Noise Pop, San Francisco's own late-February music festival; 7 pm and 8:30 pm sets; price estimated."
+  },
+  {
+   "name": "Sarah Sze: Forever is Composed of Nows, SFMOMA",
+   "url": "https://www.sfstation.com/calendar/mission-bay/san-francisco/02-27-2027",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 42,
+   "famous": true,
+   "date": "2027-02-27",
+   "reason": "Major installation show at SFMOMA, listed 27 Feb; adult entry about US$30."
+  },
+  {
+   "name": "Black History Month, Museum of the African Diaspora and city listings",
+   "url": "https://www.sfjazz.org/black-history-month/",
+   "uniqueness": 2,
+   "fit": 0.6,
+   "price_cad": 20,
+   "famous": false,
+   "reason": "Last weekend of Black History Month; MoAD in SoMa and SFJAZZ run Black music and art programming (2027 dates not yet posted)."
+  }
+ ],
+ "negatives": [
+  "One stop each way, and the flight home leaves SFO at 05:40 on Sunday.",
+  "Santana at The Fillmore on 27 Feb may add demand nearby.",
+  "Airbnb not reachable from this session; finds come from search listings only (venue pages blocked)."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}
