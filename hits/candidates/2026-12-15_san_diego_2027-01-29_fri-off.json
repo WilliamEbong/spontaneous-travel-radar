@@ -1,0 +1,450 @@
+{
+ "id": "2026-12-15_san_diego_2027-01-29_fri-off",
+ "scan_date": "2026-12-15",
+ "created": "2026-12-15T09:34:14+00:00",
+ "mode": "dry-run",
+ "stage": "candidate",
+ "status": "awaiting_pass3",
+ "drop_reason": null,
+ "is_hit": false,
+ "city": "san_diego",
+ "city_name": "San Diego",
+ "window_id": "2027-01-29_fri-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-01-29",
+  "check_out": "2027-01-31",
+  "nights": 2
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "SAN",
+   "dep": "2027-01-29T10:40:00-06:00",
+   "arr": "2027-01-29T14:55:00-08:00",
+   "airlines": [
+    "UA"
+   ],
+   "flight_numbers": [
+    "UA 392",
+    "UA 1302"
+   ],
+   "stops": 1,
+   "layover_min": 72,
+   "duration_min": 375,
+   "price_cad_2pax": 507
+  },
+  "back": {
+   "from": "SAN",
+   "to": "YYC",
+   "dep": "2027-01-31T06:45:00-08:00",
+   "arr": "2027-01-31T15:21:00-06:00",
+   "airlines": [
+    "UA"
+   ],
+   "flight_numbers": [
+    "UA 1378",
+    "UA 2459"
+   ],
+   "stops": 1,
+   "layover_min": 83,
+   "duration_min": 396,
+   "price_cad_2pax": 445
+  },
+  "cad_2pax": 952,
+  "price_pp": 476
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 559,
+  "good": 644,
+  "typical": 750,
+  "confidence": "medium",
+  "nonstop": "seasonal"
+ },
+ "typical_cad": 2173.36,
+ "transfers_cad": 40,
+ "conv_pts": 5,
+ "hours_on_ground": 15.3,
+ "airport_to_core_min": 15,
+ "weather": {
+  "score": 8.8,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 15.3,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   1,
+   1
+  ],
+  "layover_min": 83,
+  "airport_to_core_min": 15,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "one stop each way, 83-min layover (5)",
+   "airport 15 min from downtown",
+   "no car needed",
+   "lands 14:55"
+  ],
+  "city_name": "San Diego",
+  "rank": 8,
+  "nights": 2,
+  "weather": {
+   "score": 8.833333333333334,
+   "source": "normals",
+   "highs": [
+    19.7,
+    19.7,
+    19.7
+   ],
+   "precip": [
+    23.333333333333332,
+    23.333333333333332,
+    23.333333333333332
+   ],
+   "months": [
+    "January"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 559,
+   "good": 644,
+   "typical": 750
+  }
+ },
+ "pass1": {
+  "score": 81,
+  "components": {
+   "price": 45.0,
+   "time": 9.89,
+   "convenience": 5.0,
+   "city": 12.0,
+   "weather": 8.83
+  },
+  "lodging_cad": 470.96,
+  "lodging_source": "estimate",
+  "total_cad": 1462.96,
+  "share": 0.6731,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,463 for two, 67% of what this route normally costs (~$2,173)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 9.89,
+    "max": 20,
+    "input": "15 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 83-min layover (5) \u00b7 airport 15 min from downtown \u00b7 no car needed \u00b7 lands 14:55"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Diego, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.83,
+    "max": 10,
+    "input": "January normals: highs 20 \u00b0C, rain on 7 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "rental",
+    "name": "La Ventana Hotel - Gaslamp suite Retreat Queen Bed WiFi",
+    "link": "https://whimstay.com/detail/La-Ventana-Hotel-Gaslamp-suite-Retreat-Queen-Bed-WiFi/100787521?isgoogle=true",
+    "total": 222.0,
+    "currency": "USD",
+    "total_cad": 310.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 100,
+    "rating": 4.73,
+    "stars": null,
+    "km": 0.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 81,
+    "trip_total_cad": 1302.8
+   },
+   {
+    "kind": "rental",
+    "name": "La Ventana Hotel - Private suite Retreat Kitchenette & Fast WiFi",
+    "link": "https://www.hotellaventana.com/properties/635cc005e3aeaf006df6cea9",
+    "total": 222.0,
+    "currency": "USD",
+    "total_cad": 310.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 75,
+    "rating": 4.9,
+    "stars": null,
+    "km": 0.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 81,
+    "trip_total_cad": 1302.8
+   },
+   {
+    "kind": "rental",
+    "name": "La Ventana Hotel - Gaslamp Quarter suite Modern Comfort & Style",
+    "link": "https://whimstay.com/detail/La-Ventana-Hotel-Gaslamp-Quarter-suite-Modern-Comfort-Style/100787523?isgoogle=true",
+    "total": 222.0,
+    "currency": "USD",
+    "total_cad": 310.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 100,
+    "rating": 4.86,
+    "stars": null,
+    "km": 0.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 81,
+    "trip_total_cad": 1302.8
+   },
+   {
+    "kind": "rental",
+    "name": "La Ventana Hotel - Gaslamp District Gem Private Room & Luxury",
+    "link": "https://whimstay.com/detail/La-Ventana-Hotel-Gaslamp-District-Gem-Private-Room-Luxury/100787529?isgoogle=true",
+    "total": 231.0,
+    "currency": "USD",
+    "total_cad": 323.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 79,
+    "rating": 4.72,
+    "stars": null,
+    "km": 0.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 81,
+    "trip_total_cad": 1315.4
+   },
+   {
+    "kind": "rental",
+    "name": "La Ventana Hotel I Gaslamp Chic suite Queen Bed and Smart Comforts",
+    "link": "https://whimstay.com/detail/La-Ventana-Hotel-I-Gaslamp-Chic-suite-Queen-Bed-and-Smart-Comforts/100787540?isgoogle=true",
+    "total": 231.0,
+    "currency": "USD",
+    "total_cad": 323.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 104,
+    "rating": 4.72,
+    "stars": null,
+    "km": 0.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 81,
+    "trip_total_cad": 1315.4
+   },
+   {
+    "kind": "rental",
+    "name": "La Ventana Hotel - Modern Historic Stay Near Convention Center",
+    "link": "https://whimstay.com/detail/La-Ventana-Hotel-Modern-Historic-Stay-Near-Convention-Center/100787544?isgoogle=true",
+    "total": 231.0,
+    "currency": "USD",
+    "total_cad": 323.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 79,
+    "rating": 4.92,
+    "stars": null,
+    "km": 0.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 81,
+    "trip_total_cad": 1315.4
+   },
+   {
+    "kind": "rental",
+    "name": "La Ventana Hotel - 1BR Escape Queen Bed, WiFi & Kitchenette",
+    "link": "https://whimstay.com/detail/La-Ventana-Hotel-1BR-Escape-Queen-Bed-WiFi-Kitchenette/100787546?isgoogle=true",
+    "total": 231.0,
+    "currency": "USD",
+    "total_cad": 323.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 104,
+    "rating": 4.65,
+    "stars": null,
+    "km": 0.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 81,
+    "trip_total_cad": 1315.4
+   },
+   {
+    "kind": "rental",
+    "name": "La Ventana Hotel I Central Gaslamp suite Queen Bed & WiFi",
+    "link": "https://whimstay.com/detail/La-Ventana-Hotel-I-Central-Gaslamp-suite-Queen-Bed-WiFi/100787542?isgoogle=true",
+    "total": 231.0,
+    "currency": "USD",
+    "total_cad": 323.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 79,
+    "rating": 4.75,
+    "stars": null,
+    "km": 0.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 81,
+    "trip_total_cad": 1315.4
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 45.0,
+   "time": 9.89,
+   "convenience": 5.0,
+   "city": 12.0,
+   "weather": 8.83
+  },
+  "score": 81,
+  "total_cad": 1302.8,
+  "share": 0.5994,
+  "lodging_cad": 310.8,
+  "lodging_source": "rental",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,303 for two, 60% of what this route normally costs (~$2,173)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 9.89,
+    "max": 20,
+    "input": "15 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 83-min layover (5) \u00b7 airport 15 min from downtown \u00b7 no car needed \u00b7 lands 14:55 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Diego, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.83,
+    "max": 10,
+    "input": "January normals: highs 20 \u00b0C, rain on 7 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "La Ventana Hotel - Gaslamp suite Retreat Queen Bed WiFi, rental, $155 a night all-in, total $311"
+   }
+  ]
+ },
+ "pass3": null,
+ "final_score": null,
+ "score": 81,
+ "total_cad": 1302.8,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 45.0,
+   "max": 45,
+   "input": "complete trip $1,303 for two, 60% of what this route normally costs (~$2,173)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 9.89,
+   "max": 20,
+   "input": "15 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 5.0,
+   "max": 10,
+   "input": "one stop each way, 83-min layover (5) \u00b7 airport 15 min from downtown \u00b7 no car needed \u00b7 lands 14:55 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 12.0,
+   "max": 15,
+   "input": "San Diego, rank 8/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 8.83,
+   "max": 10,
+   "input": "January normals: highs 20 \u00b0C, rain on 7 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "La Ventana Hotel - Gaslamp suite Retreat Queen Bed WiFi, rental, $155 a night all-in, total $311"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20SAN%20from%20YYC%20on%202027-01-29%20through%202027-01-31",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Gaslamp%20Quarter%2C%20San%20Diego%202027-01-29%20to%202027-01-31",
+  "airbnb": "https://www.airbnb.ca/s/Gaslamp%20Quarter%2C%20San%20Diego/homes?checkin=2027-01-29&checkout=2027-01-31&adults=2"
+ }
+}
