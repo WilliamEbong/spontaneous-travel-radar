@@ -1,0 +1,559 @@
+{
+ "id": "2026-12-16_san_diego_2027-02-06_mon-off",
+ "scan_date": "2026-12-16",
+ "created": "2026-12-16T14:35:25+00:00",
+ "mode": "dry-run",
+ "stage": "hit",
+ "status": "done",
+ "drop_reason": null,
+ "is_hit": true,
+ "city": "san_diego",
+ "city_name": "San Diego",
+ "window_id": "2027-02-06_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-02-06",
+  "check_out": "2027-02-07",
+  "nights": 1
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "SAN",
+   "dep": "2027-02-06T09:15:00-06:00",
+   "arr": "2027-02-06T13:01:00-08:00",
+   "airlines": [
+    "AS"
+   ],
+   "flight_numbers": [
+    "AS 1460",
+    "AS 1367"
+   ],
+   "stops": 1,
+   "layover_min": 63,
+   "duration_min": 346,
+   "price_cad_2pax": 455
+  },
+  "back": {
+   "from": "SAN",
+   "to": "YYC",
+   "dep": "2027-02-07T19:41:00-08:00",
+   "arr": "2027-02-08T13:26:00-06:00",
+   "airlines": [
+    "UA"
+   ],
+   "flight_numbers": [
+    "UA 2278",
+    "UA 2626"
+   ],
+   "stops": 1,
+   "layover_min": 666,
+   "duration_min": 945,
+   "price_cad_2pax": 509
+  },
+  "cad_2pax": 964,
+  "price_pp": 482
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 558,
+  "good": 644,
+  "typical": 750,
+  "confidence": "medium",
+  "nonstop": "seasonal"
+ },
+ "typical_cad": 1856.68,
+ "transfers_cad": 40,
+ "conv_pts": 2,
+ "hours_on_ground": 16.2,
+ "airport_to_core_min": 15,
+ "weather": {
+  "score": 8.8,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 16.2,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   1,
+   1
+  ],
+  "layover_min": 666,
+  "airport_to_core_min": 15,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "one stop each way, 666-min layover (2)",
+   "airport 15 min from downtown",
+   "no car needed",
+   "lands 13:01"
+  ],
+  "city_name": "San Diego",
+  "rank": 8,
+  "nights": 1,
+  "weather": {
+   "score": 8.833333333333334,
+   "source": "normals",
+   "highs": [
+    19.6,
+    19.6,
+    19.6
+   ],
+   "precip": [
+    23.333333333333332,
+    23.333333333333332,
+    23.333333333333332
+   ],
+   "months": [
+    "February"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 558,
+   "good": 644,
+   "typical": 750
+  }
+ },
+ "pass1": {
+  "score": 78,
+  "components": {
+   "price": 45.0,
+   "time": 10.43,
+   "convenience": 2.0,
+   "city": 12.0,
+   "weather": 8.83
+  },
+  "lodging_cad": 235.48,
+  "lodging_source": "estimate",
+  "total_cad": 1239.48,
+  "share": 0.6676,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,239 for two, 67% of what this route normally costs (~$1,857)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.43,
+    "max": 20,
+    "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 2.0,
+    "max": 10,
+    "input": "one stop each way, 666-min layover (2) \u00b7 airport 15 min from downtown \u00b7 no car needed \u00b7 lands 13:01"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Diego, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.83,
+    "max": 10,
+    "input": "February normals: highs 20 \u00b0C, rain on 7 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "Gaslamp Plaza Suites",
+    "link": "http://www.gaslampplaza.com/",
+    "total": 210.0,
+    "currency": "USD",
+    "total_cad": 294.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 184,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 0.2,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 78,
+    "trip_total_cad": 1298.0
+   },
+   {
+    "kind": "hotel",
+    "name": "The Margot Hotel San Diego Gaslamp Quarter, Outset by Hilton",
+    "link": "https://www.hilton.com/en/hotels/sansrid-the-margot-hotel-san-diego-gaslamp-quarter/?SEO_id=GMB-AMER-ID-SANSRID",
+    "total": 219.0,
+    "currency": "USD",
+    "total_cad": 306.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 189,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 0.7,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 77,
+    "trip_total_cad": 1310.6
+   },
+   {
+    "kind": "hotel",
+    "name": "Margaritaville Hotel San Diego Gaslamp Quarter",
+    "link": "https://www.margaritavilleresorts.com/margaritaville-hotel-san-diego?utm_source=google&utm_medium=organic&utm_campaign=lastmile_maplink",
+    "total": 226.0,
+    "currency": "USD",
+    "total_cad": 316.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 195,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 0.7,
+    "fringe": false,
+    "deal": "17% less than usual",
+    "deal_label": "Deal",
+    "detail": "4:00 PM",
+    "trip_score": 77,
+    "trip_total_cad": 1320.4
+   },
+   {
+    "kind": "hotel",
+    "name": "The Westin San Diego Gaslamp Quarter",
+    "link": "https://www.marriott.com/en-us/hotels/sanwi-the-westin-san-diego-gaslamp-quarter/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 247.0,
+    "currency": "USD",
+    "total_cad": 345.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 214,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 0.2,
+    "fringe": false,
+    "deal": "29% less than usual",
+    "deal_label": "Great Deal",
+    "detail": "3:00 PM",
+    "trip_score": 75,
+    "trip_total_cad": 1349.8
+   },
+   {
+    "kind": "hotel",
+    "name": "Courtyard by Marriott San Diego Downtown",
+    "link": "https://www.marriott.com/en-us/hotels/sancd-courtyard-san-diego-downtown/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 255.0,
+    "currency": "USD",
+    "total_cad": 357.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 220,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 0.2,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 74,
+    "trip_total_cad": 1361.0
+   },
+   {
+    "kind": "hotel",
+    "name": "Hilton San Diego Bayfront",
+    "link": "https://www.hilton.com/en/hotels/sancchh-hilton-san-diego-bayfront/?SEO_id=GMB-AMER-HH-SANCCHH",
+    "total": 257.0,
+    "currency": "USD",
+    "total_cad": 359.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 222,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.3,
+    "fringe": false,
+    "deal": "17% less than usual",
+    "deal_label": "Deal",
+    "detail": "4:00 PM",
+    "trip_score": 74,
+    "trip_total_cad": 1363.8
+   },
+   {
+    "kind": "hotel",
+    "name": "The US Grant, a Luxury Collection Hotel, San Diego",
+    "link": "https://www.marriott.com/en-us/hotels/sanlc-the-us-grant-a-luxury-collection-hotel-san-diego/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 263.0,
+    "currency": "USD",
+    "total_cad": 368.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 227,
+    "rating": 4.5,
+    "stars": 5,
+    "km": 0.1,
+    "fringe": false,
+    "deal": "34% less than usual",
+    "deal_label": "Great Deal",
+    "detail": "4:00 PM",
+    "trip_score": 73,
+    "trip_total_cad": 1372.2
+   },
+   {
+    "kind": "hotel",
+    "name": "The Westgate Hotel",
+    "link": "https://www.westgatehotel.com/",
+    "total": 273.0,
+    "currency": "USD",
+    "total_cad": 382.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 236,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 0.1,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 72,
+    "trip_total_cad": 1386.2
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 45.0,
+   "time": 10.43,
+   "convenience": 2.0,
+   "city": 12.0,
+   "weather": 8.83
+  },
+  "score": 78,
+  "total_cad": 1298.0,
+  "share": 0.6991,
+  "lodging_cad": 294.0,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,298 for two, 70% of what this route normally costs (~$1,857)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.43,
+    "max": 20,
+    "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 2.0,
+    "max": 10,
+    "input": "one stop each way, 666-min layover (2) \u00b7 airport 15 min from downtown \u00b7 no car needed \u00b7 lands 13:01 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Diego, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.83,
+    "max": 10,
+    "input": "February normals: highs 20 \u00b0C, rain on 7 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Gaslamp Plaza Suites, hotel, $294 a night all-in, total $294"
+   }
+  ]
+ },
+ "pass3": {
+  "events_pts": 3.8,
+  "items": [
+   {
+    "name": "Little Italy Mercato farmers market",
+    "url": "https://www.littleitalysd.com/events/mercato/",
+    "uniqueness": 3,
+    "fit": 1,
+    "price_cad": 0,
+    "famous": false,
+    "date": "2027-02-06",
+    "reason": "Big Saturday street market on Cedros/Date St in Little Italy, free to browse, next to the lodging area.",
+    "affordability": 1.0,
+    "points": 3.0
+   },
+   {
+    "name": "SDMA 100 Years, San Diego Museum of Art (closing weekend)",
+    "url": "https://www.sdmart.org/exhibition/sdma-100-years/",
+    "uniqueness": 2,
+    "fit": 0.5,
+    "price_cad": 28,
+    "famous": false,
+    "date": "2027-02-07",
+    "reason": "Centennial show of the museum's own collection, listed through 7 Feb 2027 (one page says 24 Jan, so the date is uncertain).",
+    "affordability": 0.8,
+    "points": 0.8
+   }
+  ],
+  "negatives": [
+   "One stop each way; the flight home leaves Sunday 19:41 with an 11-hour overnight layover, landing in Calgary Monday 13:26.",
+   "No music or festival listing found for 5-7 Feb 2027 yet; most 2027 calendars are not posted.",
+   "Airbnb not reachable from this session."
+  ],
+  "airbnb": {
+   "hint": "Airbnb not reachable"
+  },
+  "airbnb_used": false,
+  "research": "data/research/san_diego-2027-02-06_mon-off.json",
+  "researched": "2026-12-16",
+  "components": {
+   "price": 45.0,
+   "time": 10.43,
+   "convenience": 2.0,
+   "city": 12.0,
+   "weather": 8.83
+  },
+  "score": 78,
+  "total_cad": 1298.0,
+  "share": 0.6991,
+  "lodging_cad": 294.0,
+  "lodging_source": "hotel",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,298 for two, 70% of what this route normally costs (~$1,857)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 10.43,
+    "max": 20,
+    "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 2.0,
+    "max": 10,
+    "input": "one stop each way, 666-min layover (2) \u00b7 airport 15 min from downtown \u00b7 no car needed \u00b7 lands 13:01 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Diego, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.83,
+    "max": 10,
+    "input": "February normals: highs 20 \u00b0C, rain on 7 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Gaslamp Plaza Suites, hotel, $294 a night all-in, total $294"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 3.8,
+    "max": 10,
+    "input": "+3.8: Little Italy Mercato farmers market (+3), SDMA 100 Years, San Diego Museum of Art (closing weekend) (+0.8)"
+   }
+  ]
+ },
+ "final_score": 82,
+ "score": 82,
+ "total_cad": 1298.0,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 45.0,
+   "max": 45,
+   "input": "complete trip $1,298 for two, 70% of what this route normally costs (~$1,857)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 10.43,
+   "max": 20,
+   "input": "16 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 2.0,
+   "max": 10,
+   "input": "one stop each way, 666-min layover (2) \u00b7 airport 15 min from downtown \u00b7 no car needed \u00b7 lands 13:01 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 12.0,
+   "max": 15,
+   "input": "San Diego, rank 8/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 8.83,
+   "max": 10,
+   "input": "February normals: highs 20 \u00b0C, rain on 7 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "Gaslamp Plaza Suites, hotel, $294 a night all-in, total $294"
+  },
+  {
+   "key": "whats_on",
+   "label": "What's on",
+   "points": 3.8,
+   "max": 10,
+   "input": "+3.8: Little Italy Mercato farmers market (+3), SDMA 100 Years, San Diego Museum of Art (closing weekend) (+0.8)"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20SAN%20from%20YYC%20on%202027-02-06%20through%202027-02-07",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Gaslamp%20Quarter%2C%20San%20Diego%202027-02-06%20to%202027-02-07",
+  "airbnb": "https://www.airbnb.ca/s/Gaslamp%20Quarter%2C%20San%20Diego/homes?checkin=2027-02-06&checkout=2027-02-07&adults=2"
+ }
+}

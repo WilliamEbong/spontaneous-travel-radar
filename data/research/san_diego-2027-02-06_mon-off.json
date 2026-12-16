@@ -1,0 +1,33 @@
+{
+ "city": "san_diego",
+ "window_id": "2027-02-06_mon-off",
+ "researched": "2026-12-16",
+ "items": [
+  {
+   "name": "Little Italy Mercato farmers market",
+   "url": "https://www.littleitalysd.com/events/mercato/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 0,
+   "famous": false,
+   "date": "2027-02-06",
+   "reason": "Big Saturday street market on Cedros/Date St in Little Italy, free to browse, next to the lodging area."
+  },
+  {
+   "name": "SDMA 100 Years, San Diego Museum of Art (closing weekend)",
+   "url": "https://www.sdmart.org/exhibition/sdma-100-years/",
+   "uniqueness": 2,
+   "fit": 0.5,
+   "price_cad": 28,
+   "famous": false,
+   "date": "2027-02-07",
+   "reason": "Centennial show of the museum's own collection, listed through 7 Feb 2027 (one page says 24 Jan, so the date is uncertain)."
+  }
+ ],
+ "negatives": [
+  "One stop each way; the flight home leaves Sunday 19:41 with an 11-hour overnight layover, landing in Calgary Monday 13:26.",
+  "No music or festival listing found for 5-7 Feb 2027 yet; most 2027 calendars are not posted.",
+  "Airbnb not reachable from this session."
+ ],
+ "airbnb": {"hint": "Airbnb not reachable"}
+}
