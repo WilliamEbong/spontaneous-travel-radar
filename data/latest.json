@@ -1,6 +1,6 @@
 {
- "scan_date": "2026-12-17",
- "scan_ts": "2026-12-17T10:21:35+00:00",
+ "scan_date": "2026-12-18",
+ "scan_ts": "2026-12-18T10:21:51+00:00",
  "mode": "dry-run",
  "best_by_city": [],
  "windows": [],
@@ -269,34 +269,39 @@
  "hits": [],
  "candidates": [],
  "health": {
-  "queries_planned": 590,
-  "queries_answered": 1,
-  "queries_attempted": 31,
+  "queries_planned": 688,
+  "queries_answered": 5,
+  "queries_attempted": 54,
   "budget_max": 900,
-  "coverage_pct": 0.2,
+  "coverage_pct": 0.7,
   "cache_hits": 0,
-  "budget_skipped": 574,
-  "fetch_error_count": 15,
+  "budget_skipped": 659,
+  "fetch_error_count": 24,
   "fetch_errors": [
+   {
+    "route": "YYC-SFO",
+    "day": "2026-12-25",
+    "error": "IndexError: list index out of range"
+   },
    {
     "route": "YYC-YVR",
     "day": "2026-12-25",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+    "error": "IndexError: list index out of range"
    },
    {
     "route": "YYC-SEA",
     "day": "2026-12-25",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "YYC-LAS",
     "day": "2026-12-25",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "YYC-PDX",
     "day": "2026-12-25",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+    "error": "IndexError: list index out of range"
    },
    {
     "route": "YYC-DEN",
@@ -309,56 +314,99 @@
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
-    "route": "YYC-SFO",
-    "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
-   },
-   {
     "route": "SFO-YYC",
-    "day": "2026-12-26",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
-   },
-   {
-    "route": "YYC-YVR",
     "day": "2026-12-26",
     "error": "IndexError: list index out of range"
    },
    {
     "route": "YVR-YYC",
     "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
-   },
-   {
-    "route": "YYC-SEA",
-    "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
-   },
-   {
-    "route": "SEA-YYC",
-    "day": "2026-12-26",
     "error": "FetchError: no data script in page (blocked, consent page or layout change)"
-   },
-   {
-    "route": "YYC-LAS",
-    "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
    },
    {
     "route": "LAS-YYC",
     "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "YYC-PDX",
     "day": "2026-12-26",
     "error": "IndexError: list index out of range"
+   },
+   {
+    "route": "PDX-YYC",
+    "day": "2026-12-26",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-DEN",
+    "day": "2026-12-26",
+    "error": "IndexError: list index out of range"
+   },
+   {
+    "route": "DEN-YYC",
+    "day": "2026-12-26",
+    "error": "IndexError: list index out of range"
+   },
+   {
+    "route": "YYC-PSP",
+    "day": "2026-12-26",
+    "error": "IndexError: list index out of range"
+   },
+   {
+    "route": "PSP-YYC",
+    "day": "2026-12-26",
+    "error": "IndexError: list index out of range"
+   },
+   {
+    "route": "SFO-YYC",
+    "day": "2026-12-27",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YVR-YYC",
+    "day": "2026-12-27",
+    "error": "IndexError: list index out of range"
+   },
+   {
+    "route": "SEA-YYC",
+    "day": "2026-12-27",
+    "error": "IndexError: list index out of range"
+   },
+   {
+    "route": "LAS-YYC",
+    "day": "2026-12-27",
+    "error": "IndexError: list index out of range"
+   },
+   {
+    "route": "PDX-YYC",
+    "day": "2026-12-27",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "DEN-YYC",
+    "day": "2026-12-27",
+    "error": "IndexError: list index out of range"
+   },
+   {
+    "route": "PSP-YYC",
+    "day": "2026-12-27",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
+   },
+   {
+    "route": "YYC-SFO",
+    "day": "2027-01-01",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    }
   ],
   "blocked": true,
   "no_nonstop": [
-   "san_francisco"
+   "san_francisco",
+   "vancouver",
+   "seattle",
+   "las_vegas"
   ],
-  "windows": 25,
+  "windows": 27,
   "city_windows_with_trips": 0,
   "history_rows": 0,
   "funnel": {
@@ -370,16 +418,16 @@
     "trips_worth_flying": 0
    },
    "weekend": {
-    "empty_answers": 1,
+    "empty_answers": 5,
     "legs": 0,
     "legs_in_window": 0,
     "trips": 0,
     "trips_worth_flying": 0
    }
   },
-  "error_status_answers": 1,
-  "error_pause_min": 0.3,
-  "retry_wait_min": 7.5,
+  "error_status_answers": 5,
+  "error_pause_min": 4.0,
+  "retry_wait_min": 12.5,
   "waits_cut_min": 0.0,
   "candidates": 0,
   "pass2_checks": 0,
@@ -387,7 +435,7 @@
   "serpapi_used_this_month": 80,
   "serpapi_cap": 200,
   "host": "github-actions",
-  "duration_s": 630
+  "duration_s": 1288
  },
  "classes": {
   "dayoff": {
