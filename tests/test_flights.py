@@ -34,6 +34,17 @@ def test_garbled_page_is_a_fetch_error():
         parse_items("<html><body>unusual traffic</body></html>")
 
 
+@pytest.mark.parametrize("body, words", [
+    ("hash: '1', sideChannel: {}", "no data field"),
+    ("data:[null,null], sideChannel: {}", "payload layout changed: 2 parts"),
+    ("data:null, sideChannel: {}", "payload layout changed: NoneType"),
+])
+def test_changed_data_script_names_its_shape(body, words):
+    page = f'<html><script class="ds:1">AF_initDataCallback({{key: "ds:1", {body}}});</script></html>'
+    with pytest.raises(FetchError, match=words):
+        parse_items(page)
+
+
 def test_error_status_page_is_empty_and_counted():
     from radar import flights as fl
     page = ('<html><script class="ds:1">AF_initDataCallback({key: "ds:1", hash: "1", data:null, '
