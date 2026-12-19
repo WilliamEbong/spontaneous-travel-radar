@@ -145,11 +145,17 @@ def parse_items(html: str) -> list:
     script = LexborHTMLParser(html).css_first(r"script.ds\:1")
     if script is None:
         raise FetchError("no data script in page (blocked, consent page or layout change)")
-    data = script.text().split("data:", 1)[1].rsplit(",", 1)[0]
+    text = script.text()
+    if "data:" not in text:   # a bare IndexError here told the 17-18 Dec scans nothing; name the shape instead
+        raise FetchError(f"data script has no data field ({len(text)} chars)")
+    data = text.split("data:", 1)[1].rsplit(",", 1)[0]
     if data.endswith("errorHasStatus: true"):
         STATUS_ANSWERS["error_status"] += 1
         return []
     payload = json.loads(data)
+    if not isinstance(payload, list) or len(payload) < 4:
+        shape = f"{len(payload)} parts" if isinstance(payload, list) else type(payload).__name__
+        raise FetchError(f"payload layout changed: {shape}, expected 4 or more")
     return [it for part in (payload[2], payload[3]) if part and part[0] for it in part[0]]
 
 
