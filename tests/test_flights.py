@@ -45,6 +45,21 @@ def test_changed_data_script_names_its_shape(body, words):
         parse_items(page)
 
 
+def test_changed_payload_names_each_part():
+    page = '<html><script class="ds:1">AF_initDataCallback({key: "ds:1", data:[[1,2,3],null], sideChannel: {}});</script></html>'
+    with pytest.raises(FetchError, match=r"2 parts \[list 3, null\]"):
+        parse_items(page)
+
+
+def test_page_without_ds1_names_title_and_scripts():
+    page = ('<html><head><title>Google  Flights - Find Cheap Flights</title></head>'
+            '<script class="ds:0">x</script><script class="ds:2">y</script><body>z</body></html>')
+    with pytest.raises(FetchError, match=r"\d+ chars, ds scripts \[ds:0, ds:2\], title 'Google Flights - Find Cheap Flights'"):
+        parse_items(page)
+    with pytest.raises(FetchError, match=r"\d+ chars, ds scripts \[none\], title 'none'"):
+        parse_items("<html><body>unusual traffic</body></html>")
+
+
 def test_error_status_page_is_empty_and_counted():
     from radar import flights as fl
     page = ('<html><script class="ds:1">AF_initDataCallback({key: "ds:1", hash: "1", data:null, '

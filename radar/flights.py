@@ -139,12 +139,29 @@ def _pause_after_page(was_error: bool, step_s: float) -> None:
         time.sleep(wait)
 
 
+def _page_shape(tree, html: str) -> str:
+    """What a page without the ds:1 script looked like: size, the ds:* scripts it does carry and its title, so the
+    health panel can tell a block or consent page from Google moving the data (17-20 Dec scans)."""
+    title = tree.css_first("title")
+    title = " ".join(title.text().split())[:40] if title is not None else "none"
+    ds = sorted({c for n in tree.css("script") for c in (n.attributes.get("class") or "").split() if c.startswith("ds:")})
+    return f"{len(html)} chars, ds scripts [{', '.join(ds[:8]) or 'none'}], title '{title}'"   # title last: errors are cut at 200 chars
+
+
+def _parts_shape(payload: list) -> str:
+    """Each top part as type/length, e.g. [list 3, null]: enough to see where the itineraries went."""
+    def one(p):
+        return "null" if p is None else f"list {len(p)}" if isinstance(p, list) else type(p).__name__
+    return "[" + ", ".join(one(p) for p in payload[:6]) + "]"
+
+
 def parse_items(html: str) -> list:
     """Raw itinerary items from a Google Flights page: best list + other list. A page flagged errorHasStatus reads
     as no flights (unchanged) but is counted, so scan health can tell Google's error status from a real empty day."""
-    script = LexborHTMLParser(html).css_first(r"script.ds\:1")
+    tree = LexborHTMLParser(html)
+    script = tree.css_first(r"script.ds\:1")
     if script is None:
-        raise FetchError("no data script in page (blocked, consent page or layout change)")
+        raise FetchError(f"no data script in page (blocked, consent page or layout change): {_page_shape(tree, html)}")
     text = script.text()
     if "data:" not in text:   # a bare IndexError here told the 17-18 Dec scans nothing; name the shape instead
         raise FetchError(f"data script has no data field ({len(text)} chars)")
@@ -154,7 +171,7 @@ def parse_items(html: str) -> list:
         return []
     payload = json.loads(data)
     if not isinstance(payload, list) or len(payload) < 4:
-        shape = f"{len(payload)} parts" if isinstance(payload, list) else type(payload).__name__
+        shape = f"{len(payload)} parts {_parts_shape(payload)}" if isinstance(payload, list) else type(payload).__name__
         raise FetchError(f"payload layout changed: {shape}, expected 4 or more")
     return [it for part in (payload[2], payload[3]) if part and part[0] for it in part[0]]
 
