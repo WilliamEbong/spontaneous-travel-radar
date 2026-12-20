@@ -1,6 +1,6 @@
 {
- "scan_date": "2026-12-19",
- "scan_ts": "2026-12-19T10:21:50+00:00",
+ "scan_date": "2026-12-20",
+ "scan_ts": "2026-12-20T10:21:54+00:00",
  "mode": "dry-run",
  "best_by_city": [],
  "windows": [],
@@ -269,129 +269,114 @@
  "hits": [],
  "candidates": [],
  "health": {
-  "queries_planned": 680,
-  "queries_answered": 1,
-  "queries_attempted": 60,
+  "queries_planned": 606,
+  "queries_answered": 4,
+  "queries_attempted": 59,
   "budget_max": 900,
-  "coverage_pct": 0.1,
+  "coverage_pct": 0.7,
   "cache_hits": 0,
-  "budget_skipped": 650,
-  "fetch_error_count": 29,
+  "budget_skipped": 576,
+  "fetch_error_count": 26,
   "fetch_errors": [
    {
     "route": "YYC-SFO",
     "day": "2026-12-25",
-    "error": "IndexError: list index out of range"
-   },
-   {
-    "route": "YYC-YVR",
-    "day": "2026-12-25",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "YYC-SEA",
     "day": "2026-12-25",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "YYC-LAS",
     "day": "2026-12-25",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "YYC-PDX",
     "day": "2026-12-25",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "YYC-DEN",
     "day": "2026-12-25",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "YYC-PSP",
     "day": "2026-12-25",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "YYC-SFO",
     "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "SFO-YYC",
     "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
-   },
-   {
-    "route": "YYC-YVR",
-    "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "YVR-YYC",
     "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "YYC-SEA",
     "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "SEA-YYC",
     "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
-   },
-   {
-    "route": "YYC-LAS",
-    "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "YYC-PDX",
     "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "PDX-YYC",
     "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "YYC-DEN",
     "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "DEN-YYC",
     "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "YYC-PSP",
     "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "PSP-YYC",
     "day": "2026-12-26",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "SFO-YYC",
     "day": "2026-12-27",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "YVR-YYC",
     "day": "2026-12-27",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "SEA-YYC",
     "day": "2026-12-27",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "LAS-YYC",
@@ -401,32 +386,34 @@
    {
     "route": "PDX-YYC",
     "day": "2026-12-27",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "DEN-YYC",
     "day": "2026-12-27",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "PSP-YYC",
     "day": "2026-12-27",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    },
    {
     "route": "YYC-SFO",
     "day": "2027-01-01",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: payload layout changed: 2 parts, expected 4 or more"
    },
    {
     "route": "YYC-YVR",
     "day": "2027-01-01",
-    "error": "IndexError: list index out of range"
+    "error": "FetchError: no data script in page (blocked, consent page or layout change)"
    }
   ],
   "blocked": true,
-  "no_nonstop": [],
-  "windows": 27,
+  "no_nonstop": [
+   "vancouver"
+  ],
+  "windows": 26,
   "city_windows_with_trips": 0,
   "history_rows": 0,
   "funnel": {
@@ -438,16 +425,16 @@
     "trips_worth_flying": 0
    },
    "weekend": {
-    "empty_answers": 0,
-    "legs": 2,
-    "legs_in_window": 0,
+    "empty_answers": 3,
+    "legs": 1,
+    "legs_in_window": 1,
     "trips": 0,
     "trips_worth_flying": 0
    }
   },
-  "error_status_answers": 0,
-  "error_pause_min": 0.0,
-  "retry_wait_min": 15.0,
+  "error_status_answers": 3,
+  "error_pause_min": 1.3,
+  "retry_wait_min": 14.5,
   "waits_cut_min": 0.0,
   "candidates": 0,
   "pass2_checks": 0,
@@ -455,7 +442,7 @@
   "serpapi_used_this_month": 80,
   "serpapi_cap": 200,
   "host": "github-actions",
-  "duration_s": 1209
+  "duration_s": 1268
  },
  "classes": {
   "dayoff": {
