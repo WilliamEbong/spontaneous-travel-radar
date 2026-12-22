@@ -155,6 +155,21 @@ def _parts_shape(payload: list) -> str:
     return "[" + ", ".join(one(p) for p in payload[:6]) + "]"
 
 
+def _inside_shape(payload: list) -> str:
+    """One level further in, for a payload too short to parse: the 21-22 Dec scans got [list 4, list 1] on most
+    queries and the top shape alone cannot say whether that is a no-results page or the itineraries moved."""
+    def one(p):
+        if p is None:
+            return "null"
+        if isinstance(p, list):
+            return f"list {len(p)}"
+        if isinstance(p, str):
+            return f"str {len(p)}"
+        return type(p).__name__
+    return " | ".join(", ".join(one(c) for c in part[:5]) if isinstance(part, list) else one(part)
+                      for part in payload[:3])
+
+
 def parse_items(html: str) -> list:
     """Raw itinerary items from a Google Flights page: best list + other list. A page flagged errorHasStatus reads
     as no flights (unchanged) but is counted, so scan health can tell Google's error status from a real empty day."""
@@ -171,8 +186,11 @@ def parse_items(html: str) -> list:
         return []
     payload = json.loads(data)
     if not isinstance(payload, list) or len(payload) < 4:
-        shape = f"{len(payload)} parts {_parts_shape(payload)}" if isinstance(payload, list) else type(payload).__name__
-        raise FetchError(f"payload layout changed: {shape}, expected 4 or more")
+        if not isinstance(payload, list):
+            raise FetchError(f"payload layout changed: {type(payload).__name__}, expected 4 or more")
+        # inside last: errors are cut at 200 chars, so the deeper detail is what gets trimmed
+        raise FetchError(f"payload layout changed: {len(payload)} parts {_parts_shape(payload)}, expected 4 or more; "
+                         f"inside [{_inside_shape(payload)}]")
     return [it for part in (payload[2], payload[3]) if part and part[0] for it in part[0]]
 
 
