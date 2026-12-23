@@ -112,6 +112,21 @@ async function load(day, path) {
     $("hint").textContent = `The table for ${dayOf(day)} could not be loaded, and no copy of it is saved on this device. The page keeps trying while this day is selected.`;
     return;
   }
+  showDay(day, path, text, saved);
+  if (saved) replaceSavedCopy(day, path);
+}
+
+function replaceSavedCopy(day, path) {
+  retryTimer = setTimeout(async () => {
+    const { text, saved } = await readText(path);
+    if ($("day").value !== day) return;
+    if (text == null || saved) replaceSavedCopy(day, path);
+    else showDay(day, path, text, saved);
+  }, RETRY_MS);
+}
+
+function showDay(day, path, text, saved) {
+  const tbl = $("tbl");
   rows = parseCSV(text.replace(/^﻿/, ""));
   for (const r of rows) {   // the filter matches the raw values and the two labels the table shows instead of them
     r._text = [...Object.values(r), PATTERN[r.window_id.split("_")[1]], CLASS[r.trip_class]].join(" ").toLowerCase();
@@ -135,7 +150,6 @@ async function main() {
     sel.disabled = true;
     $("hint").textContent = "The scoring table could not be loaded, and no copy is saved on this device yet. The page keeps trying while it is open.";
     $("wrap").hidden = true;
-    $("dl").hidden = true;
     return;
   }
   if (!index || !index.length) {
@@ -144,7 +158,6 @@ async function main() {
     $("tbl").tBodies[0].replaceChildren(el("tr", {}, el("td", { colspan: COLUMNS.length, class: "empty-cell",
       text: "No scoring table yet. The first scan after this page went live writes one, at 04:17 Calgary." })));
     $("hint").textContent = "Each scan writes a table of every trip it logged: the evidence behind each number, the points per criterion, and the score.";
-    $("dl").hidden = true;
     return;
   }
   sel.replaceChildren(...index.map((d) => el("option", { value: d.date, text: `${dayOf(d.date)} · ${d.rows} trips` })));

@@ -7,6 +7,15 @@ const SCAN_FILES = {
   digests: "data/digests/index.json",
   history: "data/history/index.json",
 };
+const TRIP_FIELDS = { city: "string", city_name: "string", window_id: "string", trip_class: "string", price_pp: "number", total_cad: "number", score: "number" };
+const ROW_FIELDS = {
+  windows: TRIP_FIELDS,
+  best_by_city: TRIP_FIELDS,
+  cities: { key: "string", name: "string" },
+  hits: { ...TRIP_FIELDS, id: "string", scan_date: "string", pass: "number", score_p2: "number", is_hit: "boolean", path_md: "string" },
+  digests: { date: "string", path: "string" },
+  history: { date: "string", path: "string", rows: "number" },
+};
 const DATA_CACHE = "travel-radar-data";
 const SAVED_SCAN = "saved-scan.json";
 const SAVED_COPY = "X-Radar-Saved-Copy";
@@ -38,14 +47,23 @@ async function fetchJSON(path) {
   return response.json();
 }
 
-const isListOfRows = (value) => Array.isArray(value) && value.every((row) => row && typeof row === "object");
+const hasValidRows = (lists) => Object.entries(ROW_FIELDS).every(([name, fields]) =>
+  Array.isArray(lists[name]) && lists[name].every((row) => Object.entries(fields).every(([field, type]) => typeof row?.[field] === type)));
+
+function isOneScan({ latest, hits, history }) {
+  const hitIds = new Set(hits.map((row) => row.id));
+  return history[0]?.date === latest.scan_date
+    && hits.every((row) => row.scan_date <= latest.scan_date)
+    && latest.candidates.every((id) => hitIds.has(id));
+}
 
 async function readScanFiles() {
   const names = Object.keys(SCAN_FILES);
   const files = await Promise.all(names.map((name) => fetchJSON(SCAN_FILES[name])));
   const scan = Object.fromEntries(names.map((name, i) => [name, files[i]]));
-  const complete = !Number.isNaN(Date.parse(scan.latest?.scan_ts)) && scan.series && [scan.hits, scan.digests, scan.history].every(isListOfRows);
+  const complete = !Number.isNaN(Date.parse(scan.latest?.scan_ts)) && scan.series && hasValidRows({ ...scan.latest, ...scan });
   if (!complete) throw new Error("The published scan is incomplete.");
+  if (!isOneScan(scan)) throw new Error("The published files come from different scans.");
   return scan;
 }
 
