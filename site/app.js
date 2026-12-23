@@ -67,7 +67,15 @@ function stopsText([out, back]) {
   if (out && back) return `${out} stop each way`;
   return out ? `${out} stop out` : `${back} stop back`;
 }
-const todayISO = () => new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(Date.now());
+const isoDay = (time) => new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(time));
+const todayISO = () => isoDay(Date.now());
+const hasOldFares = (latest) => Boolean(latest.health?.blocked) || isoDay(latest.scan_ts) < latest.scan_date;
+const hasNoFares = (latest) => hasOldFares(latest) && !latest.windows.length;
+const fareDay = (latest) => fmtTZ(latest.scan_ts, { day: "numeric", month: "short" });
+function olderScan(latest) {
+  if (isUnconfirmed()) return "the saved scan";
+  return hasOldFares(latest) ? `the scan of ${fareDay(latest)}` : null;
+}
 function ago(iso) {
   const h = (Date.now() - new Date(iso)) / 3.6e6;
   if (h < 1) return "just now";
@@ -362,18 +370,22 @@ function renderVerdict(latest, index, stale) {
   } else {
     const best = (latest.best_by_city || [])[0];
     showQuietVerdict = () => {
-      h1.textContent = isUnconfirmed() ? "Nothing worth booking in the saved scan." : "Nothing worth booking today.";
-      if (best) frameLead(isUnconfirmed() ? "Best deal in the saved scan" : "Best deal today", best.city_name, `${tripLabel(best)} · ${money(best.total_cad)} for two` + (best.share != null ? ` · ${pct(best.share)} of typical` : ""), `#city-${best.city}`);
+      const source = olderScan(latest);
+      h1.textContent = hasNoFares(latest) ? "No fares from the latest scan." : source ? `Nothing worth booking in ${source}.` : "Nothing worth booking today.";
+      if (best) frameLead(source ? `Best deal in ${source}` : "Best deal today", best.city_name, `${tripLabel(best)} · ${money(best.total_cad)} for two` + (best.share != null ? ` · ${pct(best.share)} of typical` : ""), `#city-${best.city}`);
       else $("frame-lead").hidden = true;
     };
     showQuietVerdict();
-    lead.textContent = (best ? "" : "No trip fitted a window in the last scan. ") + `A hit needs a final ${hitLine(latest)}. Most days nothing comes close, and that is the radar working.` + note;
+    lead.textContent = hasNoFares(latest) ? `A hit needs a final ${hitLine(latest)}.` + note : (best ? "" : "No trip fitted a window in the last scan. ") + `A hit needs a final ${hitLine(latest)}. Most days nothing comes close, and that is the radar working.` + note;
   }
   if (showingSaved) {
-    box.append(el("div", { class: "notice" }, icon("i-warn"),
+    box.prepend(el("div", { class: "notice" }, icon("i-warn"),
       el("p", { text: `The latest scan could not be reached. This is the copy saved on this device, from the scan of ${when(latest.scan_ts)} Calgary time. Fares may have changed since.` })));
+  } else if (hasOldFares(latest)) {
+    box.prepend(el("div", { class: "notice" }, icon("i-warn"),
+      el("p", { text: hasNoFares(latest) ? "The latest scan brought no fares. The health panel has the details." : `The latest scan brought no new fares. The newest are from the scan of ${when(latest.scan_ts)} Calgary time. Fares may have changed since.` })));
   } else if (stale) {
-    box.append(el("div", { class: "notice" }, icon("i-warn"),
+    box.prepend(el("div", { class: "notice" }, icon("i-warn"),
       el("p", { text: `The last scan is ${Math.round(stale)} hours old, so these fares may be out of date. The daily run may have failed; the health panel has the details.` })));
   }
 }
@@ -423,7 +435,7 @@ function renderPassed(latest, index) {
   $("passed-n").textContent = items.length === 1 ? "1 trip" : `${items.length} trips`;
   if (!items.length) {   // a quiet day collapses to one line
     $("passed-hint").textContent = "";
-    $("passed").replaceChildren(el("p", { class: "quiet", text: "None today. Every route's fares sit near or above what they normally cost; quiet is the radar working." }));
+    $("passed").replaceChildren(el("p", { class: "quiet", text: hasNoFares(latest) ? "None. The latest scan brought no fares." : hasOldFares(latest) ? `None in the scan of ${fareDay(latest)}.` : "None today. Every route's fares sit near or above what they normally cost; quiet is the radar working." }));
     return;
   }
   $("passed-hint").textContent = "How far each one got: fares (pass 1), then real lodging near the centre (pass 2), then what is on for those dates (pass 3).";
@@ -581,7 +593,9 @@ function renderHealth(latest, stale) {
   const names = Object.fromEntries((latest.cities || []).map((c) => [c.key, c.name]));
   const items = [
     ...(isUnconfirmed() ? [["Connection", "none, showing the saved scan", "bad"]] : []),
-    ["Last scan", latest.scan_ts ? when(latest.scan_ts) : "–", stale ? "bad" : "ok"],
+    ...(hasOldFares(latest)
+      ? [["Last scan", `${dayOf(latest.scan_date)}, no new fares`, "bad"], ...(hasNoFares(latest) ? [] : [["Fares from", when(latest.scan_ts), "bad"]])]
+      : [["Last scan", latest.scan_ts ? when(latest.scan_ts) : "–", stale ? "bad" : "ok"]]),
     ["Mode", latest.mode === "dry-run" ? "learning run (no email)" : latest.mode],
     ["Coverage", `${h.coverage_pct ?? "–"}% of ${h.queries_planned ?? "–"} queries`, (h.coverage_pct ?? 100) < 80 ? "bad" : "ok"],
     ["Requests sent", `${h.queries_attempted ?? "–"} of ${h.budget_max ?? "–"} budget`],
@@ -608,9 +622,9 @@ function renderHealth(latest, stale) {
     el("p", { class: "sheet-foot" }, "Every trip this scan logged, with the evidence behind each number: ",
       el("a", { href: "table.html", text: "Scoring table" }), " · ", el("a", { href: "data/history/latest.csv", download: "", text: "download CSV" })),
     el("p", { class: "sheet-foot", text: "Healthy means coverage above 80%, no fetch errors, not blocked, and a scan in the last 30 hours." }));
-  const state = isUnconfirmed() ? "warn" : h.blocked || stale ? "bad" : (h.coverage_pct ?? 100) < 80 || h.fetch_error_count ? "warn" : "ok";
+  const state = isUnconfirmed() ? "warn" : hasOldFares(latest) || stale ? "bad" : (h.coverage_pct ?? 100) < 80 || h.fetch_error_count ? "warn" : "ok";
   $("health-dot").className = "dot " + state;
-  const label = "Scan health: " + (isUnconfirmed() ? "no connection, showing the saved scan" : { ok: "healthy", warn: "warning", bad: "problem" }[state]);
+  const label = "Scan health: " + (isUnconfirmed() ? "no connection, showing the saved scan" : hasNoFares(latest) ? "problem, no fares from the latest scan" : hasOldFares(latest) ? `problem, fares from ${fareDay(latest)}` : { ok: "healthy", warn: "warning", bad: "problem" }[state]);
   $("health-btn").setAttribute("aria-label", label);
   $("health-btn").title = label;
 }
@@ -689,10 +703,12 @@ async function main() {
   const stale = hoursStale();
   const showScanAge = () => {
     const chip = $("scan-age"), saved = isUnconfirmed();
-    if (saved) chip.replaceChildren("Saved", el("span", { class: "chip-long", text: " scan of" }), ` ${fmtTZ(latest.scan_ts, { day: "numeric", month: "short" })}`);
+    if (saved) chip.replaceChildren("Saved", el("span", { class: "chip-long", text: " scan of" }), ` ${fareDay(latest)}`);
+    else if (hasNoFares(latest)) chip.replaceChildren("No fares");
+    else if (hasOldFares(latest)) chip.replaceChildren("Fares", el("span", { class: "chip-long", text: " from" }), ` ${fareDay(latest)}`);
     else chip.replaceChildren(el("span", { class: "chip-long", text: "Scanned " }), ago(latest.scan_ts));   // "Scanned" hides on narrow phones
     chip.title = when(latest.scan_ts) + " Calgary time";
-    chip.classList.toggle("warn", saved || hoursStale() > 0);
+    chip.classList.toggle("warn", saved || hasOldFares(latest) || hoursStale() > 0);
     if (!stale && hoursStale()) reloadWhenFree();
   };
   showScanAge();
