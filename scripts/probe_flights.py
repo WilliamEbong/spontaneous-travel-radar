@@ -1,51 +1,41 @@
-"""One-off: print the shape of what Google Flights sends now (5 requests)."""
-import json
-import re
+"""One-off: old address vs the search address, same client and queries."""
 import time
+from datetime import date
 
-from fast_flights import FlightQuery, Passengers, create_query
-from fast_flights.fetcher import fetch_flights_html
+import fast_flights.fetcher as f
 from selectolax.lexbor import LexborHTMLParser
 
+from radar import flights as rf
 
-def q(bags=1, stops=0, lang="", **f):
-    return create_query(flights=[FlightQuery("2027-02-05", "YYC", "YVR", **f)], trip="one-way", language=lang,
-                        passengers=Passengers(adults=2), currency="CAD", max_stops=stops, carry_on_bags=bags,
-                        exclude_basic_economy=False)
-
-
-def outline(x, depth=0):
-    if isinstance(x, list):
-        if depth >= 7:
-            return f"<list {len(x)}>"
-        return "[" + ", ".join(outline(c, depth + 1) for c in x[:12]) + (f", ...{len(x)}" if len(x) > 12 else "") + "]"
-    if isinstance(x, str):
-        return repr(x[:60])
-    return repr(x)
+CASES = [("YVR", date(2027, 2, 5), 17), ("SEA", date(2027, 2, 12), None), ("DEN", date(2027, 3, 12), 19)]
+TZ = {"YVR": "America/Vancouver", "SEA": "America/Los_Angeles", "DEN": "America/Denver"}
+real = f.fetch_flights_html
 
 
-for label, query in (("scan-like", q(earliest_departure_hour=17)), ("no hours", q()), ("no bag", q(bags=0)),
-                     ("bare, any stops", q(bags=0, stops=None)), ("english", q(lang="en"))):
-    time.sleep(6)
-    print(f"\n===== {label}: {query.url() if hasattr(query, 'url') else ''}")
+def probe(url, dest, day, hour):
+    seen = {}
+
+    def spy(q):
+        f.URL = url
+        seen["html"] = real(q)
+        return seen["html"]
+    rf.fetch_flights_html = spy
+    q = rf.LegQuery("YYC", dest, day, earliest_dep_hour=hour, dest_tz=TZ[dest])
+    before = rf.STATUS_ANSWERS["error_status"]
     try:
-        html = fetch_flights_html(query)
+        items = rf._fetch_items(q)
+        legs = [x for it in items if (s := rf.slim(it)) and (x := rf.to_leg(s, "YYC", dest, q.origin_tz, q.dest_tz))]
+        out = f"{len(items)} items, {len(legs)} legs, error_status={rf.STATUS_ANSWERS['error_status'] - before}"
+        for x in sorted(legs, key=lambda x: x.price_cad_2pax)[:2]:
+            out += f"\n      ${x.price_cad_2pax} {x.flight_numbers} {x.dep:%m-%d %H:%M} -> {x.arr:%H:%M} stops={x.stops}"
     except Exception as e:  # noqa: BLE001
-        print(type(e).__name__, e)
-        continue
-    tree = LexborHTMLParser(html)
-    t = tree.css_first("title")
-    print(len(html), "chars; title:", t.text() if t else None)
-    print("AC/WS flight-like strings:", len(re.findall(r'\["(?:AC|WS|F8|PD)","\d+"', html)), "aria price labels:",
-          len(re.findall(r"Canadian dollars", html)))
-    for n in tree.css("script"):
-        c, s = n.attributes.get("class") or "", n.text()
-        if "ds:" not in c and "AF_initDataCallback" not in s:
-            continue
-        print(f"-- {c}: {len(s)} chars; head {s[:70]!r} tail {s[-70:]!r}")
-        if "data:" in s:
-            d = s.split("data:", 1)[1].rsplit(",", 1)[0]
-            try:
-                print(outline(json.loads(d))[:5000])
-            except ValueError as e:
-                print("not json:", e, d[:300])
+        out = f"{type(e).__name__}: {str(e)[:260]}"
+    t = LexborHTMLParser(seen.get("html", "")).css_first("title")
+    print(f"{url.rsplit('/', 1)[1]:8} {dest} title={t.text() if t else None!r}: {out}", flush=True)
+
+
+OLD, NEW = "https://www.google.com/travel/flights", "https://www.google.com/travel/flights/search"
+for dest, day, hour in CASES:
+    for url in (NEW, OLD) if dest == "YVR" else (NEW,):
+        probe(url, dest, day, hour)
+        time.sleep(6)
