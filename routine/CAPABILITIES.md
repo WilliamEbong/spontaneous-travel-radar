@@ -4,8 +4,8 @@ Routines are created through the `RemoteTrigger` API (environment `Default`). Si
 runs pass 3 (research of what is on, a Sonnet subagent for Airbnb, `python -m radar.main finalize`) on at most
 three candidates a day; the collector's pass 2 uses SerpApi (Google Hotels and vacation rentals) with a
 self-cap of 200 lookups a month (free tier 250). Web search and fetch inside the routine were not probed; the
-prompt tells it to finalize with no finds and say so in the note if they fail. Month one runs on
-`claude-opus-5-5` (D-28): `radar-daily` and the weekly digest. The hit routine is on Sonnet 5.5 (it
+prompt tells it to finalize with no finds and say so in the note if they fail. Since
+2026-12-23 `radar-daily` and the weekly digest run on `claude-opus-5-6` (D-28, D-90). The hit routine is on Sonnet 5.6 (it
 only runs after go-live). Each routine is limited to the Gmail connector. `radar-daily` and the
 GitHub probe carry a one-line prompt that reads their instructions from `routine/PROMPT-*.md` in the
 repo, so editing the file is enough (D-35).

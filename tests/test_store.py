@@ -40,3 +40,10 @@ def test_replacing_a_day_is_atomic(tmp_path, monkeypatch):
         store.write_day(day, [{"city": "vancouver", "price_pp": 140}, {"city": "chicago", "price_pp": 290}], root=tmp_path)
     monkeypatch.undo()
     assert read_history(90, root=tmp_path, today=day) == before and p.name == "2026-11-20.jsonl"
+
+
+def test_files_keep_unix_line_endings_on_windows(tmp_path):
+    """The PC and GitHub both write data/: CRLF from one of them would rewrite every line of every file in git."""
+    from radar.config import write_atomic
+    write_atomic(tmp_path / "a.json", "{\n}\n")
+    assert (tmp_path / "a.json").read_bytes() == b"{\n}\n"

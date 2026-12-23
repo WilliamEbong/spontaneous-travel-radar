@@ -111,8 +111,15 @@ Keys go in `.env` (see `.env.example`); `radar.main` reads it. In Actions they a
 
 ## Switching the collector host
 
-If Google starts blocking GitHub's IPs (Health shows "Blocked by Google" or coverage collapses),
-switch to the PC: follow the three steps at the top of `scripts/run-scan.ps1`.
+The scan runs on William's PC because Google refuses GitHub's servers (D-91). Set it up once, from the repo root:
+
+```
+powershell -ExecutionPolicy Bypass -File scripts\run-scan.ps1 -Install
+```
+
+It makes its own clone in `~\radar-scan` and registers the daily Windows task `SpontaneousTravelRadar` (02:00). The
+GitHub workflow stays as the fallback and skips itself when the PC has already scanned. To go back to GitHub only:
+`Unregister-ScheduledTask SpontaneousTravelRadar`.
 
 ## Defaulted questions for William (design section 11)
 
@@ -122,5 +129,5 @@ switch to the PC: follow the three steps at the top of `scripts/run-scan.ps1`.
 - [ ] 4. Minimum lead time? Default 3 days.
 - [ ] 5. Hotel floor? Default 4-star and up on Google's scale (no 3.5 exists), rating 4.3+/5, free cancellation requested.
 - [ ] 6. Neighbourhoods per city? Seeded in `config/cities.yaml`; edit freely.
-- [ ] 7. Scan from PC or GitHub? Decided by the day-one block test: GitHub Actions (not blocked).
+- [ ] 7. Scan from PC or GitHub? PC since 2026-12-23: Google refuses GitHub's servers (D-91).
 - [ ] 8. Which stat-holiday calendar does your employer observe? Default `alberta`; switch `calendar:` in `config/holidays.yaml` to `ontario` or `federal`.

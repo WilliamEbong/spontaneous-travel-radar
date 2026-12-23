@@ -44,7 +44,8 @@ gh run list --workflow scan.yml --limit 3     # did the scan run, how long, did 
 ```
 
 Did the last scan work, without the network: `data/latest.json` `scan_date` and `health` (`coverage_pct` near 100,
-`fetch_error_count`, `blocked` false, `host` github-actions); the day's note in `data/digests/` says the same in
+`fetch_error_count`, `blocked` false, `host` local, which is William's PC; `github-actions` is the fallback, D-91).
+`python scripts/watchdog.py --scan` checks the same and exits 1 when it did not; the day's note in `data/digests/` says the same in
 words. `host: offline` means a test run on recorded fares, never a real scan.
 
 ## Storage plan (what is kept, where, how big)

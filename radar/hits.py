@@ -130,7 +130,7 @@ def write_candidate(x: Scored, city: City, ref: Reference, p2: dict, weather: tu
     j = Path(root, "candidates", f"{cid}.json")
     write_json(j, cand)
     m = j.with_suffix(".md")
-    m.write_text(render_brief(cand), encoding="utf-8")
+    m.write_text(render_brief(cand), encoding="utf-8", newline="\n")
     return j, m
 
 
@@ -222,7 +222,7 @@ def finalize(cid: str, research_path, s: Scoring, interests: dict, *, root=ROOT)
     sub = ("dry-run" if s.mode == "dry-run" else "") if is_hit else "near-miss"
     j = Path(root, sub, f"{cid}.json")
     write_json(j, out)
-    j.with_suffix(".md").write_text(render_brief(out), encoding="utf-8")
+    j.with_suffix(".md").write_text(render_brief(out), encoding="utf-8", newline="\n")
     cand["status"] = "done"
     write_json(cpath, cand)
     return j

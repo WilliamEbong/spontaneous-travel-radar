@@ -65,6 +65,11 @@ class FetchError(Exception):
     """Blocked page, parse failure or exhausted budget. No flights is an empty list, not this."""
 
 
+class RefusedError(FetchError):
+    """Google sent its generic landing page instead of the search (most queries since 17 Dec). A retry got the
+    same page on 23 Dec, so fetch_leg does not retry it; BLOCK_STREAK in main.py then ends the scan."""
+
+
 class Budget:
     """Fetch attempts shared by one scan, retries included."""
 
@@ -170,12 +175,19 @@ def _inside_shape(payload: list) -> str:
                       for part in payload[:3])
 
 
+def _title(tree) -> str:
+    node = tree.css_first("title")
+    return " ".join(node.text().split()) if node is not None else ""
+
+
 def parse_items(html: str) -> list:
     """Raw itinerary items from a Google Flights page: best list + other list. A page flagged errorHasStatus reads
     as no flights (unchanged) but is counted, so scan health can tell Google's error status from a real empty day."""
     tree = LexborHTMLParser(html)
     script = tree.css_first(r"script.ds\:1")
     if script is None:
+        if _title(tree).startswith("Verifying"):   # clears on a retry on a good day, so it keeps its one retry
+            raise FetchError(f"Google asked for a bot check instead of answering ({len(html)} chars, title 'Verifying...')")
         raise FetchError(f"no data script in page (blocked, consent page or layout change): {_page_shape(tree, html)}")
     text = script.text()
     if "data:" not in text:   # a bare IndexError here told the 17-18 Dec scans nothing; name the shape instead
@@ -188,6 +200,8 @@ def parse_items(html: str) -> list:
     if not isinstance(payload, list) or len(payload) < 4:
         if not isinstance(payload, list):
             raise FetchError(f"payload layout changed: {type(payload).__name__}, expected 4 or more")
+        if _title(tree).startswith("Find Cheap Flights"):   # the title every such page carried on 23 Dec
+            raise RefusedError("Google refused the search: it sent its generic landing page, with no flights")
         # inside last: errors are cut at 200 chars, so the deeper detail is what gets trimmed
         raise FetchError(f"payload layout changed: {len(payload)} parts {_parts_shape(payload)}, expected 4 or more; "
                          f"inside [{_inside_shape(payload)}]")
@@ -349,6 +363,8 @@ def fetch_leg(q: LegQuery, budget: Budget, *, sleep_range=(3.0, 7.0), cache_dir=
             try:
                 items = [x for it in _fetch_items(q) if (x := slim(it)) is not None]
                 break
+            except RefusedError:
+                raise
             except Exception as e:  # noqa: BLE001 - any fetch/parse failure gets one retry
                 err = e
                 print(f"fetch {q.key()} attempt {attempt + 1}: {type(e).__name__}: {e}", file=sys.stderr)

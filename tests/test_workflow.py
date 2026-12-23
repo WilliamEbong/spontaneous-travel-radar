@@ -1,4 +1,5 @@
 """The scan workflow's "Already scanned today?" guard must use the Calgary date, the one the scan writes."""
+import json
 import re
 import sys
 import types
@@ -54,3 +55,38 @@ def test_the_daily_note_commit_names_only_paths_that_exist():
     delivery = (root / "routine" / "PROMPT-daily.md").read_text(encoding="utf-8").split("## Delivery", 1)[1]
     paths = re.search(r"`git add ([^`]+)`", delivery).group(1).split()
     assert [p for p in paths if not (root / p).exists()] == []
+
+
+def test_every_scan_run_ends_in_a_health_check():
+    """A blocked scan must turn its run red, after the data is committed and without stopping the deploy."""
+    jobs = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))["jobs"]
+    job = jobs["scan-health"]
+    assert job["needs"] == "scan" and "!cancelled()" in job["if"]
+    assert "github.event_name != 'push' || startsWith(github.event.head_commit.message, 'chore: data scan')" in job["if"]
+    assert '"chore: data scan' in (WORKFLOW.parents[2] / "scripts/run-scan.ps1").read_text(encoding="utf-8")
+    assert job["steps"][0]["with"]["ref"] == "main"
+    assert job["steps"][-1]["run"] == "python3 scripts/watchdog.py --scan"
+    assert jobs["deploy"]["needs"] == "scan"
+
+
+def test_a_scan_pushed_from_the_pc_deploys_the_page():
+    on = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))[True]
+    assert "data/latest.json" in on["push"]["paths"]
+
+
+def test_only_a_full_scan_stops_todays_scan(tmp_path, monkeypatch, capsys):
+    """A manual --cities scan of one city used to make every later start of the day skip."""
+    snippet = re.search(r'd=\$\(python -c "([^"]*)"\)', _guard_step()["run"]).group(1)
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / "data").mkdir()
+    for full, seen in ((True, "2026-12-23"), (False, "")):
+        (tmp_path / "data/latest.json").write_text(json.dumps({"scan_date": "2026-12-23", "health": {"full": full}}))
+        exec(snippet, {})
+        assert capsys.readouterr().out.strip() == seen
+
+
+def test_github_publishes_through_the_shared_publisher():
+    steps = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))["jobs"]["scan"]["steps"]
+    run = next(s for s in steps if s.get("name") == "Commit data")["run"]
+    assert "python -m radar.publish scan" in run and "git push" not in run and "rebase" not in run
+
