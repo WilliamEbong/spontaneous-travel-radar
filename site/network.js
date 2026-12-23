@@ -7,9 +7,13 @@ const RECHECK_MS = 15 * 1000;
 const openedAt = Date.now();
 const requestedPaths = new Set();
 let offline = false;
+let latestScanIsLive = false;
 let resumed = false;
+let resumedLate = false;
 let loadedPublication = null;
 let hasUnsavedWork = () => false;
+
+const publicationOf = (response) => response.headers.get("Last-Modified") ?? "";
 
 async function readPublished(path, format) {
   requestedPaths.add(path);
@@ -21,7 +25,10 @@ async function readPublished(path, format) {
     return null;
   }
   if (response.headers.has(SAVED_COPY)) offline = true;
-  if (path === LATEST_SCAN) loadedPublication = response.headers.get("Last-Modified");
+  if (path === LATEST_SCAN) {
+    latestScanIsLive = !response.headers.has(SAVED_COPY);
+    loadedPublication = publicationOf(response);
+  }
   if (!response.ok) return null;
   try { return await response[format](); } catch { return null; }
 }
@@ -42,7 +49,7 @@ if ("serviceWorker" in navigator) {
 async function currentPublication() {
   try {
     const response = await fetch(LATEST_SCAN, { cache: "no-store" });
-    return response.headers.has(SAVED_COPY) ? null : response.headers.get("Last-Modified");
+    return response.headers.has(SAVED_COPY) ? null : publicationOf(response);
   } catch { return null; }
 }
 
@@ -51,17 +58,19 @@ function mayReload() {
 }
 
 async function refreshOutdatedPage() {
-  if (!(resumed || offline) || !mayReload()) return;
+  if ((!resumed && latestScanIsLive) || !mayReload()) return;
   const published = await currentPublication();
   const unreachable = published === null;
-  const openedLongAgo = Date.now() - openedAt > REOPEN_AFTER_MS;
-  const outdated = unreachable ? openedLongAgo && !offline : openedLongAgo || offline || published !== loadedPublication;
+  const outdated = unreachable ? resumedLate && !offline : resumedLate || offline || published !== loadedPublication;
   if (!outdated) resumed = unreachable;
   else if (mayReload()) location.reload();
 }
 
 document.addEventListener("visibilitychange", () => {
-  if (document.visibilityState === "visible") resumed = true;
+  if (document.visibilityState === "visible") {
+    resumed = true;
+    resumedLate = Date.now() - openedAt > REOPEN_AFTER_MS;
+  }
   refreshOutdatedPage();
 });
 document.addEventListener("close", refreshOutdatedPage, true);
