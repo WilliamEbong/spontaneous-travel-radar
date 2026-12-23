@@ -608,3 +608,4 @@ async function openSettings() {
 
 wireDialog($("settings"), $("settings-btn"), $("settings-close"), openSettings);
 $("save-btn").addEventListener("click", save);
+hasUnsavedWork = () => S.saving || diff().n > 0;
