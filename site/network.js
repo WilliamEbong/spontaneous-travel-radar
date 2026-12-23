@@ -10,6 +10,7 @@ const SCAN_FILES = {
 const DATA_CACHE = "travel-radar-data";
 const SAVED_SCAN = "saved-scan.json";
 const SAVED_COPY = "X-Radar-Saved-Copy";
+const MAX_READS = 4;
 const REQUEST_LIMIT_MS = 20 * 1000;
 const RECHECK_MS = 10 * 60 * 1000;
 const RETRY_MS = 15 * 1000;
@@ -27,6 +28,7 @@ let checkTimer = 0;
 let reloadDue = false;
 let hasUnsavedWork = () => false;
 let onConnectionChange = () => {};
+const isUnconfirmed = () => showingSaved || connectionLost;
 
 const fetchPublished = (path) => fetch(path, { cache: "no-store", signal: AbortSignal.timeout(REQUEST_LIMIT_MS) });
 
@@ -36,13 +38,26 @@ async function fetchJSON(path) {
   return response.json();
 }
 
-async function fetchScan() {
+const isListOfRows = (value) => Array.isArray(value) && value.every((row) => row && typeof row === "object");
+
+async function readScanFiles() {
   const names = Object.keys(SCAN_FILES);
   const files = await Promise.all(names.map((name) => fetchJSON(SCAN_FILES[name])));
   const scan = Object.fromEntries(names.map((name, i) => [name, files[i]]));
-  const complete = !Number.isNaN(Date.parse(scan.latest?.scan_ts)) && scan.series && [scan.hits, scan.digests, scan.history].every(Array.isArray);
+  const complete = !Number.isNaN(Date.parse(scan.latest?.scan_ts)) && scan.series && [scan.hits, scan.digests, scan.history].every(isListOfRows);
   if (!complete) throw new Error("The published scan is incomplete.");
   return scan;
+}
+
+async function fetchScan(knownScan) {
+  let previousRead = knownScan;
+  for (let read = 0; read < MAX_READS; read += 1) {
+    const scan = await readScanFiles();
+    const thisRead = JSON.stringify(scan);
+    if (thisRead === previousRead) return scan;
+    previousRead = thisRead;
+  }
+  throw new Error("The scan was being published while it was read.");
 }
 
 async function saveScan(scan) {
@@ -53,13 +68,14 @@ async function savedScan() {
 }
 
 async function loadScan() {
+  const saved = await savedScan();
   let scan, nothingPublished = false;
   try {
-    scan = await fetchScan();
+    scan = await fetchScan(JSON.stringify(saved));
     saveScan(scan);
   } catch (error) {
     nothingPublished = error.status === 404 && error.message.startsWith(SCAN_FILES.latest);
-    scan = await savedScan();
+    scan = saved;
     showingSaved = Boolean(scan);
   }
   shownScan = scan && JSON.stringify(scan);
@@ -100,7 +116,7 @@ async function checkForNewerScan() {
   checking = true;
   let nextCheck = RECHECK_MS;
   try {
-    const scan = await fetchScan();
+    const scan = await fetchScan(shownScan);
     failedChecks = 0;
     if (reloadDue || showingSaved || JSON.stringify(scan) !== shownScan) {
       await saveScan(scan);

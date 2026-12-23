@@ -45,10 +45,11 @@ async function shellFirst(request, url) {
 async function networkFirst(event, url) {
   const cache = await caches.open(DATA);
   const response = await fetch(event.request).catch(() => null);
-  if (response?.ok) event.waitUntil(cache.put(url, response.clone()).catch(() => {}));
-  if (response && response.status < 500) return response;
+  const isErrorPage = response?.headers.get("Content-Type")?.includes("text/html");
+  if (response?.ok && !isErrorPage) event.waitUntil(cache.put(url, response.clone()).catch(() => {}));
+  if (response && response.status < 500 && !isErrorPage) return response;
   const saved = await cache.match(url);
-  if (!saved) return response || Response.error();
+  if (!saved) return Response.error();
   const headers = new Headers(saved.headers);
   headers.set("X-Radar-Saved-Copy", "1");
   return new Response(saved.body, { headers });

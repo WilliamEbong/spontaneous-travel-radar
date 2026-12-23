@@ -340,6 +340,7 @@ function frameLead(kicker, city, figure, href) {
   a.href = href;
   a.hidden = false;
 }
+let showQuietVerdict = () => {};
 function renderVerdict(latest, index, stale) {
   const box = $("verdict-body"), h1 = $("verdict-h"), lead = $("lead");
   const today = todayISO();
@@ -359,10 +360,13 @@ function renderVerdict(latest, index, stale) {
       reveal(cards);
     }
   } else {
-    h1.textContent = showingSaved ? "Nothing worth booking in the saved scan." : "Nothing worth booking today.";
     const best = (latest.best_by_city || [])[0];
-    if (best) frameLead(showingSaved ? "Best deal in the saved scan" : "Best deal today", best.city_name, `${tripLabel(best)} · ${money(best.total_cad)} for two` + (best.share != null ? ` · ${pct(best.share)} of typical` : ""), `#city-${best.city}`);
-    else $("frame-lead").hidden = true;
+    showQuietVerdict = () => {
+      h1.textContent = isUnconfirmed() ? "Nothing worth booking in the saved scan." : "Nothing worth booking today.";
+      if (best) frameLead(isUnconfirmed() ? "Best deal in the saved scan" : "Best deal today", best.city_name, `${tripLabel(best)} · ${money(best.total_cad)} for two` + (best.share != null ? ` · ${pct(best.share)} of typical` : ""), `#city-${best.city}`);
+      else $("frame-lead").hidden = true;
+    };
+    showQuietVerdict();
     lead.textContent = (best ? "" : "No trip fitted a window in the last scan. ") + `A hit needs a final ${hitLine(latest)}. Most days nothing comes close, and that is the radar working.` + note;
   }
   if (showingSaved) {
@@ -576,7 +580,7 @@ function renderHealth(latest, stale) {
   const h = latest.health || {};
   const names = Object.fromEntries((latest.cities || []).map((c) => [c.key, c.name]));
   const items = [
-    ...(showingSaved ? [["Connection", "none, showing the saved scan", "bad"]] : []),
+    ...(isUnconfirmed() ? [["Connection", "none, showing the saved scan", "bad"]] : []),
     ["Last scan", latest.scan_ts ? when(latest.scan_ts) : "–", stale ? "bad" : "ok"],
     ["Mode", latest.mode === "dry-run" ? "learning run (no email)" : latest.mode],
     ["Coverage", `${h.coverage_pct ?? "–"}% of ${h.queries_planned ?? "–"} queries`, (h.coverage_pct ?? 100) < 80 ? "bad" : "ok"],
@@ -604,9 +608,9 @@ function renderHealth(latest, stale) {
     el("p", { class: "sheet-foot" }, "Every trip this scan logged, with the evidence behind each number: ",
       el("a", { href: "table.html", text: "Scoring table" }), " · ", el("a", { href: "data/history/latest.csv", download: "", text: "download CSV" })),
     el("p", { class: "sheet-foot", text: "Healthy means coverage above 80%, no fetch errors, not blocked, and a scan in the last 30 hours." }));
-  const state = showingSaved ? "warn" : h.blocked || stale ? "bad" : (h.coverage_pct ?? 100) < 80 || h.fetch_error_count ? "warn" : "ok";
+  const state = isUnconfirmed() ? "warn" : h.blocked || stale ? "bad" : (h.coverage_pct ?? 100) < 80 || h.fetch_error_count ? "warn" : "ok";
   $("health-dot").className = "dot " + state;
-  const label = "Scan health: " + (showingSaved ? "no connection, showing the saved scan" : { ok: "healthy", warn: "warning", bad: "problem" }[state]);
+  const label = "Scan health: " + (isUnconfirmed() ? "no connection, showing the saved scan" : { ok: "healthy", warn: "warning", bad: "problem" }[state]);
   $("health-btn").setAttribute("aria-label", label);
   $("health-btn").title = label;
 }
@@ -684,7 +688,7 @@ async function main() {
   };
   const stale = hoursStale();
   const showScanAge = () => {
-    const chip = $("scan-age"), saved = showingSaved || connectionLost;
+    const chip = $("scan-age"), saved = isUnconfirmed();
     if (saved) chip.replaceChildren("Saved", el("span", { class: "chip-long", text: " scan of" }), ` ${fmtTZ(latest.scan_ts, { day: "numeric", month: "short" })}`);
     else chip.replaceChildren(el("span", { class: "chip-long", text: "Scanned " }), ago(latest.scan_ts));   // "Scanned" hides on narrow phones
     chip.title = when(latest.scan_ts) + " Calgary time";
@@ -692,7 +696,7 @@ async function main() {
     if (!stale && hoursStale()) reloadWhenFree();
   };
   showScanAge();
-  onConnectionChange = showScanAge;
+  onConnectionChange = () => { showScanAge(); showQuietVerdict(); renderHealth(latest, stale); };
   setInterval(showScanAge, 60 * 1000);
 
   const rows = hits.filter((r) => r.pass != null);   // v2 index rows only

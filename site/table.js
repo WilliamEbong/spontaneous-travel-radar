@@ -94,16 +94,22 @@ function render() {
   $("count").textContent = q ? `${shown.length} of ${rows.length} trips` : `${rows.length} trips`;
 }
 
+let retryTimer = 0;
 async function load(day, path) {
+  const tbl = $("tbl");
+  clearTimeout(retryTimer);
+  rows = [];
+  tbl.tBodies[0].replaceChildren();
+  $("dl").hidden = true;
+  $("count").textContent = "Loading…";
+  $("hint").textContent = `Loading the table for ${dayOf(day)}.`;
   const { text, saved } = await readText(path);
   if ($("day").value !== day) return;
-  const tbl = $("tbl");
-  $("dl").hidden = text == null;
   if (text == null) {
-    rows = [];
+    retryTimer = setTimeout(() => load(day, path), RETRY_MS);
     tbl.tBodies[0].replaceChildren(el("tr", {}, el("td", { colspan: COLUMNS.length, class: "empty-cell", text: "This day's table could not be loaded." })));
     $("count").textContent = "";
-    $("hint").textContent = `The table for ${dayOf(day)} could not be loaded, and no copy of it is saved on this device. Try again with a connection, or pick another day.`;
+    $("hint").textContent = `The table for ${dayOf(day)} could not be loaded, and no copy of it is saved on this device. The page keeps trying while this day is selected.`;
     return;
   }
   rows = parseCSV(text.replace(/^﻿/, ""));
@@ -111,6 +117,7 @@ async function load(day, path) {
     r._text = [...Object.values(r), PATTERN[r.window_id.split("_")[1]], CLASS[r.trip_class]].join(" ").toLowerCase();
   }
   tbl.tHead.replaceChildren(el("tr", {}, ...COLUMNS.map(([h, , cls]) => el("th", { scope: "col", class: cls, text: h }))));
+  $("dl").hidden = false;
   $("dl").href = path;
   $("dl").download = `travel-radar-${day}.csv`;
   $("hint").textContent = (showingSaved || saved ? "The latest scan could not be reached. This is the copy saved on this device. " : "") + `Every trip the scan of ${dayOf(day)} logged, one row each: the evidence behind each number, the points it earned per criterion, and the score they add up to. Scroll sideways for the full row; the city stays put. Rows from before the numbers were kept show the score and the price points only.`;
