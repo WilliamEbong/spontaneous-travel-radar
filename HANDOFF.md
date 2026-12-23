@@ -71,7 +71,7 @@ where Perpetua, Franklin Gothic and Consolas are not installed (William's phone)
 
 - **02:00 daily, on William's PC** (D-91): the scan. The Windows task `SpontaneousTravelRadar` runs
   `scripts/run-scan.ps1` in its own clone, `C:\Users\Owner\radar-scan`, and pushes `data/` and `hits/`; the push
-  redeploys the page. About @@DUR@@ minutes. Log: `C:\Users\Owner\radar-scan.log`. A missed start runs when the PC is
+  redeploys the page. About 75 minutes. Log: `C:\Users\Owner\radar-scan.log`. A missed start runs when the PC is
   next on. Set up or repair it with `powershell -ExecutionPolicy Bypass -File scripts\run-scan.ps1 -Install`.
 - **04:17 daily, the fallback**: the same scan on GitHub (`.github/workflows/scan.yml`), which skips itself when the PC
   has already scanned. Google has refused GitHub's servers since 17 Dec, so expect a blocked scan there. Every run
@@ -201,7 +201,7 @@ tap. `table.html`: any day's scoring table, sort, filter, download.
 ## How to verify
 
 ```
-.venv\Scripts\python -m pytest -q                                   # 129 on main, 157 on the branch; no network
+.venv\Scripts\python -m pytest -q                                   # 208 tests; no network
 python scripts\backtest.py                                          # the hindsight score now, offline
 python scripts\tune_loop.py --surface                               # what the loop may change
 gh run list -R WilliamEbong/spontaneous-travel-radar --limit 3       # scan ran? how long? failed?

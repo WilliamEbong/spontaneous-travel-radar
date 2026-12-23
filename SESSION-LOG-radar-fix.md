@@ -14,3 +14,12 @@
   existing "last scan is N hours old" notice does the telling.
 - Decision: the health check is a job of its own. An existing test pins the `watchdog` job to run alone on scheduled runs.
 - No scheduled task was created. Only the settings objects were built, to check them.
+- Full live scan from the home connection, in an isolated copy with no SerpApi key: 570/578 (98.6%), 8 bot-check pages, 0 error pages, 4,476 s.
+- `run-scan.ps1` run from start to finish on those fares against a throwaway origin, with a rival scan pushed in the middle: 578/578,
+  0 errors, the PC's board published whole, the rival's other files kept. A second run the same day skipped itself.
+- Codex, medium effort, two passes, 12 findings. Eight fixed: overlap between the two hosts (both sides), no health check on the
+  PC's push, the custom clone path, lost unpushed scans (three findings), and a board blanked by a scan of error pages only.
+- Four left as they are: the board of 23 Dec is already empty and the first PC scan replaces it; the old Haiku 5.5 probe record is
+  history; a green check is right once a healthy scan has replaced a blocked one; a dropped scan can lose at most 6 lodging
+  lookups from the count, against a margin of 50 under the free quota.
+- Found in testing: Python on Windows wrote CRLF, so each push would have rewritten every data file. Fixed, with a test.
