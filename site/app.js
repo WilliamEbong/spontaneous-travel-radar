@@ -36,19 +36,6 @@ const icon = (name, cls = "ic") => {
   return s;
 };
 
-async function getJSON(path) {
-  try {
-    const r = await fetch(path, { cache: "no-store" });
-    return r.ok ? await r.json() : null;
-  } catch { return null; }
-}
-async function getText(path) {
-  try {
-    const r = await fetch(path, { cache: "no-store" });
-    return r.ok ? await r.text() : null;
-  } catch { return null; }
-}
-
 // ---- formatting ----
 const money = (n) => (n == null ? "–" : "$" + Math.round(n).toLocaleString("en-CA"));
 const fmtTZ = (iso, opts) => new Intl.DateTimeFormat("en-GB", { timeZone: TZ, ...opts }).format(new Date(iso));
@@ -372,13 +359,16 @@ function renderVerdict(latest, index, stale) {
       reveal(cards);
     }
   } else {
-    h1.textContent = "Nothing worth booking today.";
+    h1.textContent = offline ? "Nothing worth booking in the saved scan." : "Nothing worth booking today.";
     const best = (latest.best_by_city || [])[0];
-    if (best) frameLead("Best deal today", best.city_name, `${tripLabel(best)} · ${money(best.total_cad)} for two` + (best.share != null ? ` · ${pct(best.share)} of typical` : ""), `#city-${best.city}`);
+    if (best) frameLead(offline ? "Best deal in the saved scan" : "Best deal today", best.city_name, `${tripLabel(best)} · ${money(best.total_cad)} for two` + (best.share != null ? ` · ${pct(best.share)} of typical` : ""), `#city-${best.city}`);
     else $("frame-lead").hidden = true;
     lead.textContent = (best ? "" : "No trip fitted a window in the last scan. ") + `A hit needs a final ${hitLine(latest)}. Most days nothing comes close, and that is the radar working.` + note;
   }
-  if (stale) {
+  if (offline) {
+    box.append(el("div", { class: "notice" }, icon("i-warn"),
+      el("p", { text: `You are offline. This is the copy saved on this device, from the scan of ${when(latest.scan_ts)} Calgary time. Fares may have changed since.` })));
+  } else if (stale) {
     box.append(el("div", { class: "notice" }, icon("i-warn"),
       el("p", { text: `The last scan is ${Math.round(stale)} hours old, so these fares may be out of date. The daily run may have failed; the health panel has the details.` })));
   }
@@ -586,6 +576,7 @@ function renderHealth(latest, stale) {
   const h = latest.health || {};
   const names = Object.fromEntries((latest.cities || []).map((c) => [c.key, c.name]));
   const items = [
+    ...(offline ? [["Connection", "offline, showing the saved scan", "bad"]] : []),
     ["Last scan", latest.scan_ts ? when(latest.scan_ts) : "–", stale ? "bad" : "ok"],
     ["Mode", latest.mode === "dry-run" ? "learning run (no email)" : latest.mode],
     ["Coverage", `${h.coverage_pct ?? "–"}% of ${h.queries_planned ?? "–"} queries`, (h.coverage_pct ?? 100) < 80 ? "bad" : "ok"],
@@ -613,9 +604,9 @@ function renderHealth(latest, stale) {
     el("p", { class: "sheet-foot" }, "Every trip this scan logged, with the evidence behind each number: ",
       el("a", { href: "table.html", text: "Scoring table" }), " · ", el("a", { href: "data/history/latest.csv", download: "", text: "download CSV" })),
     el("p", { class: "sheet-foot", text: "Healthy means coverage above 80%, no fetch errors, not blocked, and a scan in the last 30 hours." }));
-  const state = h.blocked || stale ? "bad" : (h.coverage_pct ?? 100) < 80 || h.fetch_error_count ? "warn" : "ok";
+  const state = offline ? "warn" : h.blocked || stale ? "bad" : (h.coverage_pct ?? 100) < 80 || h.fetch_error_count ? "warn" : "ok";
   $("health-dot").className = "dot " + state;
-  const label = "Scan health: " + { ok: "healthy", warn: "warning", bad: "problem" }[state];
+  const label = "Scan health: " + (offline ? "offline, showing the saved scan" : { ok: "healthy", warn: "warning", bad: "problem" }[state]);
   $("health-btn").setAttribute("aria-label", label);
   $("health-btn").title = label;
 }
@@ -671,6 +662,14 @@ async function main() {
   const [latest, series, index, digests] = await Promise.all([
     getJSON("data/latest.json"), getJSON("data/series.json"), getJSON("hits/index.json"), getJSON("data/digests/index.json"),
   ]);
+  if (!latest && offline) {
+    $("scan-age").textContent = "Offline";
+    $("verdict-h").textContent = "You are offline.";
+    $("lead").textContent = "No scan is saved on this device yet. Connect once and the radar keeps the latest scan for offline reading.";
+    for (const id of ["cities-sec", "notes-sec"]) $(id).hidden = true;
+    $("health-body").replaceChildren(el("p", { class: "sheet-foot", text: "Scan health needs a connection the first time." }));
+    return;
+  }
   if (!latest) {
     $("scan-age").textContent = "No scan yet";
     $("verdict-h").textContent = "No scan published yet.";
@@ -683,9 +682,10 @@ async function main() {
   const ageH = (Date.now() - new Date(latest.scan_ts)) / 3.6e6;
   const stale = ageH > STALE_HOURS ? ageH : 0;
   const chip = $("scan-age");
-  chip.replaceChildren(el("span", { class: "chip-long", text: "Scanned " }), ago(latest.scan_ts));   // "Scanned" hides on narrow phones
+  if (offline) chip.replaceChildren("Offline, ", el("span", { class: "chip-long", text: "scan of " }), fmtTZ(latest.scan_ts, { day: "numeric", month: "short" }));
+  else chip.replaceChildren(el("span", { class: "chip-long", text: "Scanned " }), ago(latest.scan_ts));   // "Scanned" hides on narrow phones
   chip.title = when(latest.scan_ts) + " Calgary time";
-  chip.classList.toggle("warn", Boolean(stale));
+  chip.classList.toggle("warn", offline || Boolean(stale));
 
   const rows = (index || []).filter((r) => r.pass != null);   // v2 index rows only
   renderVerdict(latest, rows, stale);

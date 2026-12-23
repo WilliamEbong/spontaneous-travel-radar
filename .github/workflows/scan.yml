@@ -74,6 +74,8 @@ jobs:
           git push
       - name: Drop the fetch cache from the site
         run: rm -rf data/cache
+      - name: Stamp the app cache with the page files' version
+        run: sed -i "s/travel-radar-shell-dev/travel-radar-shell-$(git ls-files -s index.html table.html sw.js site | sha256sum | cut -c1-12)/" sw.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .

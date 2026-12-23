@@ -19,6 +19,25 @@ alerts) and tunes its own price judgment every night (D-82). See `docs/LEARNING-
 - Config: `config/` (cities, route ladders in `references.yaml`, stat holidays, days off, scoring weights
   and thresholds, the interests profile for pass 3, airline surcharges). Everything the Settings panel on the dashboard changes lives here too, as plain YAML.
 
+## Install as an app
+
+Open https://williamebong.github.io/spontaneous-travel-radar/ on the phone.
+
+- iPhone: in Safari, tap Share (it may sit behind the ••• button), then Add to Home Screen. Leave
+  "Open as Web App" on if it is offered, and tap Add.
+- Android: in Chrome, tap the ⋮ menu, then Add to Home screen or Install app, and confirm.
+
+The Radar icon opens the dashboard full screen, without the browser bar. With a connection it always
+loads the published scan. Without one it shows the last scan saved on the phone, says "Offline" with
+that scan's date at the top, and refreshes when the connection returns. A change to the page itself
+appears the second time you open the app after it is published.
+
+The settings token is stored per browser. On an iPhone the app has its own storage, so paste the
+token into the app's Settings once, even if Safari already has it.
+
+`sw.js` holds the offline copy. A file the pages load has to be listed there, or it will be missing
+offline. The Pages deploy gives the copy a new version whenever a page file changes.
+
 ## Settings from the dashboard
 
 The gear button on the dashboard opens Settings: which cities the scan covers and in what order,

@@ -14,18 +14,6 @@ function el(tag, props = {}, ...kids) {
   for (const k of kids) if (k != null) n.append(k);
   return n;
 }
-async function getJSON(path) {
-  try {
-    const r = await fetch(path, { cache: "no-store" });
-    return r.ok ? await r.json() : null;
-  } catch { return null; }
-}
-async function getText(path) {
-  try {
-    const r = await fetch(path, { cache: "no-store" });
-    return r.ok ? await r.text() : null;
-  } catch { return null; }
-}
 
 const PATTERN = { "fri-off": "Fri off", "mon-off": "Mon off", "stat-thu-4d": "Thu stat, 4 days", "stat-tue-4d": "Tue stat, 4 days", weekend: "Fri to Sun" };
 const CLASS = { weekend: "No day off needed", dayoff: "Needs a day off" };
@@ -111,7 +99,7 @@ async function load(day, path) {
   const tbl = $("tbl");
   if (text == null) {
     rows = [];
-    tbl.tBodies[0].replaceChildren(el("tr", {}, el("td", { colspan: COLUMNS.length, class: "empty-cell", text: "This day's table could not be loaded." })));
+    tbl.tBodies[0].replaceChildren(el("tr", {}, el("td", { colspan: COLUMNS.length, class: "empty-cell", text: offline ? "Offline, and this day is not saved." : "This day's table could not be loaded." })));
     $("count").textContent = "";
     return;
   }
@@ -122,7 +110,7 @@ async function load(day, path) {
   tbl.tHead.replaceChildren(el("tr", {}, ...COLUMNS.map(([h, , cls]) => el("th", { scope: "col", class: cls, text: h }))));
   $("dl").href = path;
   $("dl").download = `travel-radar-${day}.csv`;
-  $("hint").textContent = `Every trip the scan of ${dayOf(day)} logged, one row each: the evidence behind each number, the points it earned per criterion, and the score they add up to. Scroll sideways for the full row; the city stays put. Rows from before the numbers were kept show the score and the price points only.`;
+  $("hint").textContent = (offline ? "You are offline. This is the copy saved on this device. " : "") + `Every trip the scan of ${dayOf(day)} logged, one row each: the evidence behind each number, the points it earned per criterion, and the score they add up to. Scroll sideways for the full row; the city stays put. Rows from before the numbers were kept show the score and the price points only.`;
   render();
 }
 
@@ -131,6 +119,14 @@ async function main() {
   const bd = ((latest && latest.windows) || []).find((w) => w.breakdown);
   if (bd) MAX = Object.fromEntries(bd.breakdown.filter((b) => b.max).map((b) => [b.key, b.max]));
   const sel = $("day");
+  if (!index && offline) {
+    sel.replaceChildren(el("option", { text: "Offline" }));
+    sel.disabled = true;
+    $("hint").textContent = "You are offline and no scoring table is saved on this device yet. Open this page once with a connection to keep a copy.";
+    $("wrap").hidden = true;
+    $("dl").remove();
+    return;
+  }
   if (!index || !index.length) {
     sel.replaceChildren(el("option", { text: "No scan yet" }));
     sel.disabled = true;
