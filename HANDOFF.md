@@ -1,6 +1,6 @@
-# Handoff: Spontaneous Travel Radar (state as of 2026-11-12, after the self-tuning loop was merged to `main`, D-82)
+# Handoff: Spontaneous Travel Radar (state as of 2026-12-23, after the scan moved to William's PC, D-91)
 
-Read this first in a fresh session. Then `docs/notes/decisions.md` (D-01 to D-83, one entry per
+Read this first in a fresh session. Then `docs/notes/decisions.md` (D-01 to D-91, one entry per
 judgment call), `docs/ASK.md` (how to answer William's questions from the data), and `SESSION-LOG.md`
 (what happened, in order). `BUILD-PLAN-v2.md` and `docs/research/2026-11-09-fare-references.md` are the
 design record for v2; `BUILD-PLAN.md` and the design doc in `docs/superpowers/specs/` are v1 background.
@@ -8,7 +8,7 @@ design record for v2; `BUILD-PLAN.md` and the design doc in `docs/superpowers/sp
 ## What it is
 
 A $0-to-run deal radar for spontaneous weekend trips from Calgary (YYC) for two adults. A Python
-collector on GitHub Actions scans Google Flights daily, scores every trip, checks real lodging for
+collector on William's PC (GitHub Actions is the fallback, D-91) scans Google Flights daily, scores every trip, checks real lodging for
 candidates, and publishes JSON to this public repo; GitHub Pages serves a static dashboard William
 checks on his phone; a Claude routine runs once a day to research candidates, write a note, run the
 nightly self-tuning step and propose at most one other change. William wants alerts only for deals so
@@ -69,7 +69,13 @@ where Perpetua, Franklin Gothic and Consolas are not installed (William's phone)
 
 ## What runs, and when (Calgary time; the repo and logs use UTC)
 
-- **04:17 daily**: the scan (`.github/workflows/scan.yml`). The routine `radar-scan-kick`
+- **02:00 daily, on William's PC** (D-91): the scan. The Windows task `SpontaneousTravelRadar` runs
+  `scripts/run-scan.ps1` in its own clone, `C:\Users\Owner\radar-scan`, and pushes `data/` and `hits/`; the push
+  redeploys the page. About @@DUR@@ minutes. Log: `C:\Users\Owner\radar-scan.log`. A missed start runs when the PC is
+  next on. Set up or repair it with `powershell -ExecutionPolicy Bypass -File scripts\run-scan.ps1 -Install`.
+- **04:17 daily, the fallback**: the same scan on GitHub (`.github/workflows/scan.yml`), which skips itself when the PC
+  has already scanned. Google has refused GitHub's servers since 17 Dec, so expect a blocked scan there. Every run
+  ends in the job `scan-health`, red when today's scan is missing, blocked or under 80%. The routine `radar-scan-kick`
   (`trig_01UQCVfkznWADLkwMBqe77hs`, Haiku 5.5, cron 10:17 UTC) pushes `data/scan-request.txt`, and
   `.github/workflows/scan-kick.yml` dispatches the scan on that push (D-83). The cron slots from 10:17 to
   16:17 UTC stay as a backup (D-79); a second start on the same day skips itself (D-74); manual
