@@ -2,6 +2,8 @@ import json
 import shutil
 from pathlib import Path
 
+import pytest
+
 import radar.config
 from radar import main as radar_main
 from radar.flights import FetchError
@@ -297,18 +299,22 @@ def test_error_status_pages_do_not_count_as_coverage(tmp_path, monkeypatch):
     assert health["queries_answered"] == health["queries_planned"] and 49 <= health["coverage_pct"] <= 50
 
 
-def test_a_blocked_scan_keeps_the_last_real_board(tmp_path, monkeypatch):
+@pytest.mark.parametrize("answer", ["refused", "error page"])
+def test_a_blocked_scan_keeps_the_last_real_board(tmp_path, monkeypatch, answer):
     """The page must age the last fares (its "last scan is N hours old" notice), not show an empty day as "nothing worth booking"."""
     setup(tmp_path, monkeypatch)
     assert radar_main.main(ARGS) == 0
     before = json.loads((tmp_path / "data/latest.json").read_text())
 
     def refuse(q, budget, **kw):
-        raise FetchError("Google refused the search")
+        if answer == "refused":
+            raise FetchError("Google refused the search")
+        radar_main.STATUS_ANSWERS["error_status"] += 1
+        return []
     monkeypatch.setattr(radar_main, "fetch_leg", refuse)
     monkeypatch.setattr(radar_main, "OFFLINE_DIR", "no-cache-here")
     assert radar_main.main([*ARGS[:3], "2026-10-09", *ARGS[4:]]) == 0
     after = json.loads((tmp_path / "data/latest.json").read_text())
     assert before["windows"] and after["windows"] == before["windows"] and after["scan_ts"] == before["scan_ts"]
-    assert after["scan_date"] == "2026-10-09" and after["health"]["blocked"] and after["candidates"] == []
+    assert after["scan_date"] == "2026-10-09" and after["health"]["coverage_pct"] == 0 and after["candidates"] == []
     assert (tmp_path / "data/history/2026-10-09.jsonl").read_text() == ""

@@ -54,7 +54,9 @@ Start-Transcript "$Clone.log" | Out-Null
 try {
     $python = "$Clone\.venv\Scripts\python.exe"
     Invoke-Checked git reset --hard
+    Invoke-Checked git fetch origin main
     if (-not (Sync-Main -X theirs)) { Invoke-Checked git reset --hard origin/main }
+    Invoke-Checked git push origin HEAD:main
     Invoke-Checked uv pip install --quiet --python $python -e .
     & $python scripts\watchdog.py --scan
     if ($LASTEXITCODE -eq 0) { return }

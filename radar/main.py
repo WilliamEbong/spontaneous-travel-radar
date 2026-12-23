@@ -200,7 +200,7 @@ def scan(args) -> int:
                for k, v in s.trip_classes.items()}
     classes["dayoff"]["min_weeks"] = s.dayoff_min_weeks
     classes["dayoff"]["max_weeks"] = s.dayoff_min_weeks + s.trip_classes["dayoff"]["span_weeks"]   # the page's "N to M weeks out"
-    if blocked and Path("data/latest.json").exists():
+    if (blocked or not winners) and Path("data/latest.json").exists():
         keep_board(health, scan_date=today, candidates=cand_ids)
     else:
         write_latest(winners, cities, refs, health, scan_date=today, scan_ts=scan_ts, mode=s.mode,
