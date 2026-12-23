@@ -81,8 +81,8 @@ None: go to B. (A candidate you miss is not lost: the next scan makes a fresh on
 History files are about 150 KB each: compute stats with short Python snippets, do not read them whole.
 If `data/latest.json` `scan_date` is not <date>, today's scan is missing or late: say so in the note.
 Look for:
-- health: fetch errors, `blocked`, coverage below 80% or down 10+ points from the day before. A blocked scan keeps
-  the previous board, so its fares date from `scan_ts`, not `scan_date`: open the note with "No fresh fares since
+- health: fetch errors, `blocked`, coverage below 80% or down 10+ points from the day before. A blocked scan, or one
+  under 80%, keeps the previous board, so its fares date from `scan_ts`, not `scan_date`: open the note with "No fresh fares since
   <scan_ts date>" and never call it a quiet day. The scan runs on William's PC (`health.host` `local`, D-91);
   `github-actions` means the PC did not scan, so say that too;
 - cities with no non-stop all week: is the route really absent, or are the airports in

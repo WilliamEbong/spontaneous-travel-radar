@@ -23,3 +23,17 @@
   history; a green check is right once a healthy scan has replaced a blocked one; a dropped scan can lose at most 6 lodging
   lookups from the count, against a margin of 50 under the free quota.
 - Found in testing: Python on Windows wrote CRLF, so each push would have rewritten every data file. Fixed, with a test.
+
+## Second round: the orchestrator's nine findings
+
+- All nine confirmed in the code. Tests written first and seen to fail.
+- Decision: one publisher, `radar/publish.py`, replaces the rebase logic in both `run-scan.ps1` and `scan.yml` (findings 2, 3, 5
+  and the retries in 6). A line-by-line rebase cannot tell which scan is better. Undo: revert the commit.
+- Decision: an unhealthy scan no longer replaces the board even when it found some trips. Its rows still go into that day's history,
+  unless the day already has a better scan.
+- Decision: the task keeps its signed-in logon type. No password is stored.
+- The old script, run on a throwaway checkout, destroyed unsaved work. The new one refuses the folder and the work is still there.
+- `-Install` rehearsed with the throwaway task `RadarRehearsalThrowaway`: task result 0, 578 of 578, a blocked GitHub scan published
+  midway was replaced, the 04:17 request file was kept, the task was deleted. The run asked Google for the 8 missing searches.
+- Not proven: Task Scheduler's restart after a non-zero exit. Windows denied access to the small test script, and that was
+  left alone.
