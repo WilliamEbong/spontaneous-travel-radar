@@ -44,17 +44,14 @@ async function shellFirst(request, url) {
 
 async function networkFirst(event, url) {
   const cache = await caches.open(DATA);
-  try {
-    const response = await fetch(event.request);
-    if (response.ok) event.waitUntil(cache.put(url, response.clone()).catch(() => {}));
-    return response;
-  } catch (error) {
-    const saved = await cache.match(url);
-    if (!saved) throw error;
-    const headers = new Headers(saved.headers);
-    headers.set("X-Radar-Saved-Copy", "1");
-    return new Response(saved.body, { headers });
-  }
+  const response = await fetch(event.request).catch(() => null);
+  if (response?.ok) event.waitUntil(cache.put(url, response.clone()).catch(() => {}));
+  if (response && response.status < 500) return response;
+  const saved = await cache.match(url);
+  if (!saved) return response || Response.error();
+  const headers = new Headers(saved.headers);
+  headers.set("X-Radar-Saved-Copy", "1");
+  return new Response(saved.body, { headers });
 }
 
 self.addEventListener("install", (event) => event.waitUntil(installShell()));
@@ -64,5 +61,5 @@ self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET" || origin !== location.origin) return;
   const url = origin + pathname;
   if (SHELL_URLS.includes(url)) event.respondWith(shellFirst(event.request, url));
-  else if (DATA_ROOTS.some((root) => url.startsWith(root))) event.respondWith(networkFirst(event, url));
+  else if (!pathname.endsWith(".json") && DATA_ROOTS.some((root) => url.startsWith(root))) event.respondWith(networkFirst(event, url));
 });

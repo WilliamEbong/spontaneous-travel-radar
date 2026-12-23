@@ -95,12 +95,15 @@ function render() {
 }
 
 async function load(day, path) {
-  const text = await getText(path);
+  const { text, saved } = await readText(path);
+  if ($("day").value !== day) return;
   const tbl = $("tbl");
+  $("dl").hidden = text == null;
   if (text == null) {
     rows = [];
-    tbl.tBodies[0].replaceChildren(el("tr", {}, el("td", { colspan: COLUMNS.length, class: "empty-cell", text: offline ? "Offline, and this day is not saved." : "This day's table could not be loaded." })));
+    tbl.tBodies[0].replaceChildren(el("tr", {}, el("td", { colspan: COLUMNS.length, class: "empty-cell", text: "This day's table could not be loaded." })));
     $("count").textContent = "";
+    $("hint").textContent = `The table for ${dayOf(day)} could not be loaded, and no copy of it is saved on this device. Try again with a connection, or pick another day.`;
     return;
   }
   rows = parseCSV(text.replace(/^﻿/, ""));
@@ -110,21 +113,22 @@ async function load(day, path) {
   tbl.tHead.replaceChildren(el("tr", {}, ...COLUMNS.map(([h, , cls]) => el("th", { scope: "col", class: cls, text: h }))));
   $("dl").href = path;
   $("dl").download = `travel-radar-${day}.csv`;
-  $("hint").textContent = (offline ? "You are offline. This is the copy saved on this device. " : "") + `Every trip the scan of ${dayOf(day)} logged, one row each: the evidence behind each number, the points it earned per criterion, and the score they add up to. Scroll sideways for the full row; the city stays put. Rows from before the numbers were kept show the score and the price points only.`;
+  $("hint").textContent = (showingSaved || saved ? "The latest scan could not be reached. This is the copy saved on this device. " : "") + `Every trip the scan of ${dayOf(day)} logged, one row each: the evidence behind each number, the points it earned per criterion, and the score they add up to. Scroll sideways for the full row; the city stays put. Rows from before the numbers were kept show the score and the price points only.`;
   render();
 }
 
 async function main() {
-  const [index, latest] = await Promise.all([getJSON("data/history/index.json"), getJSON("data/latest.json")]);
+  const { scan, nothingPublished } = await loadScan();
+  const { latest, history: index } = scan || {};
   const bd = ((latest && latest.windows) || []).find((w) => w.breakdown);
   if (bd) MAX = Object.fromEntries(bd.breakdown.filter((b) => b.max).map((b) => [b.key, b.max]));
   const sel = $("day");
-  if (!index && offline) {
-    sel.replaceChildren(el("option", { text: "Offline" }));
+  if (!scan && !nothingPublished) {
+    sel.replaceChildren(el("option", { text: "No connection" }));
     sel.disabled = true;
-    $("hint").textContent = "You are offline and no scoring table is saved on this device yet. Open this page once with a connection to keep a copy.";
+    $("hint").textContent = "The scoring table could not be loaded, and no copy is saved on this device yet. The page keeps trying while it is open.";
     $("wrap").hidden = true;
-    $("dl").remove();
+    $("dl").hidden = true;
     return;
   }
   if (!index || !index.length) {
@@ -140,11 +144,14 @@ async function main() {
   const wanted = new URLSearchParams(location.search).get("day");
   if (index.some((d) => d.date === wanted)) sel.value = wanted;
   const paths = Object.fromEntries(index.map((d) => [d.date, d.path]));
-  const pick = () => { history.replaceState(null, "", `?day=${sel.value}`); load(sel.value, paths[sel.value]); };
-  sel.addEventListener("change", pick);
+  const show = () => load(sel.value, paths[sel.value]);
+  sel.addEventListener("change", () => {
+    history.replaceState(null, "", sel.value === index[0].date ? location.pathname : `?day=${sel.value}`);
+    show();
+  });
   $("sort").addEventListener("change", render);
   $("q").addEventListener("input", render);
-  pick();
+  show();
 }
 
 main();

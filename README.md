@@ -28,9 +28,10 @@ Open https://williamebong.github.io/spontaneous-travel-radar/ on the phone.
 - Android: in Chrome, tap the ⋮ menu, then Add to Home screen or Install app, and confirm.
 
 The Radar icon opens the dashboard full screen, without the browser bar. With a connection it always
-loads the published scan. Without one it shows the last scan saved on the phone, says "Offline" with
-that scan's date at the top, and refreshes when the connection returns. A change to the page itself
-appears the second time you open the app after it is published.
+loads the published scan. When it cannot reach that scan it shows the last one saved on the phone,
+says "Saved" with that scan's date at the top, and refreshes when the connection returns. While it is
+open it looks for a newer scan every 10 minutes. A change to the page itself appears the second time
+you open the app after it is published.
 
 The settings token is stored per browser. On an iPhone the app has its own storage, so paste the
 token into the app's Settings once, even if Safari already has it.
