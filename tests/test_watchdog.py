@@ -56,21 +56,30 @@ def test_no_tuning_night_is_due_before_the_14th_scan_day(tmp_path):
 
 def _scan(tmp_path, scan_date="2026-12-23", **health):
     (tmp_path / "data").mkdir(exist_ok=True)
-    health = {"coverage_pct": 95.0, "blocked": False, "queries_planned": 578, "host": "local", **health}
+    health = {"full": True, "blocked": False, "queries_planned": 584, "queries_answered": 580, "error_status_answers": 0, "host": "local", **health}
     (tmp_path / "data/latest.json").write_text(json.dumps({"scan_date": scan_date, "health": health}), encoding="utf-8")
     return tmp_path
 
 
 def test_a_healthy_scan_passes(tmp_path):
     assert scan_problems(date(2026, 12, 23), _scan(tmp_path)) == []
-    assert scan_problems(date(2026, 12, 23), _scan(tmp_path, coverage_pct=80.0)) == []
 
 
-def test_a_blocked_thin_or_missing_scan_fails_the_run(tmp_path, monkeypatch, capsys):
+def test_the_coverage_line_is_not_rounded(tmp_path):
+    """467 of 584 is 79.97%, which used to round to 80.0 and pass."""
+    today = date(2026, 12, 23)
+    assert scan_problems(today, _scan(tmp_path, queries_answered=467))
+    assert scan_problems(today, _scan(tmp_path, queries_answered=468)) == []
+    assert scan_problems(today, _scan(tmp_path, queries_answered=468, error_status_answers=1))
+    assert scan_problems(today, _scan(tmp_path, queries_planned=0, queries_answered=0))
+
+
+def test_a_blocked_thin_partial_or_missing_scan_fails_the_run(tmp_path, monkeypatch, capsys):
     """17 to 23 Dec: seven blocked scans in a row, every run green."""
     today = date(2026, 12, 23)
-    assert "blocked" in scan_problems(today, _scan(tmp_path, coverage_pct=0.3, blocked=True))[0]
-    assert "55.6%" in scan_problems(today, _scan(tmp_path, coverage_pct=55.6))[0]
+    assert "blocked" in scan_problems(today, _scan(tmp_path, queries_answered=2, blocked=True))[0]
+    assert "318 of 584" in scan_problems(today, _scan(tmp_path, queries_answered=532, error_status_answers=214))[0]
+    assert "some cities" in scan_problems(today, _scan(tmp_path, full=False))[0]
     assert "2026-12-22" in scan_problems(today, _scan(tmp_path, scan_date="2026-12-22"))[0]
-    monkeypatch.chdir(_scan(tmp_path, coverage_pct=0.3, blocked=True))
+    monkeypatch.chdir(_scan(tmp_path, queries_answered=2, blocked=True))
     assert main(["--scan", "--date", "2026-12-23"]) == 1 and "::error::" in capsys.readouterr().out

@@ -56,7 +56,7 @@ def write_latest(winners: list[Scored], cities: list[City], refs: dict[str, Refe
 
 
 def keep_board(health: dict, *, scan_date: date, candidates: list[str], path="data/latest.json") -> None:
-    """A blocked scan, or one with no trip at all, publishes its health but leaves the last real fares and their scan_ts, so the page ages them
+    """An unhealthy scan, or one with no trip at all, publishes its health but leaves the last real fares and their scan_ts, so the page ages them
     instead of showing an empty day."""
     latest = json.loads(Path(path).read_text(encoding="utf-8"))
     write_json(path, {**latest, "scan_date": scan_date.isoformat(), "candidates": candidates, "health": health})

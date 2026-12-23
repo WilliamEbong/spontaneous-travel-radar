@@ -1,5 +1,6 @@
 import json
 import shutil
+from datetime import date
 from pathlib import Path
 
 import pytest
@@ -8,6 +9,7 @@ import radar.config
 from radar import main as radar_main
 from radar.flights import FetchError
 
+FETCH, WEATHER = radar_main.fetch_leg, radar_main.weather_score
 ROOT = Path(__file__).resolve().parents[1]
 ARGS = ["scan", "--offline", "--today", "2026-10-08", "--cities", "vancouver,las_vegas,new_orleans"]
 
@@ -299,22 +301,79 @@ def test_error_status_pages_do_not_count_as_coverage(tmp_path, monkeypatch):
     assert health["queries_answered"] == health["queries_planned"] and 49 <= health["coverage_pct"] <= 50
 
 
-@pytest.mark.parametrize("answer", ["refused", "error page"])
-def test_a_blocked_scan_keeps_the_last_real_board(tmp_path, monkeypatch, answer):
-    """The page must age the last fares (its "last scan is N hours old" notice), not show an empty day as "nothing worth booking"."""
-    setup(tmp_path, monkeypatch)
-    assert radar_main.main(ARGS) == 0
-    before = json.loads((tmp_path / "data/latest.json").read_text())
+def live(tmp_path, monkeypatch, fetch, day="2026-10-08", cities="vancouver,las_vegas,new_orleans"):
+    """A scan under the live publishing rules, fed by `fetch(n, q)` instead of Google; weather is not looked up."""
+    calls = []
 
-    def refuse(q, budget, **kw):
-        if answer == "refused":
-            raise FetchError("Google refused the search")
-        radar_main.STATUS_ANSWERS["error_status"] += 1
-        return []
-    monkeypatch.setattr(radar_main, "fetch_leg", refuse)
-    monkeypatch.setattr(radar_main, "OFFLINE_DIR", "no-cache-here")
-    assert radar_main.main([*ARGS[:3], "2026-10-09", *ARGS[4:]]) == 0
-    after = json.loads((tmp_path / "data/latest.json").read_text())
+    def leg(q, budget, **kw):
+        calls.append(q)
+        return fetch(len(calls), q)
+    monkeypatch.setattr(radar_main, "fetch_leg", leg)
+    monkeypatch.setattr(radar_main, "weather_score", lambda c, days, **kw: WEATHER(c, days, **{**kw, "cache_dir": None, "today": date(2020, 1, 1)}))
+    monkeypatch.delenv("SERPAPI_KEY", raising=False)
+    assert radar_main.main(["scan", "--today", day, *(["--cities", cities] if cities else [])]) == 0
+    return json.loads((tmp_path / "data/latest.json").read_text()), calls
+
+
+def fixture_fares(n, q):
+    path = Path(radar_main.OFFLINE_DIR) / f"{q.key()}.json"
+    return FETCH(q, None, cache_dir=radar_main.OFFLINE_DIR) if path.exists() else []
+
+
+def refuse(n, q):
+    raise FetchError("Google refused the search")
+
+
+def error_page(n, q):
+    radar_main.STATUS_ANSWERS["error_status"] += 1
+    return []
+
+
+def mostly_error_pages(n, q):
+    return fixture_fares(n, q) if (Path(radar_main.OFFLINE_DIR) / f"{q.key()}.json").exists() else error_page(n, q)
+
+
+@pytest.mark.parametrize("answer", [refuse, error_page, mostly_error_pages])
+def test_an_unhealthy_scan_keeps_the_last_real_board(tmp_path, monkeypatch, answer):
+    """The page must age the last fares (its "last scan is N hours old" notice), not show a thin day as "nothing worth booking"."""
+    setup(tmp_path, monkeypatch)
+    before, _ = live(tmp_path, monkeypatch, fixture_fares)
+    after, _ = live(tmp_path, monkeypatch, answer, day="2026-10-09")
     assert before["windows"] and after["windows"] == before["windows"] and after["scan_ts"] == before["scan_ts"]
-    assert after["scan_date"] == "2026-10-09" and after["health"]["coverage_pct"] == 0 and after["candidates"] == []
-    assert (tmp_path / "data/history/2026-10-09.jsonl").read_text() == ""
+    assert after["scan_date"] == "2026-10-09" and after["health"]["coverage_pct"] < 80
+
+
+def test_an_unhealthy_rerun_leaves_the_days_better_scan_alone(tmp_path, monkeypatch):
+    setup(tmp_path, monkeypatch)
+    before, _ = live(tmp_path, monkeypatch, fixture_fares)
+    day = tmp_path / "data/history/2026-10-08.jsonl"
+    rows = day.read_text()
+    after, _ = live(tmp_path, monkeypatch, refuse)
+    assert rows and day.read_text() == rows and after == before
+
+
+def test_only_a_scan_of_every_city_is_full(tmp_path, monkeypatch):
+    setup(tmp_path, monkeypatch)
+    assert live(tmp_path, monkeypatch, fixture_fares, cities=None)[0]["health"]["full"] is True
+    after, _ = live(tmp_path, monkeypatch, fixture_fares, cities="vancouver")
+    assert after["health"]["full"] is True and len(after["cities"]) > 1   # the full board of the day stays
+    assert live(tmp_path, monkeypatch, fixture_fares, day="2026-10-09", cities="vancouver")[0]["health"]["full"] is False
+
+
+def test_missed_searches_are_asked_once_more_before_scoring(tmp_path, monkeypatch):
+    """Eight of 578 hit the bot check on 23 Dec. The lodging checks must run once, after the second try."""
+    setup(tmp_path, monkeypatch)
+    checks = []
+    real = radar_main.check_lodging
+    monkeypatch.setattr(radar_main, "check_lodging", lambda *a, **kw: checks.append(1) or real(*a, **kw))
+    latest, calls = live(tmp_path, monkeypatch, lambda n, q: refuse(n, q) if n in (3, 7) else fixture_fares(n, q))
+    h = latest["health"]
+    assert h["fetch_error_count"] == 0 and h["queries_answered"] == h["queries_planned"]
+    assert len(calls) == h["queries_planned"] + 2 and calls[-2:] == [calls[2], calls[6]]
+    assert len(checks) == h["pass2_checks"] <= 3
+
+
+def test_a_blocked_scan_does_not_ask_again(tmp_path, monkeypatch):
+    setup(tmp_path, monkeypatch)
+    latest, calls = live(tmp_path, monkeypatch, refuse)
+    assert latest["health"]["blocked"] and len(calls) == radar_main.BLOCK_STREAK

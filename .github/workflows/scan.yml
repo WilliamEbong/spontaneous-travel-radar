@@ -50,7 +50,7 @@ jobs:
         env:
           PYTHONTZPATH: ""   # the Scan step's zone data: scan_date is the Calgary date, so compare with Calgary's
         run: |
-          d=$(python -c "import json; print(json.load(open('data/latest.json')).get('scan_date', ''))")
+          d=$(python -c "import json; l=json.load(open('data/latest.json')); print(l['scan_date'] if l['health'].get('full') else '')")
           echo "today=$([ "$d" = "$(python -c "from datetime import datetime; from radar.windows import CALGARY; print(datetime.now(CALGARY).date())")" ] && echo yes || echo no)" >> "$GITHUB_OUTPUT"
           echo "latest scan_date=$d"
       - name: Scan
@@ -68,10 +68,7 @@ jobs:
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
-          git add data hits
-          git commit -m "chore: data scan $(date -u +%F)" || echo "nothing to commit"
-          git pull --rebase || { git rebase --abort; git reset --hard origin/main; echo "::warning::another scan was published first; this one is dropped"; }
-          git push
+          python -m radar.publish scan "chore: data scan $(date -u +%F)"
       - name: Drop the fetch cache from the site
         run: rm -rf data/cache
       - uses: actions/upload-pages-artifact@v3
