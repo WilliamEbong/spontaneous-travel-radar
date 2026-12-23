@@ -60,7 +60,9 @@ def test_every_scan_run_ends_in_a_health_check():
     """A blocked scan must turn its run red, after the data is committed and without stopping the deploy."""
     jobs = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))["jobs"]
     job = jobs["scan-health"]
-    assert job["needs"] == "scan" and job["if"] == "${{ !cancelled() && github.event_name != 'push' }}"
+    assert job["needs"] == "scan" and "!cancelled()" in job["if"]
+    assert "github.event_name != 'push' || startsWith(github.event.head_commit.message, 'chore: data scan')" in job["if"]
+    assert '-m "chore: data scan' in (WORKFLOW.parents[2] / "scripts/run-scan.ps1").read_text(encoding="utf-8")
     assert job["steps"][0]["with"]["ref"] == "main"
     assert job["steps"][-1]["run"] == "python3 scripts/watchdog.py --scan"
     assert jobs["deploy"]["needs"] == "scan"

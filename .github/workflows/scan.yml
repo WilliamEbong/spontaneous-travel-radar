@@ -70,7 +70,7 @@ jobs:
           git config user.email "radar-bot@users.noreply.github.com"
           git add data hits
           git commit -m "chore: data scan $(date -u +%F)" || echo "nothing to commit"
-          git pull --rebase
+          git pull --rebase || { git rebase --abort; git reset --hard origin/main; echo "::warning::another scan was published first; this one is dropped"; }
           git push
       - name: Drop the fetch cache from the site
         run: rm -rf data/cache
@@ -93,7 +93,7 @@ jobs:
 
   scan-health:
     needs: scan
-    if: ${{ !cancelled() && github.event_name != 'push' }}
+    if: "${{ !cancelled() && (github.event_name != 'push' || startsWith(github.event.head_commit.message, 'chore: data scan')) }}"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
