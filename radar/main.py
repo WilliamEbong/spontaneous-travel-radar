@@ -14,7 +14,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 from radar.config import load_cities, load_days_off, load_holidays, load_interests, load_references, load_scoring
-from radar.export import write_digests_index, write_history_csvs, write_hits_index, write_latest, write_series, write_weekly_summary
+from radar.export import keep_board, write_digests_index, write_history_csvs, write_hits_index, write_latest, write_series, write_weekly_summary
 from radar.flights import ERROR_PAUSE, HOME, RETRY_WAIT, SCAN_CLOCK, STATUS_ANSWERS, Budget, FetchError, build_queries, fetch_leg, reset_error_pause
 from radar.hits import candidate_id, fare_dropped, finalize, pass2, previous_candidate, write_candidate
 from radar.hotels import check_lodging, used_this_month
@@ -71,6 +71,7 @@ def scan(args) -> int:
         SCAN_CLOCK["remaining"] = to_fetch
         to_fetch -= uncached[i]
         cached = (flight_cache / f"{q.key()}.json").exists()
+        status_before = STATUS_ANSWERS["error_status"]
         if (blocked or time.time() - t0 > args.deadline_min * 60) and not cached:
             skipped += 1   # past the deadline: score what we have rather than lose the day to the job timeout
             continue
@@ -79,7 +80,8 @@ def scan(args) -> int:
                                                         sleep_range=(0, 0) if args.offline else (3.0, 7.0),
                                                         error_pause_step=0.0 if args.offline else 20.0)
             cache_hits += cached
-            streak = 0
+            if STATUS_ANSWERS["error_status"] == status_before:   # Google's error status is no proof it is answering again
+                streak = 0
         except FetchError as e:
             if str(e) == "budget":
                 skipped += 1
@@ -181,7 +183,7 @@ def scan(args) -> int:
     write_day(today, rows)   # a re-run on the same day replaces that day's rows, in one atomic step
     health = {
         "queries_planned": len(queries), "queries_answered": len(legs), "queries_attempted": budget.used,
-        "budget_max": budget.max_attempts, "coverage_pct": round(100 * len(legs) / len(queries), 1) if queries else 0.0,
+        "budget_max": budget.max_attempts, "coverage_pct": round(100 * (len(legs) - STATUS_ANSWERS["error_status"]) / len(queries), 1) if queries else 0.0,
         "cache_hits": cache_hits, "budget_skipped": skipped, "fetch_error_count": len(errors),
         "fetch_errors": errors[:50], "blocked": blocked, "no_nonstop": no_nonstop,
         "windows": len(windows), "city_windows_with_trips": len(winners), "history_rows": len(rows),
@@ -198,8 +200,11 @@ def scan(args) -> int:
                for k, v in s.trip_classes.items()}
     classes["dayoff"]["min_weeks"] = s.dayoff_min_weeks
     classes["dayoff"]["max_weeks"] = s.dayoff_min_weeks + s.trip_classes["dayoff"]["span_weeks"]   # the page's "N to M weeks out"
-    write_latest(winners, cities, refs, health, scan_date=today, scan_ts=scan_ts, mode=s.mode,
-                 candidates=cand_ids, passes=passes, classes=classes)
+    if blocked and Path("data/latest.json").exists():
+        keep_board(health, scan_date=today, candidates=cand_ids)
+    else:
+        write_latest(winners, cities, refs, health, scan_date=today, scan_ts=scan_ts, mode=s.mode,
+                     candidates=cand_ids, passes=passes, classes=classes)
     export(today=today)
     write_weekly_summary(read_history(90, today=today), today=today)
     return 0

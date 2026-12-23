@@ -334,3 +334,24 @@ def test_waits_shrink_to_the_slack_before_the_deadline(monkeypatch):
     assert sleeps == [] and fl.RETRY_WAIT["total_s"] == 0.0 and fl.ERROR_PAUSE["total_s"] == 0.0
     fl.reset_error_pause()
     assert fl.SCAN_CLOCK["deadline_ts"] is None
+
+
+LANDING = ('<html><head><title>Find Cheap Flights Worldwide &amp; Book Your Ticket - Google Flights</title></head>'
+           '<script class="ds:1">AF_initDataCallback({key: "ds:1", data:[[null,null,0,"x"],[[8]]], sideChannel: {}});</script></html>')
+
+
+def test_landing_page_is_a_refusal_and_is_not_retried(tmp_path, monkeypatch):
+    import radar.flights as fl
+    with pytest.raises(fl.RefusedError, match="Google refused the search"):
+        parse_items(LANDING)
+    monkeypatch.setattr(fl, "fetch_flights_html", lambda q: LANDING)
+    monkeypatch.setattr(fl.time, "sleep", lambda s: None)
+    budget = Budget(max_attempts=5)
+    with pytest.raises(FetchError, match="Google refused the search"):
+        fetch_leg(LegQuery("YYC", "YVR", date(2026, 12, 4)), budget, sleep_range=(0, 0), cache_dir=tmp_path)
+    assert budget.used == 1 and not list(tmp_path.iterdir())   # one request, nothing cached
+
+
+def test_bot_check_page_is_named():
+    with pytest.raises(FetchError, match="asked for a bot check"):
+        parse_items("<html><head><title>Verifying...</title></head><body></body></html>")

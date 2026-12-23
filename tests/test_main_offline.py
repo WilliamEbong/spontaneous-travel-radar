@@ -257,3 +257,58 @@ def test_same_day_candidates_take_no_lodging_slot(tmp_path, monkeypatch):
     assert any(w["city"] == "vancouver" and w["score"] >= 0 for w in latest["windows"])   # Vancouver candidates existed
     assert len(calls) == 3 and "vancouver" not in calls and latest["health"]["pass2_checks"] == 3
     assert all(w["pass"] == 1 for w in latest["windows"] if w["city"] == "vancouver")
+
+
+def test_error_status_answers_do_not_reset_the_block_streak(tmp_path, monkeypatch):
+    """A blocked scan (23 Dec) mixed refusals with Google's error status; only a real answer resets the streak."""
+    setup(tmp_path, monkeypatch)
+    calls = []
+
+    def run(status):
+        calls.clear()
+
+        def fetch(q, budget, **kw):
+            calls.append(q)
+            if len(calls) % 10 == 0:
+                if status:
+                    radar_main.STATUS_ANSWERS["error_status"] += 1
+                return []
+            raise FetchError("Google refused the search")
+        monkeypatch.setattr(radar_main, "fetch_leg", fetch)
+        monkeypatch.setattr(radar_main, "OFFLINE_DIR", "no-cache-here")
+        assert radar_main.main(ARGS) == 0
+        return json.loads((tmp_path / "data/latest.json").read_text())["health"]
+    assert run(status=True)["blocked"] and len(calls) == 16       # 15 refusals, one error-status page among them
+    assert not run(status=False)["blocked"] and len(calls) > 16   # a real empty answer still resets it
+
+
+def test_error_status_pages_do_not_count_as_coverage(tmp_path, monkeypatch):
+    """On 16 Dec 214 of 532 "answers" were Google's error page and the scan still reported 93%."""
+    setup(tmp_path, monkeypatch)
+    calls = []
+
+    def fetch(q, budget, **kw):
+        calls.append(q)
+        radar_main.STATUS_ANSWERS["error_status"] += len(calls) % 2
+        return []
+    monkeypatch.setattr(radar_main, "fetch_leg", fetch)
+    assert radar_main.main(ARGS) == 0
+    health = json.loads((tmp_path / "data/latest.json").read_text())["health"]
+    assert health["queries_answered"] == health["queries_planned"] and 49 <= health["coverage_pct"] <= 50
+
+
+def test_a_blocked_scan_keeps_the_last_real_board(tmp_path, monkeypatch):
+    """The page must age the last fares (its "last scan is N hours old" notice), not show an empty day as "nothing worth booking"."""
+    setup(tmp_path, monkeypatch)
+    assert radar_main.main(ARGS) == 0
+    before = json.loads((tmp_path / "data/latest.json").read_text())
+
+    def refuse(q, budget, **kw):
+        raise FetchError("Google refused the search")
+    monkeypatch.setattr(radar_main, "fetch_leg", refuse)
+    monkeypatch.setattr(radar_main, "OFFLINE_DIR", "no-cache-here")
+    assert radar_main.main([*ARGS[:3], "2026-10-09", *ARGS[4:]]) == 0
+    after = json.loads((tmp_path / "data/latest.json").read_text())
+    assert before["windows"] and after["windows"] == before["windows"] and after["scan_ts"] == before["scan_ts"]
+    assert after["scan_date"] == "2026-10-09" and after["health"]["blocked"] and after["candidates"] == []
+    assert (tmp_path / "data/history/2026-10-09.jsonl").read_text() == ""

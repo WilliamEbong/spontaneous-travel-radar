@@ -54,3 +54,18 @@ def test_the_daily_note_commit_names_only_paths_that_exist():
     delivery = (root / "routine" / "PROMPT-daily.md").read_text(encoding="utf-8").split("## Delivery", 1)[1]
     paths = re.search(r"`git add ([^`]+)`", delivery).group(1).split()
     assert [p for p in paths if not (root / p).exists()] == []
+
+
+def test_every_scan_run_ends_in_a_health_check():
+    """A blocked scan must turn its run red, after the data is committed and without stopping the deploy."""
+    jobs = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))["jobs"]
+    job = jobs["scan-health"]
+    assert job["needs"] == "scan" and job["if"] == "${{ !cancelled() && github.event_name != 'push' }}"
+    assert job["steps"][0]["with"]["ref"] == "main"
+    assert job["steps"][-1]["run"] == "python3 scripts/watchdog.py --scan"
+    assert jobs["deploy"]["needs"] == "scan"
+
+
+def test_a_scan_pushed_from_the_pc_deploys_the_page():
+    on = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))[True]
+    assert "data/latest.json" in on["push"]["paths"]
