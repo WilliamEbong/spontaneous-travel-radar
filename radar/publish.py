@@ -23,8 +23,13 @@ LATEST, USAGE = "data/latest.json", "data/serpapi_usage.json"
 REBUILT = {"data/series.json", "data/weekly-summary.json", "data/history/index.json", "data/digests/index.json", "hits/index.json"}
 
 
+CHOOSES_A_REPOSITORY = {"GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_COMMON_DIR", "GIT_OBJECT_DIRECTORY",
+                        "GIT_ALTERNATE_OBJECT_DIRECTORIES", "GIT_NAMESPACE", "GIT_PREFIX"}
+
+
 def run(root, *args) -> subprocess.CompletedProcess:
-    return subprocess.run(["git", *args], cwd=root, capture_output=True)
+    env = {k: v for k, v in os.environ.items() if k.upper() not in CHOOSES_A_REPOSITORY}
+    return subprocess.run(["git", *args], cwd=root, env=env, capture_output=True)
 
 
 def git(root, *args) -> str:
@@ -41,8 +46,10 @@ def marker(root) -> Path:
 def require_own_clone(root) -> None:
     if os.environ.get("GITHUB_ACTIONS"):
         return
-    m = marker(root)
-    if not m.is_file() or m.read_text(encoding="utf-8") != git(root, "remote", "get-url", "origin"):
+    m, here = marker(root), Path(root).resolve()
+    if (not m.is_file() or m.read_text(encoding="utf-8") != git(root, "remote", "get-url", "origin")
+            or Path(git(root, "rev-parse", "--show-toplevel")).resolve() != here
+            or Path(git(root, "rev-parse", "--absolute-git-dir")).resolve() != here / ".git"):
         raise SystemExit(f"{Path(root).resolve()} is not a radar scan clone: nothing was changed")
 
 

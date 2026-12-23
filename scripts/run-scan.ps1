@@ -17,6 +17,8 @@ param([switch]$Install, [string]$Clone = "$HOME\radar-scan", [string]$At = '02:0
       [string]$TaskName = 'SpontaneousTravelRadar', [string]$ScanArgs = '')
 
 $ErrorActionPreference = 'Stop'
+'GIT_DIR', 'GIT_WORK_TREE', 'GIT_INDEX_FILE', 'GIT_COMMON_DIR', 'GIT_OBJECT_DIRECTORY', 'GIT_ALTERNATE_OBJECT_DIRECTORIES',
+'GIT_NAMESPACE', 'GIT_PREFIX' | ForEach-Object { Remove-Item "Env:$_" -ErrorAction SilentlyContinue }
 $Repo = Split-Path $PSScriptRoot -Parent
 
 function Invoke-Checked {

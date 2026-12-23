@@ -167,3 +167,22 @@ def test_a_later_scan_of_the_day_replaces_an_equal_one(hosts):
     write_scan(pc, "2026-12-22", GOOD, "again")
     assert publish.publish_scan(pc, "chore: data scan") == 0
     assert host(origin) == "again" and "again" in published(origin, "data/history/2026-12-22.jsonl")
+
+
+def test_inherited_git_variables_never_reach_another_checkout(hosts, monkeypatch):
+    """A caller's GIT_DIR and GIT_WORK_TREE sent the reset to the owner's folder, which has the same origin."""
+    pc, owner, _ = hosts
+    (owner / "data/latest.json").write_text("unsaved work")
+    monkeypatch.setenv("GIT_DIR", str(owner / ".git"))
+    monkeypatch.setenv("GIT_WORK_TREE", str(owner))
+    assert publish.sync(pc) == 0
+    assert (owner / "data/latest.json").read_text() == "unsaved work"
+
+
+def test_a_clone_that_points_at_another_folder_is_refused(hosts):
+    pc, owner, _ = hosts
+    (owner / "data/latest.json").write_text("unsaved work")
+    git(pc, "config", "core.worktree", str(owner))
+    with pytest.raises(SystemExit, match="not a radar scan clone"):
+        publish.sync(pc)
+    assert (owner / "data/latest.json").read_text() == "unsaved work"
