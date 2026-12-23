@@ -71,6 +71,7 @@ def scan(args) -> int:
         SCAN_CLOCK["remaining"] = to_fetch
         to_fetch -= uncached[i]
         cached = (flight_cache / f"{q.key()}.json").exists()
+        status_before = STATUS_ANSWERS["error_status"]
         if (blocked or time.time() - t0 > args.deadline_min * 60) and not cached:
             skipped += 1   # past the deadline: score what we have rather than lose the day to the job timeout
             continue
@@ -79,7 +80,8 @@ def scan(args) -> int:
                                                         sleep_range=(0, 0) if args.offline else (3.0, 7.0),
                                                         error_pause_step=0.0 if args.offline else 20.0)
             cache_hits += cached
-            streak = 0
+            if STATUS_ANSWERS["error_status"] == status_before:   # Google's error status is no proof it is answering again
+                streak = 0
         except FetchError as e:
             if str(e) == "budget":
                 skipped += 1

@@ -257,3 +257,26 @@ def test_same_day_candidates_take_no_lodging_slot(tmp_path, monkeypatch):
     assert any(w["city"] == "vancouver" and w["score"] >= 0 for w in latest["windows"])   # Vancouver candidates existed
     assert len(calls) == 3 and "vancouver" not in calls and latest["health"]["pass2_checks"] == 3
     assert all(w["pass"] == 1 for w in latest["windows"] if w["city"] == "vancouver")
+
+
+def test_error_status_answers_do_not_reset_the_block_streak(tmp_path, monkeypatch):
+    """A blocked scan (23 Dec) mixed refusals with Google's error status; only a real answer resets the streak."""
+    setup(tmp_path, monkeypatch)
+    calls = []
+
+    def run(status):
+        calls.clear()
+
+        def fetch(q, budget, **kw):
+            calls.append(q)
+            if len(calls) % 10 == 0:
+                if status:
+                    radar_main.STATUS_ANSWERS["error_status"] += 1
+                return []
+            raise FetchError("Google refused the search")
+        monkeypatch.setattr(radar_main, "fetch_leg", fetch)
+        monkeypatch.setattr(radar_main, "OFFLINE_DIR", "no-cache-here")
+        assert radar_main.main(ARGS) == 0
+        return json.loads((tmp_path / "data/latest.json").read_text())["health"]
+    assert run(status=True)["blocked"] and len(calls) == 16       # 15 refusals, one error-status page among them
+    assert not run(status=False)["blocked"] and len(calls) > 16   # a real empty answer still resets it

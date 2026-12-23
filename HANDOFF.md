@@ -78,7 +78,7 @@ where Perpetua, Franklin Gothic and Consolas are not installed (William's phone)
   10 h late every day from 11-09 to 11-12: hence the routine. The routine pushes `HEAD:main`, not `main`: its
   sandbox often has a detached HEAD, which made the start fail on 11-15, 11-16 and 11-19 (fixed 11-19, D-83).
   To check a morning: `gh run list` should show `scan-kick` then a `workflow_dispatch` scan near 10:18 UTC.
-- **08:30 daily**: `radar-daily` (Opus 5.5, routine `trig_01VGioWFbgQxwEh1iZRypsCw`, cron 14:30 UTC,
+- **08:30 daily**: `radar-daily` (Opus 5.6 since D-90, routine `trig_01VGioWFbgQxwEh1iZRypsCw`, cron 14:30 UTC,
   every day with no end date (D-82), instructions in `routine/PROMPT-daily.md`): pass 2's Airbnb step and pass 3 research on
   today's candidates, the self-tuning step (section T: `python scripts/tune_loop.py --date <date>`; a kept
   change goes live as one `tune:` commit), a note to `data/digests/<date>.md` (shown on the page), at most

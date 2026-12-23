@@ -42,7 +42,7 @@ None: go to B. (A candidate you miss is not lost: the next scan makes a fresh on
 1. **Research file.** Path `data/research/<city>-<window_id>.json`. If it exists and its `researched`
    date is within 7 days of <date>, reuse its `items` and `negatives` (skip 3); redo step 2 unless its
    `airbnb` has this candidate's exact `check_in` and `check_out`. Otherwise build it:
-2. **Airbnb (Sonnet subagent).** Start one subagent on `claude-sonnet-5-5` with this brief: search Airbnb
+2. **Airbnb (Sonnet subagent).** Start one subagent on `claude-sonnet-5-6` with this brief: search Airbnb
    for <city> in the neighbourhoods `<cities.yaml neighbourhoods>`, check-in <check_in>, check-out
    <check_out>, 2 guests, an entire place or a private room, well reviewed. Return JSON only:
    `{"total_cad": <number>, "link": "https://...", "title": "...", "check_in": "<check_in>", "check_out": "<check_out>"}`
