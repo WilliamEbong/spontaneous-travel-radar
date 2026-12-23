@@ -7,12 +7,13 @@
   <meta name="description" content="Every trip the radar logged in a scan, spreadsheet-style: the evidence behind each number, the points per criterion, and the score.">
   <meta name="theme-color" content="#F3EFE4" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#2C2A27" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Radar">
+  <link rel="manifest" href="site/manifest.webmanifest">
   <link rel="icon" href="site/icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="site/icons/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Libre+Franklin:wght@400;500&family=IBM+Plex+Mono&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Libre+Franklin:wght@400;500&family=IBM+Plex+Mono&display=swap"></noscript>
   <link rel="stylesheet" href="site/style.css">
 </head>
 <body class="table-page">
@@ -44,7 +45,7 @@
         </fieldset>
         <input id="q" class="filter" type="search" placeholder="Filter: a city, an airline, sunny" aria-label="Filter rows">
         <span id="count" class="muted count" aria-live="polite"></span>
-        <a id="dl" class="btn" href="data/history/latest.csv" download><svg class="ic" aria-hidden="true"><use href="#i-down"/></svg>Download CSV</a>
+        <a id="dl" class="btn" href="data/history/latest.csv" download hidden><svg class="ic" aria-hidden="true"><use href="#i-down"/></svg>Download CSV</a>
       </div>
       <div class="tscroll" id="wrap" tabindex="0">
         <table class="stab" id="tbl"><thead></thead><tbody></tbody></table>
@@ -57,6 +58,7 @@
       <a href="./">Dashboard</a> ·
       <a href="https://github.com/WilliamEbong/spontaneous-travel-radar">Repository</a></p>
   </footer>
+  <script src="site/network.js" defer></script>
   <script src="site/table.js" defer></script>
 </body>
 </html>

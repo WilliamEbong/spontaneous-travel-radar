@@ -13,11 +13,6 @@
   <link rel="manifest" href="site/manifest.webmanifest">
   <link rel="icon" href="site/icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="site/icons/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <!-- Web fallbacks for the installed Perpetua, Franklin Gothic and Consolas (archive-of-looking): the installed faces win where they exist. -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Libre+Franklin:wght@400;500&family=IBM+Plex+Mono&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Libre+Franklin:wght@400;500&family=IBM+Plex+Mono&display=swap"></noscript>
   <link rel="stylesheet" href="site/style.css">
 </head>
 <body>
@@ -140,6 +135,7 @@
   <div id="tip" class="tip" role="status" hidden></div>
   <!-- js-yaml, pinned, the only external script: the Settings panel parses config/*.yaml with it. -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/js-yaml/4.1.0/js-yaml.min.js" integrity="sha384-+pxiN6T7yvpryuJmE1gM9PX7yQit15auDb+ZwwvJOd/4be2Cie5/IuVXgQb/S9du" crossorigin="anonymous" defer></script>
+  <script src="site/network.js" defer></script>
   <script src="site/app.js" defer></script>
   <script src="site/settings.js" defer></script>
 </body>

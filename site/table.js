@@ -14,18 +14,6 @@ function el(tag, props = {}, ...kids) {
   for (const k of kids) if (k != null) n.append(k);
   return n;
 }
-async function getJSON(path) {
-  try {
-    const r = await fetch(path, { cache: "no-store" });
-    return r.ok ? await r.json() : null;
-  } catch { return null; }
-}
-async function getText(path) {
-  try {
-    const r = await fetch(path, { cache: "no-store" });
-    return r.ok ? await r.text() : null;
-  } catch { return null; }
-}
 
 const PATTERN = { "fri-off": "Fri off", "mon-off": "Mon off", "stat-thu-4d": "Thu stat, 4 days", "stat-tue-4d": "Tue stat, 4 days", weekend: "Fri to Sun" };
 const CLASS = { weekend: "No day off needed", dayoff: "Needs a day off" };
@@ -106,49 +94,84 @@ function render() {
   $("count").textContent = q ? `${shown.length} of ${rows.length} trips` : `${rows.length} trips`;
 }
 
+let retryTimer = 0;
 async function load(day, path) {
-  const text = await getText(path);
   const tbl = $("tbl");
+  clearTimeout(retryTimer);
+  rows = [];
+  tbl.tBodies[0].replaceChildren();
+  $("dl").hidden = true;
+  $("count").textContent = "Loading…";
+  $("hint").textContent = `Loading the table for ${dayOf(day)}.`;
+  const { text, saved } = await readText(path);
+  if ($("day").value !== day) return;
   if (text == null) {
-    rows = [];
+    retryTimer = setTimeout(() => load(day, path), RETRY_MS);
     tbl.tBodies[0].replaceChildren(el("tr", {}, el("td", { colspan: COLUMNS.length, class: "empty-cell", text: "This day's table could not be loaded." })));
     $("count").textContent = "";
+    $("hint").textContent = `The table for ${dayOf(day)} could not be loaded, and no copy of it is saved on this device. The page keeps trying while this day is selected.`;
     return;
   }
+  showDay(day, path, text, saved);
+  if (saved) replaceSavedCopy(day, path);
+}
+
+function replaceSavedCopy(day, path) {
+  retryTimer = setTimeout(async () => {
+    const { text, saved } = await readText(path);
+    if ($("day").value !== day) return;
+    if (text == null || saved) replaceSavedCopy(day, path);
+    else showDay(day, path, text, saved);
+  }, RETRY_MS);
+}
+
+function showDay(day, path, text, saved) {
+  const tbl = $("tbl");
   rows = parseCSV(text.replace(/^﻿/, ""));
   for (const r of rows) {   // the filter matches the raw values and the two labels the table shows instead of them
     r._text = [...Object.values(r), PATTERN[r.window_id.split("_")[1]], CLASS[r.trip_class]].join(" ").toLowerCase();
   }
   tbl.tHead.replaceChildren(el("tr", {}, ...COLUMNS.map(([h, , cls]) => el("th", { scope: "col", class: cls, text: h }))));
+  $("dl").hidden = false;
   $("dl").href = path;
   $("dl").download = `travel-radar-${day}.csv`;
-  $("hint").textContent = `Every trip the scan of ${dayOf(day)} logged, one row each: the evidence behind each number, the points it earned per criterion, and the score they add up to. Scroll sideways for the full row; the city stays put. Rows from before the numbers were kept show the score and the price points only.`;
+  $("hint").textContent = (showingSaved || saved ? "The latest scan could not be reached. This is the copy saved on this device. " : "") + `Every trip the scan of ${dayOf(day)} logged, one row each: the evidence behind each number, the points it earned per criterion, and the score they add up to. Scroll sideways for the full row; the city stays put. Rows from before the numbers were kept show the score and the price points only.`;
   render();
 }
 
 async function main() {
-  const [index, latest] = await Promise.all([getJSON("data/history/index.json"), getJSON("data/latest.json")]);
+  const { scan, nothingPublished } = await loadScan();
+  const { latest, history: index } = scan || {};
   const bd = ((latest && latest.windows) || []).find((w) => w.breakdown);
   if (bd) MAX = Object.fromEntries(bd.breakdown.filter((b) => b.max).map((b) => [b.key, b.max]));
   const sel = $("day");
+  if (!scan && !nothingPublished) {
+    sel.replaceChildren(el("option", { text: "No connection" }));
+    sel.disabled = true;
+    $("hint").textContent = "The scoring table could not be loaded, and no copy is saved on this device yet. The page keeps trying while it is open.";
+    $("wrap").hidden = true;
+    return;
+  }
   if (!index || !index.length) {
     sel.replaceChildren(el("option", { text: "No scan yet" }));
     sel.disabled = true;
     $("tbl").tBodies[0].replaceChildren(el("tr", {}, el("td", { colspan: COLUMNS.length, class: "empty-cell",
       text: "No scoring table yet. The first scan after this page went live writes one, at 04:17 Calgary." })));
     $("hint").textContent = "Each scan writes a table of every trip it logged: the evidence behind each number, the points per criterion, and the score.";
-    $("dl").hidden = true;
     return;
   }
   sel.replaceChildren(...index.map((d) => el("option", { value: d.date, text: `${dayOf(d.date)} · ${d.rows} trips` })));
   const wanted = new URLSearchParams(location.search).get("day");
   if (index.some((d) => d.date === wanted)) sel.value = wanted;
   const paths = Object.fromEntries(index.map((d) => [d.date, d.path]));
-  const pick = () => { history.replaceState(null, "", `?day=${sel.value}`); load(sel.value, paths[sel.value]); };
-  sel.addEventListener("change", pick);
+  const show = () => load(sel.value, paths[sel.value]);
+  sel.addEventListener("change", () => {
+    history.replaceState(null, "", sel.value === index[0].date ? location.pathname : `?day=${sel.value}`);
+    show();
+  });
   $("sort").addEventListener("change", render);
   $("q").addEventListener("input", render);
-  pick();
+  show();
 }
 
 main();

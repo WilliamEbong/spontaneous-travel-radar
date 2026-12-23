@@ -19,7 +19,7 @@ on:
         default: "false"
   push:
     branches: [main]
-    paths: ["index.html", "table.html", "site/**", "data/digests/**", "data/latest.json"]   # the daily routine's note and the PC's scan (run-scan.ps1) show up the same morning
+    paths: ["index.html", "table.html", "sw.js", "site/**", "data/digests/**", "data/latest.json"]   # the daily routine's note and the PC's scan (run-scan.ps1) show up the same morning
 
 concurrency:   # Pages-only pushes get their own queue so they never cancel a waiting scan
   group: ${{ github.event_name == 'push' && 'pages' || 'scan' }}
@@ -71,6 +71,8 @@ jobs:
           python -m radar.publish scan "chore: data scan $(date -u +%F)"
       - name: Drop the fetch cache from the site
         run: rm -rf data/cache
+      - name: Stamp the app cache with the page files' version
+        run: sed -i "s/travel-radar-shell-dev/travel-radar-shell-$(git ls-files -s index.html table.html sw.js site | sha256sum | cut -c1-12)/" sw.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
