@@ -6,6 +6,7 @@ the GitHub workflow is the fallback.
 .DESCRIPTION
 -Install makes a clone of its own in ~\radar-scan with its own Python environment and .env, then registers the daily
 Windows task. Run without -Install (what the task does), it brings that clone up to date, scans and pushes.
+A healthy scan is run twice: the day's cache answers the second run, which asks Google only for what the first missed.
 An unhealthy scan never replaces a scan that was published while it ran.
 The log of the last run is ~\radar-scan.log.
 
@@ -62,6 +63,8 @@ try {
     if ($LASTEXITCODE -eq 0) { return }
     $scan = @('-m', 'radar.main', 'scan') + ($ScanArgs -split ' ' -ne '')
     Invoke-Checked $python @scan
+    & $python scripts\watchdog.py --scan
+    if ($LASTEXITCODE -eq 0) { Invoke-Checked $python @scan }
     Invoke-Checked git add data hits
     Invoke-Checked git commit --quiet -m "chore: data scan $(Get-Date -Format yyyy-MM-dd) (pc)"
     & $python scripts\watchdog.py --scan
