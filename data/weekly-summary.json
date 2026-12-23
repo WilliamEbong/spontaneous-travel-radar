@@ -1,37 +1,19 @@
 {
- "generated": "2026-12-22T10:58:38+00:00",
+ "generated": "2026-12-23T10:45:42+00:00",
  "period": [
-  "2026-12-15",
-  "2026-12-22"
+  "2026-12-16",
+  "2026-12-23"
  ],
- "scan_days": 2,
+ "scan_days": 1,
  "history_days_total": 38,
  "passes": {
-  "candidates": 6,
+  "candidates": 3,
   "awaiting_pass3": 0,
   "near_misses": 1,
-  "hits": 5,
-  "pass2_lookups": 12
+  "hits": 2,
+  "pass2_lookups": 6
  },
  "hits": [
-  {
-   "id": "2026-12-15_palm_springs_2027-01-29_fri-off",
-   "final_score": 86,
-   "total_cad": 1287.4,
-   "trip_class": "dayoff"
-  },
-  {
-   "id": "2026-12-15_san_diego_2027-01-29_fri-off",
-   "final_score": 84,
-   "total_cad": 1302.8,
-   "trip_class": "dayoff"
-  },
-  {
-   "id": "2026-12-15_san_francisco_2027-02-26_fri-off",
-   "final_score": 87,
-   "total_cad": 1205.6,
-   "trip_class": "dayoff"
-  },
   {
    "id": "2026-12-16_denver_2027-03-12_fri-off",
    "final_score": 81,
@@ -55,141 +37,121 @@
  ],
  "ladder_distribution": {
   "austin": {
-   "exceptional": 2,
-   "above": 5,
-   "typical": 2
+   "typical": 2,
+   "above": 1
   },
   "boston": {
-   "above": 4,
-   "exceptional": 1,
-   "typical": 2
+   "typical": 1,
+   "above": 1
   },
   "chicago": {
-   "above": 5,
-   "typical": 2,
-   "good": 2,
-   "exceptional": 1
+   "exceptional": 1,
+   "above": 1,
+   "good": 1,
+   "typical": 1
   },
   "denver": {
-   "good": 4,
-   "typical": 1,
-   "exceptional": 4,
-   "above": 9
+   "good": 2,
+   "exceptional": 2,
+   "above": 3
   },
   "las_vegas": {
-   "exceptional": 3,
-   "typical": 1,
-   "good": 5,
-   "above": 3
+   "good": 1,
+   "above": 1,
+   "exceptional": 1
   },
   "los_angeles": {
-   "good": 2,
-   "exceptional": 3,
-   "typical": 2,
-   "above": 3
+   "typical": 1,
+   "exceptional": 1,
+   "above": 1
   },
   "mexico_city": {
-   "typical": 2,
-   "good": 2,
-   "above": 4
+   "good": 1,
+   "typical": 1,
+   "above": 2
   },
   "montreal": {
-   "above": 8,
-   "typical": 4
+   "typical": 4,
+   "above": 2
   },
   "nashville": {
-   "exceptional": 2,
-   "above": 5,
-   "good": 1,
-   "typical": 1
+   "typical": 1,
+   "above": 3
   },
   "new_orleans": {
-   "typical": 2,
-   "above": 4
+   "above": 1
   },
   "new_york": {
-   "typical": 5,
-   "good": 1,
-   "above": 6
-  },
-  "palm_springs": {
-   "exceptional": 1,
-   "good": 1,
-   "above": 3,
-   "typical": 3
-  },
-  "portland": {
-   "above": 7,
+   "above": 2,
    "typical": 1
   },
+  "palm_springs": {
+   "above": 1,
+   "typical": 1
+  },
+  "portland": {
+   "above": 3
+  },
   "quebec_city": {
-   "exceptional": 2,
-   "above": 7,
+   "above": 2,
    "typical": 1
   },
   "san_diego": {
-   "exceptional": 2,
-   "good": 3,
-   "above": 3,
+   "exceptional": 1,
+   "good": 1,
    "typical": 1
   },
   "san_francisco": {
-   "good": 3,
-   "exceptional": 3,
-   "typical": 2
+   "good": 2,
+   "typical": 1
   },
   "seattle": {
-   "exceptional": 2,
-   "above": 5,
+   "above": 1,
    "good": 1
   },
   "toronto": {
-   "exceptional": 3,
-   "above": 3,
-   "good": 1,
-   "typical": 3
+   "typical": 3,
+   "above": 1
   },
   "vancouver": {
-   "good": 5,
-   "exceptional": 1,
-   "typical": 10,
-   "above": 8
+   "typical": 6,
+   "above": 3,
+   "good": 1
   },
   "washington_dc": {
-   "exceptional": 2,
-   "typical": 2,
-   "above": 6
+   "typical": 1,
+   "above": 2
   }
  },
  "share_of_typical": {
   "austin": {
-   "min": 0.729,
+   "min": 0.8885,
    "p25": 0.8885,
-   "p50": 0.9607
+   "p50": 0.894
   },
   "boston": {
-   "min": 0.777,
-   "p25": 0.9135,
+   "min": 0.9309,
+   "p25": 0.9309,
    "p50": 1.0364
   },
   "chicago": {
    "min": 0.7654,
-   "p25": 0.8359,
-   "p50": 1.0371
+   "p25": 0.8338,
+   "p50": 0.8738
   },
   "denver": {
    "min": 0.664,
-   "p25": 0.7713,
-   "p50": 0.9949
+   "p25": 0.6641,
+   "p50": 0.8227
   },
   "las_vegas": {
-   "min": 0.7485,
-   "p25": 0.815,
-   "p50": 0.8579
+   "min": 0.7759,
+   "p25": 0.7759,
+   "p50": 0.8334
   },
   "los_angeles": {
    "min": 0.699,
-   "p25": 0.732,
+   "p25": 0.699,
    "p50": 0.8758
   },
   "mexico_city": {
@@ -199,378 +161,253 @@
   },
   "montreal": {
    "min": 0.9096,
-   "p25": 0.965,
-   "p50": 1.0648
+   "p25": 0.914,
+   "p50": 0.965
   },
   "nashville": {
-   "min": 0.7196,
-   "p25": 0.8938,
-   "p50": 0.9753
+   "min": 0.9373,
+   "p25": 1.0754,
+   "p50": 1.1397
   },
   "new_orleans": {
-   "min": 0.9209,
-   "p25": 0.9243,
+   "min": 1.006,
+   "p25": 1.006,
    "p50": 1.006
   },
   "new_york": {
-   "min": 0.8852,
-   "p25": 0.8953,
+   "min": 0.924,
+   "p25": 0.924,
    "p50": 0.9861
   },
   "palm_springs": {
-   "min": 0.7006,
-   "p25": 0.8489,
-   "p50": 0.9208
+   "min": 0.9208,
+   "p25": 0.9208,
+   "p50": 0.97
   },
   "portland": {
-   "min": 0.9411,
-   "p25": 0.9949,
-   "p50": 1.0814
+   "min": 0.9901,
+   "p25": 0.9901,
+   "p50": 1.0923
   },
   "quebec_city": {
-   "min": 0.8154,
+   "min": 0.9504,
    "p25": 0.9504,
-   "p50": 1.0985
+   "p50": 1.2317
   },
   "san_diego": {
    "min": 0.6676,
-   "p25": 0.773,
-   "p50": 0.8087
+   "p25": 0.6676,
+   "p50": 0.773
   },
   "san_francisco": {
-   "min": 0.6554,
-   "p25": 0.6779,
-   "p50": 0.7615
+   "min": 0.7615,
+   "p25": 0.7615,
+   "p50": 0.7842
   },
   "seattle": {
-   "min": 0.7323,
+   "min": 0.8093,
    "p25": 0.8093,
    "p50": 1.0388
   },
   "toronto": {
-   "min": 0.7515,
-   "p25": 0.7515,
-   "p50": 0.9327
+   "min": 0.9311,
+   "p25": 0.9327,
+   "p50": 0.9482
   },
   "vancouver": {
-   "min": 0.7621,
-   "p25": 0.8427,
-   "p50": 0.8645
+   "min": 0.8216,
+   "p25": 0.8486,
+   "p50": 0.8693
   },
   "washington_dc": {
-   "min": 0.6972,
-   "p25": 0.901,
-   "p50": 1.0055
+   "min": 0.9262,
+   "p25": 0.9262,
+   "p50": 1.0313
   }
  },
  "price_pp": {
   "austin": {
-   "min": 482,
-   "p10": 486,
-   "p25": 637,
-   "p50": 756,
-   "p90": 1665
+   "min": 637,
+   "p10": 637,
+   "p25": 645,
+   "p50": 650,
+   "p90": 1616
   },
   "boston": {
-   "min": 660,
-   "p10": 660,
+   "min": 812,
+   "p10": 812,
    "p25": 812,
-   "p50": 942,
-   "p90": 1068
+   "p50": 954,
+   "p90": 954
   },
   "chicago": {
    "min": 511,
-   "p10": 512,
+   "p10": 511,
    "p25": 570,
-   "p50": 720,
-   "p90": 1068
+   "p50": 647,
+   "p90": 744
   },
   "denver": {
    "min": 461,
-   "p10": 487,
-   "p25": 531,
+   "p10": 488,
+   "p25": 506,
    "p50": 684,
    "p90": 1141
   },
   "las_vegas": {
-   "min": 438,
-   "p10": 446,
-   "p25": 482,
+   "min": 469,
+   "p10": 469,
+   "p25": 500,
    "p50": 538,
    "p90": 1028
   },
   "los_angeles": {
    "min": 424,
-   "p10": 448,
-   "p25": 450,
-   "p50": 559,
-   "p90": 902
+   "p10": 424,
+   "p25": 530,
+   "p50": 604,
+   "p90": 968
   },
   "mexico_city": {
    "min": 1004,
-   "p10": 1021,
-   "p25": 1096,
-   "p50": 1194,
-   "p90": 1358
+   "p10": 1004,
+   "p25": 1081,
+   "p50": 1272,
+   "p90": 1600
   },
   "montreal": {
    "min": 618,
-   "p10": 636,
-   "p25": 659,
-   "p50": 778,
+   "p10": 618,
+   "p25": 636,
+   "p50": 659,
    "p90": 944
   },
   "nashville": {
-   "min": 445,
-   "p10": 448,
-   "p25": 626,
-   "p50": 688,
-   "p90": 831
+   "min": 626,
+   "p10": 626,
+   "p25": 688,
+   "p50": 772,
+   "p90": 1016
   },
   "new_orleans": {
-   "min": 952,
-   "p10": 952,
-   "p25": 1058,
-   "p50": 1099,
-   "p90": 1293
+   "min": 1186,
+   "p10": 1186,
+   "p25": 1186,
+   "p50": 1186,
+   "p90": 1186
   },
   "new_york": {
-   "min": 852,
-   "p10": 874,
-   "p25": 892,
-   "p50": 996,
-   "p90": 1104
+   "min": 925,
+   "p10": 925,
+   "p25": 934,
+   "p50": 984,
+   "p90": 1373
   },
   "palm_springs": {
-   "min": 449,
-   "p10": 500,
-   "p25": 575,
-   "p50": 732,
-   "p90": 960
+   "min": 732,
+   "p10": 732,
+   "p25": 732,
+   "p50": 785,
+   "p90": 785
   },
   "portland": {
-   "min": 632,
-   "p10": 632,
+   "min": 678,
+   "p10": 678,
    "p25": 678,
-   "p50": 748,
-   "p90": 800
+   "p50": 762,
+   "p90": 762
   },
   "quebec_city": {
-   "min": 693,
-   "p10": 693,
+   "min": 840,
+   "p10": 840,
    "p25": 840,
-   "p50": 914,
+   "p50": 1098,
    "p90": 1164
   },
   "san_diego": {
-   "min": 476,
+   "min": 482,
    "p10": 482,
-   "p25": 584,
-   "p50": 702,
-   "p90": 1000
+   "p25": 482,
+   "p50": 584,
+   "p90": 702
   },
   "san_francisco": {
-   "min": 341,
-   "p10": 356,
-   "p25": 367,
-   "p50": 450,
+   "min": 450,
+   "p10": 450,
+   "p25": 476,
+   "p50": 476,
    "p90": 528
   },
   "seattle": {
-   "min": 467,
-   "p10": 467,
+   "min": 533,
+   "p10": 533,
    "p25": 533,
-   "p50": 704,
-   "p90": 854
+   "p50": 690,
+   "p90": 704
   },
   "toronto": {
-   "min": 382,
-   "p10": 382,
-   "p25": 431,
-   "p50": 548,
-   "p90": 699
+   "min": 496,
+   "p10": 498,
+   "p25": 508,
+   "p50": 656,
+   "p90": 819
   },
   "vancouver": {
-   "min": 237,
-   "p10": 252,
-   "p25": 282,
+   "min": 269,
+   "p10": 282,
+   "p25": 284,
    "p50": 289,
-   "p90": 570
+   "p90": 520
   },
   "washington_dc": {
-   "min": 541,
-   "p10": 541,
-   "p25": 753,
-   "p50": 850,
-   "p90": 936
+   "min": 753,
+   "p10": 753,
+   "p25": 881,
+   "p50": 936,
+   "p90": 968
   }
  },
  "nonstop_share": {
   "austin": 0.0,
   "boston": 0.0,
-  "chicago": 0.07,
-  "denver": 0.48,
-  "las_vegas": 0.36,
-  "los_angeles": 0.14,
+  "chicago": 0.0,
+  "denver": 0.4,
+  "las_vegas": 0.5,
+  "los_angeles": 0.25,
   "mexico_city": 0.0,
-  "montreal": 0.22,
+  "montreal": 0.14,
   "nashville": 0.0,
   "new_orleans": 0.0,
-  "new_york": 0.11,
-  "palm_springs": 0.1,
+  "new_york": 0.0,
+  "palm_springs": 0.0,
   "portland": 0.0,
   "quebec_city": 0.0,
-  "san_diego": 0.1,
-  "san_francisco": 0.18,
-  "seattle": 0.18,
-  "toronto": 0.58,
+  "san_diego": 0.0,
+  "san_francisco": 0.2,
+  "seattle": 0.0,
+  "toronto": 0.18,
   "vancouver": 1.0,
   "washington_dc": 0.0
  },
  "request_health": {
-  "queries_planned": 642,
-  "queries_answered": 20,
-  "queries_attempted": 198,
+  "queries_planned": 578,
+  "queries_answered": 2,
+  "queries_attempted": 88,
   "budget_max": 900,
-  "coverage_pct": 3.1,
+  "coverage_pct": 0.3,
   "cache_hits": 0,
-  "budget_skipped": 537,
-  "fetch_error_count": 85,
+  "budget_skipped": 534,
+  "fetch_error_count": 42,
   "fetch_errors": [
    {
     "route": "YYC-SFO",
-    "day": "2026-12-25",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "YYC-YVR",
-    "day": "2026-12-25",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change): 83927 chars, ds scripts [none], title 'Verifying...'"
-   },
-   {
-    "route": "YYC-SEA",
-    "day": "2026-12-25",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "YYC-LAS",
-    "day": "2026-12-25",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change): 1365668 chars, ds scripts [ds:0], title 'Google Flights'"
-   },
-   {
-    "route": "YYC-PDX",
-    "day": "2026-12-25",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "YYC-DEN",
-    "day": "2026-12-25",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "YYC-PSP",
-    "day": "2026-12-25",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "YYC-SFO",
-    "day": "2026-12-26",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "SFO-YYC",
-    "day": "2026-12-26",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "YYC-YVR",
-    "day": "2026-12-26",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change): 1365179 chars, ds scripts [ds:0], title 'Google Flights'"
-   },
-   {
-    "route": "YVR-YYC",
-    "day": "2026-12-26",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "YYC-SEA",
-    "day": "2026-12-26",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change): 1365451 chars, ds scripts [ds:0], title 'Google Flights'"
-   },
-   {
-    "route": "YYC-LAS",
-    "day": "2026-12-26",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "LAS-YYC",
-    "day": "2026-12-26",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change): 83825 chars, ds scripts [none], title 'Verifying...'"
-   },
-   {
-    "route": "YYC-PDX",
-    "day": "2026-12-26",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 3], expected 4 or more"
-   },
-   {
-    "route": "PDX-YYC",
-    "day": "2026-12-26",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "DEN-YYC",
-    "day": "2026-12-26",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "YYC-PSP",
-    "day": "2026-12-26",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "PSP-YYC",
-    "day": "2026-12-26",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "SFO-YYC",
-    "day": "2026-12-27",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "YVR-YYC",
-    "day": "2026-12-27",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "SEA-YYC",
-    "day": "2026-12-27",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "LAS-YYC",
-    "day": "2026-12-27",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "PDX-YYC",
-    "day": "2026-12-27",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "DEN-YYC",
-    "day": "2026-12-27",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
-   },
-   {
-    "route": "PSP-YYC",
-    "day": "2026-12-27",
+    "day": "2027-01-01",
     "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
    },
    {
     "route": "YYC-YVR",
     "day": "2027-01-01",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 3], expected 4 or more"
+    "error": "FetchError: no data script in page (blocked, consent page or layout change): 85245 chars, ds scripts [none], title 'Verifying...'"
    },
    {
     "route": "YYC-SEA",
@@ -603,14 +440,24 @@
     "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
    },
    {
+    "route": "SFO-YYC",
+    "day": "2027-01-02",
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
     "route": "YYC-YVR",
     "day": "2027-01-02",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change): 83899 chars, ds scripts [none], title 'Verifying...'"
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
+    "route": "YVR-YYC",
+    "day": "2027-01-02",
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
    },
    {
     "route": "YYC-SEA",
     "day": "2027-01-02",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+    "error": "FetchError: no data script in page (blocked, consent page or layout change): 85538 chars, ds scripts [none], title 'Verifying...'"
    },
    {
     "route": "SEA-YYC",
@@ -618,14 +465,9 @@
     "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
    },
    {
-    "route": "YYC-LAS",
-    "day": "2027-01-02",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 3], expected 4 or more"
-   },
-   {
     "route": "LAS-YYC",
     "day": "2027-01-02",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change): 1365291 chars, ds scripts [ds:0], title 'Google Flights'"
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
    },
    {
     "route": "YYC-PDX",
@@ -650,22 +492,32 @@
    {
     "route": "YYC-PSP",
     "day": "2027-01-02",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change): 83892 chars, ds scripts [none], title 'Verifying...'"
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
+    "route": "PSP-YYC",
+    "day": "2027-01-02",
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
    },
    {
     "route": "SFO-YYC",
     "day": "2027-01-03",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+    "error": "FetchError: no data script in page (blocked, consent page or layout change): 1363987 chars, ds scripts [ds:0], title 'Google Flights'"
    },
    {
     "route": "YVR-YYC",
     "day": "2027-01-03",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 3], expected 4 or more"
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
    },
    {
     "route": "SEA-YYC",
     "day": "2027-01-03",
-    "error": "FetchError: no data script in page (blocked, consent page or layout change): 83927 chars, ds scripts [none], title 'Verifying...'"
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
+    "route": "LAS-YYC",
+    "day": "2027-01-03",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change): 85461 chars, ds scripts [none], title 'Verifying...'"
    },
    {
     "route": "PDX-YYC",
@@ -680,10 +532,80 @@
    {
     "route": "PSP-YYC",
     "day": "2027-01-03",
-    "error": "FetchError: payload layout changed: 2 parts [list 4, list 3], expected 4 or more"
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
+    "route": "YYC-YVR",
+    "day": "2027-01-08",
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
+    "route": "YYC-SEA",
+    "day": "2027-01-08",
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
+    "route": "YYC-LAS",
+    "day": "2027-01-08",
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
+    "route": "YYC-PDX",
+    "day": "2027-01-08",
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
+    "route": "YYC-DEN",
+    "day": "2027-01-08",
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
+    "route": "YYC-PSP",
+    "day": "2027-01-08",
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
    },
    {
     "route": "YYC-SFO",
+    "day": "2027-01-09",
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
+    "route": "SFO-YYC",
+    "day": "2027-01-09",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change): 85523 chars, ds scripts [none], title 'Verifying...'"
+   },
+   {
+    "route": "YYC-YVR",
+    "day": "2027-01-09",
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
+    "route": "YVR-YYC",
+    "day": "2027-01-09",
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
+    "route": "YYC-SEA",
+    "day": "2027-01-09",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change): 1365567 chars, ds scripts [ds:0], title 'Google Flights'"
+   },
+   {
+    "route": "SEA-YYC",
+    "day": "2027-01-09",
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
+    "route": "YYC-LAS",
+    "day": "2027-01-09",
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
+    "route": "LAS-YYC",
+    "day": "2027-01-09",
+    "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
+   },
+   {
+    "route": "YYC-PDX",
     "day": "2027-01-09",
     "error": "FetchError: payload layout changed: 2 parts [list 4, list 1], expected 4 or more"
    }
@@ -691,9 +613,9 @@
   "blocked": true,
   "no_nonstop": [
    "san_francisco",
-   "portland"
+   "las_vegas"
   ],
-  "windows": 26,
+  "windows": 25,
   "city_windows_with_trips": 0,
   "history_rows": 0,
   "funnel": {
@@ -705,15 +627,15 @@
     "trips_worth_flying": 0
    },
    "weekend": {
-    "empty_answers": 14,
-    "legs": 18,
-    "legs_in_window": 13,
+    "empty_answers": 2,
+    "legs": 0,
+    "legs_in_window": 0,
     "trips": 0,
     "trips_worth_flying": 0
    }
   },
-  "error_status_answers": 9,
-  "error_pause_min": 4.3,
+  "error_status_answers": 2,
+  "error_pause_min": 1.0,
   "retry_wait_min": 15.0,
   "waits_cut_min": 0.0,
   "candidates": 0,
@@ -722,6 +644,6 @@
   "serpapi_used_this_month": 80,
   "serpapi_cap": 200,
   "host": "github-actions",
-  "duration_s": 2213
+  "duration_s": 1429
  }
 }
