@@ -51,6 +51,19 @@ def test_changed_payload_names_each_part():
         parse_items(page)
 
 
+def test_short_payload_names_what_is_inside_each_part():
+    page = ('<html><script class="ds:1">AF_initDataCallback({key: "ds:1", '
+            'data:[[[1],null,"abc",7],[[2,3,4]]], sideChannel: {}});</script></html>')
+    with pytest.raises(FetchError, match=r"2 parts \[list 4, list 1\], expected 4 or more; "
+                                         r"inside \[list 1, null, str 3, int \| list 3\]"):
+        parse_items(page)
+    long = ",".join(f"[{','.join(['1'] * 9)}]" for _ in range(3))
+    page = f'<html><script class="ds:1">AF_initDataCallback({{key: "ds:1", data:[{long}], sideChannel: {{}}}});</script></html>'
+    with pytest.raises(FetchError) as e:
+        parse_items(page)
+    assert len("FetchError: " + str(e.value)) <= 200   # fits the scan's 200-char error record whole
+
+
 def test_page_without_ds1_names_title_and_scripts():
     page = ('<html><head><title>Google  Flights - Find Cheap Flights</title></head>'
             '<script class="ds:0">x</script><script class="ds:2">y</script><body>z</body></html>')
