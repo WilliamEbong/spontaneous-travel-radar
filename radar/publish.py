@@ -3,7 +3,7 @@
 python -m radar.publish sync                 # publish a scan left over from an earlier run, then match origin/main
 python -m radar.publish scan "<message>"     # commit data/ and hits/ and publish them
 
-A finished scan is held under PENDING until its push is confirmed. Every attempt starts from the newest origin/main and
+A finished scan is held under PENDING before anything is reset, and until its push is confirmed. Every attempt starts from the newest origin/main and
 adds the scan's files to it: the better scan's board wins, a file someone else changed meanwhile stays theirs, and the
 lists and summaries are rebuilt. That reset is allowed only on GitHub or in a clone run-scan.ps1 -Install marked. Standard library only, so it still runs on GitHub when the install step failed.
 """
@@ -11,6 +11,7 @@ import json
 import os
 import subprocess
 import sys
+import tempfile
 import time
 from pathlib import Path, PurePosixPath
 
@@ -27,13 +28,15 @@ CHOOSES_A_REPOSITORY = {"GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_COMMO
                         "GIT_ALTERNATE_OBJECT_DIRECTORIES", "GIT_NAMESPACE", "GIT_PREFIX"}
 
 
-def run(root, *args) -> subprocess.CompletedProcess:
+def run(root, *args, index: str | None = None) -> subprocess.CompletedProcess:
     env = {k: v for k, v in os.environ.items() if k.upper() not in CHOOSES_A_REPOSITORY}
+    if index:
+        env["GIT_INDEX_FILE"] = index
     return subprocess.run(["git", *args], cwd=root, env=env, capture_output=True)
 
 
-def git(root, *args) -> str:
-    done = run(root, *args)
+def git(root, *args, index: str | None = None) -> str:
+    done = run(root, *args, index=index)
     if done.returncode:
         raise RuntimeError(f"git {' '.join(args)}: {done.stderr.decode(errors='replace').strip()}")
     return done.stdout.decode().strip()
@@ -134,20 +137,31 @@ def publish(root, scan: str | None) -> int:
     return 1
 
 
+def hold(root, message: str) -> str | None:
+    """Commit data/ and hits/ as they are on disk to PENDING, without the clone's own index or branch."""
+    with tempfile.TemporaryDirectory() as folder:
+        index = str(Path(folder) / "index")
+        git(root, "read-tree", "HEAD", index=index)
+        git(root, "add", "data", "hits", index=index)
+        tree = git(root, "write-tree", index=index)
+    if tree == git(root, "rev-parse", "HEAD^{tree}"):
+        return None
+    git(root, "update-ref", PENDING, git(root, "commit-tree", tree, "-p", "HEAD", "-m", message))
+    return pending(root)
+
+
 def sync(root=".") -> int:
     require_own_clone(root)
-    return publish(root, pending(root))
+    return publish(root, pending(root) or hold(root, "chore: data scan (recovered)"))
 
 
 def publish_scan(root, message: str) -> int:
     require_own_clone(root)
-    git(root, "add", "data", "hits")
-    if run(root, "diff", "--cached", "--quiet").returncode == 0:
+    scan = hold(root, message)
+    if not scan:
         print("nothing to publish")
         return 0
-    git(root, "commit", "-m", message)
-    git(root, "update-ref", PENDING, "HEAD")
-    return publish(root, pending(root))
+    return publish(root, scan)
 
 
 def main(argv: list[str]) -> int:

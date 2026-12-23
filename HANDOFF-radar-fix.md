@@ -18,3 +18,9 @@ minutes apart. Whether Windows applies that when the script exits with an error 
 
 Rehearsal scripts are in the shared notes folder, `radar-rehearsal/`: `make-rig.sh`, `guard.sh`, `install.ps1`,
 `offline-start.sh` and `github-side.sh`.
+
+## Known limits of publishing (accepted 2026-12-23)
+
+- When an unpublished scan from an earlier day is recovered, that day's history is compared by row count. A better PC scan
+  can lose to a weaker GitHub scan of the same day when both have the same number of rows.
+- If all six publishing attempts fail on GitHub's runner, that fallback scan is lost with the runner.

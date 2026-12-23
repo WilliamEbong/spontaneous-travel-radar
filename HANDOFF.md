@@ -198,10 +198,16 @@ tap. `table.html`: any day's scoring table, sort, filter, download.
   delete that day's cache. The scan drops `data/cache/` before uploading the site.
 - Give William times in Calgary local time; the logs and GitHub use UTC.
 
+## Known limits of publishing (accepted 2026-12-23)
+
+- When an unpublished scan from an earlier day is recovered, that day's history is compared by row count. A better PC scan
+  can lose to a weaker GitHub scan of the same day when both have the same number of rows.
+- If all six publishing attempts fail on GitHub's runner, that fallback scan is lost with the runner.
+
 ## How to verify
 
 ```
-.venv\Scripts\python -m pytest -q                                   # 225 tests; no network
+.venv\Scripts\python -m pytest -q                                   # 229 tests; no network
 python scripts\backtest.py                                          # the hindsight score now, offline
 python scripts\tune_loop.py --surface                               # what the loop may change
 gh run list -R WilliamEbong/spontaneous-travel-radar --limit 3       # scan ran? how long? failed?

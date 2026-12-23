@@ -186,3 +186,21 @@ def test_a_clone_that_points_at_another_folder_is_refused(hosts):
     with pytest.raises(SystemExit, match="not a radar scan clone"):
         publish.sync(pc)
     assert (owner / "data/latest.json").read_text() == "unsaved work"
+
+
+def test_a_scan_that_could_not_be_staged_is_published_by_the_next_run(hosts):
+    pc, _, origin = hosts
+    write_scan(pc, "2026-12-23", GOOD, "pc")
+    lock = pc / ".git/index.lock"
+    lock.touch()
+    with pytest.raises(RuntimeError, match="index.lock"):
+        publish.publish_scan(pc, "chore: data scan")
+    lock.unlink()
+    assert publish.sync(pc) == 0 and host(origin) == "pc"
+
+
+def test_a_scan_that_stopped_before_publishing_is_published_by_the_next_run(hosts):
+    pc, _, origin = hosts
+    write_scan(pc, "2026-12-23", GOOD, "pc")
+    assert publish.sync(pc) == 0
+    assert host(origin) == "pc" and git(origin, "log", "-1", "--format=%s", "main").startswith("chore: data scan")
