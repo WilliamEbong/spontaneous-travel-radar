@@ -1,0 +1,448 @@
+{
+ "id": "2026-12-23_toronto_2027-03-27_mon-off",
+ "scan_date": "2026-12-23",
+ "created": "2026-12-23T18:44:43+00:00",
+ "mode": "dry-run",
+ "stage": "candidate",
+ "status": "awaiting_pass3",
+ "drop_reason": null,
+ "is_hit": false,
+ "city": "toronto",
+ "city_name": "Toronto",
+ "window_id": "2027-03-27_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-03-27",
+  "check_out": "2027-03-28",
+  "nights": 1
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "YYZ",
+   "dep": "2027-03-27T00:45:00-06:00",
+   "arr": "2027-03-27T06:40:00-04:00",
+   "airlines": [
+    "F8"
+   ],
+   "flight_numbers": [
+    "F8 628"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 235,
+   "price_cad_2pax": 333
+  },
+  "back": {
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-03-28T21:05:00-04:00",
+   "arr": "2027-03-28T23:45:00-06:00",
+   "airlines": [
+    "F8"
+   ],
+   "flight_numbers": [
+    "F8 629"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 280,
+   "price_cad_2pax": 373
+  },
+  "cad_2pax": 706,
+  "price_pp": 353
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 382,
+  "good": 456,
+  "typical": 516,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 1291.0,
+ "transfers_cad": 52,
+ "conv_pts": 10,
+ "hours_on_ground": 23.9,
+ "airport_to_core_min": 30,
+ "weather": {
+  "score": 4.4,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 23.9,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   0
+  ],
+  "layover_min": 0,
+  "airport_to_core_min": 30,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "non-stop both ways (10)",
+   "airport 30 min from downtown",
+   "no car needed",
+   "lands 06:40"
+  ],
+  "city_name": "Toronto",
+  "rank": 8,
+  "nights": 1,
+  "weather": {
+   "score": 4.3999999999999995,
+   "source": "normals",
+   "highs": [
+    4.7,
+    4.7,
+    4.7
+   ],
+   "precip": [
+    43.333333333333336,
+    43.333333333333336,
+    43.333333333333336
+   ],
+   "months": [
+    "March"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 382,
+   "good": 456,
+   "typical": 516
+  }
+ },
+ "pass1": {
+  "score": 86,
+  "components": {
+   "price": 44.01,
+   "time": 15.43,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 4.4
+  },
+  "lodging_cad": 155.25,
+  "lodging_source": "estimate",
+  "total_cad": 913.25,
+  "share": 0.7074,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 44.01,
+    "max": 45,
+    "input": "complete trip $913 for two, 71% of what this route normally costs (~$1,291)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 4.4,
+    "max": 10,
+    "input": "March normals: highs 5 \u00b0C, rain on 13 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "TOOR Hotel - JDV by Hyatt",
+    "link": "https://www.hyatt.com/jdv-by-hyatt/en-US/torzt-jdv-toor-hotel?src=corp_lclb_google_seo_torzt&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "total": 189.0,
+    "currency": "CAD",
+    "total_cad": 189,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 158,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 0.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 82,
+    "trip_total_cad": 947
+   },
+   {
+    "kind": "rental",
+    "name": "Home in Downtown - Double Room",
+    "link": "",
+    "total": 192.0,
+    "currency": "CAD",
+    "total_cad": 192,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 192,
+    "rating": 5.0,
+    "stars": null,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire house, Sleeps 2",
+    "trip_score": 82,
+    "trip_total_cad": 950
+   },
+   {
+    "kind": "hotel",
+    "name": "Margie Townhome Suites",
+    "link": "",
+    "total": 204.0,
+    "currency": "CAD",
+    "total_cad": 204,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 167,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 0.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "1:00 PM",
+    "trip_score": 81,
+    "trip_total_cad": 962
+   },
+   {
+    "kind": "rental",
+    "name": "Cozy holiday home - One-Bedroom Apartment",
+    "link": "https://www.bluepillow.com/search/65ca10f2671b07d23c6d19a8?dest=bkng&cat=Apartment&p_id=589df5667c00cb10c8da5770&language=en",
+    "total": 209.0,
+    "currency": "CAD",
+    "total_cad": 209,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 209,
+    "rating": 4.3,
+    "stars": null,
+    "km": 0.9,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 80,
+    "trip_total_cad": 967
+   },
+   {
+    "kind": "rental",
+    "name": "Spacious Room with Ensuite Bathroom near Subway, Koreatown UofT - Superior Queen Room",
+    "link": "",
+    "total": 212.0,
+    "currency": "CAD",
+    "total_cad": 212,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 212,
+    "rating": 4.9,
+    "stars": null,
+    "km": 2.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire house, Sleeps 2",
+    "trip_score": 80,
+    "trip_total_cad": 970
+   },
+   {
+    "kind": "hotel",
+    "name": "The Anndore House - JDV by Hyatt",
+    "link": "https://www.hyatt.com/jdv-by-hyatt/en-US/torjd-the-anndore-house?src=corp_lclb_google_seo_torjd&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "total": 217.0,
+    "currency": "CAD",
+    "total_cad": 217,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 183,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 1.7,
+    "fringe": false,
+    "deal": "17% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 79,
+    "trip_total_cad": 975
+   },
+   {
+    "kind": "hotel",
+    "name": "Novotel Toronto Centre",
+    "link": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=0931&merchantid=seo-maps-CA-0931&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+    "total": 219.0,
+    "currency": "CAD",
+    "total_cad": 219,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 183,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 79,
+    "trip_total_cad": 977
+   },
+   {
+    "kind": "rental",
+    "name": "Dragon Gate Inn - Deluxe 2 Queen Beds",
+    "link": "https://www.freecancellations.com/search/F2giQ1NRTCEAXFIBVVhYTQ8KVko1TF0R?lat=43.65172&lng=-79.4076&language=en",
+    "total": 230.0,
+    "currency": "CAD",
+    "total_cad": 230,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 230,
+    "rating": 4.9,
+    "stars": null,
+    "km": 2.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Sleeps 6, 15 bedrooms",
+    "trip_score": 78,
+    "trip_total_cad": 988
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 40.53,
+   "time": 15.43,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 4.4
+  },
+  "score": 82,
+  "total_cad": 947,
+  "share": 0.7335,
+  "lodging_cad": 189,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 40.53,
+    "max": 45,
+    "input": "complete trip $947 for two, 73% of what this route normally costs (~$1,291)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 4.4,
+    "max": 10,
+    "input": "March normals: highs 5 \u00b0C, rain on 13 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "TOOR Hotel - JDV by Hyatt, hotel, $189 a night all-in, total $189"
+   }
+  ]
+ },
+ "pass3": null,
+ "final_score": null,
+ "score": 82,
+ "total_cad": 947,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 40.53,
+   "max": 45,
+   "input": "complete trip $947 for two, 73% of what this route normally costs (~$1,291)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 15.43,
+   "max": 20,
+   "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 10.0,
+   "max": 10,
+   "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 12.0,
+   "max": 15,
+   "input": "Toronto, rank 8/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 4.4,
+   "max": 10,
+   "input": "March normals: highs 5 \u00b0C, rain on 13 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "TOOR Hotel - JDV by Hyatt, hotel, $189 a night all-in, total $189"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20YYZ%20from%20YYC%20on%202027-03-27%20through%202027-03-28",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Downtown%20Toronto%2C%20Toronto%202027-03-27%20to%202027-03-28",
+  "airbnb": "https://www.airbnb.ca/s/Downtown%20Toronto%2C%20Toronto/homes?checkin=2027-03-27&checkout=2027-03-28&adults=2"
+ }
+}
