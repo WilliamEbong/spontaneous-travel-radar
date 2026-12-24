@@ -1,5 +1,221 @@
 [
  {
+  "id": "2026-12-24_toronto_2027-02-19_fri-off",
+  "city": "toronto",
+  "city_name": "Toronto",
+  "window_id": "2027-02-19_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-24",
+  "pass": 2,
+  "score_p1": 86,
+  "score_p2": 86,
+  "events_pts": null,
+  "final_score": null,
+  "score": 86,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 684,
+  "price_pp": 342,
+  "ladder": "exceptional",
+  "total_cad": 902,
+  "lodging_source": "rental",
+  "drop_reason": null,
+  "created": "2026-12-24T09:17:15+00:00",
+  "path_json": "hits/candidates/2026-12-24_toronto_2027-02-19_fri-off.json",
+  "path_md": "hits/candidates/2026-12-24_toronto_2027-02-19_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $902 for two, 70% of what this route normally costs (~$1,289)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 3.13,
+    "max": 10,
+    "input": "February normals: highs 0 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Home in Downtown - Double Room, rental, $166 a night all-in, total $166"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24_toronto_2027-04-03_mon-off",
+  "city": "toronto",
+  "city_name": "Toronto",
+  "window_id": "2027-04-03_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-24",
+  "pass": 2,
+  "score_p1": 88,
+  "score_p2": 89,
+  "events_pts": null,
+  "final_score": null,
+  "score": 89,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 706,
+  "price_pp": 353,
+  "ladder": "exceptional",
+  "total_cad": 957,
+  "lodging_source": "rental",
+  "drop_reason": null,
+  "created": "2026-12-24T09:17:11+00:00",
+  "path_json": "hits/candidates/2026-12-24_toronto_2027-04-03_mon-off.json",
+  "path_md": "hits/candidates/2026-12-24_toronto_2027-04-03_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $957 for two, 66% of what this route normally costs (~$1,450)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.83,
+    "max": 10,
+    "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Spacious Room with Ensuite Bathroom near Subway, Koreatown UofT - Superior Queen Room, rental, $199 a night all-in, total $199"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-24_toronto_2027-04-02_fri-off",
+  "city": "toronto",
+  "city_name": "Toronto",
+  "window_id": "2027-04-02_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-24",
+  "pass": 2,
+  "score_p1": 89,
+  "score_p2": 89,
+  "events_pts": null,
+  "final_score": null,
+  "score": 89,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 684,
+  "price_pp": 342,
+  "ladder": "exceptional",
+  "total_cad": 933,
+  "lodging_source": "rental",
+  "drop_reason": null,
+  "created": "2026-12-24T09:17:08+00:00",
+  "path_json": "hits/candidates/2026-12-24_toronto_2027-04-02_fri-off.json",
+  "path_md": "hits/candidates/2026-12-24_toronto_2027-04-02_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $933 for two, 64% of what this route normally costs (~$1,450)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.83,
+    "max": 10,
+    "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Spacious Room with Ensuite Bathroom near Subway, Koreatown UofT - Superior Queen Room, rental, $197 a night all-in, total $197"
+   }
+  ]
+ },
+ {
   "id": "2026-12-23_toronto_2027-03-06_mon-off",
   "city": "toronto",
   "city_name": "Toronto",

@@ -1,0 +1,448 @@
+{
+ "id": "2026-12-24_toronto_2027-04-03_mon-off",
+ "scan_date": "2026-12-24",
+ "created": "2026-12-24T09:17:11+00:00",
+ "mode": "dry-run",
+ "stage": "candidate",
+ "status": "awaiting_pass3",
+ "drop_reason": null,
+ "is_hit": false,
+ "city": "toronto",
+ "city_name": "Toronto",
+ "window_id": "2027-04-03_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-04-03",
+  "check_out": "2027-04-04",
+  "nights": 1
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "YYZ",
+   "dep": "2027-04-03T00:45:00-06:00",
+   "arr": "2027-04-03T06:40:00-04:00",
+   "airlines": [
+    "F8"
+   ],
+   "flight_numbers": [
+    "F8 628"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 235,
+   "price_cad_2pax": 333
+  },
+  "back": {
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-04-04T21:05:00-04:00",
+   "arr": "2027-04-04T23:45:00-06:00",
+   "airlines": [
+    "F8"
+   ],
+   "flight_numbers": [
+    "F8 629"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 280,
+   "price_cad_2pax": 373
+  },
+  "cad_2pax": 706,
+  "price_pp": 353
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 382,
+  "good": 452,
+  "typical": 515,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 1450.0,
+ "transfers_cad": 52,
+ "conv_pts": 10,
+ "hours_on_ground": 23.9,
+ "airport_to_core_min": 30,
+ "weather": {
+  "score": 6.8,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 23.9,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   0
+  ],
+  "layover_min": 0,
+  "airport_to_core_min": 30,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "non-stop both ways (10)",
+   "airport 30 min from downtown",
+   "no car needed",
+   "lands 06:40"
+  ],
+  "city_name": "Toronto",
+  "rank": 8,
+  "nights": 1,
+  "weather": {
+   "score": 6.833333333333333,
+   "source": "normals",
+   "highs": [
+    11.5,
+    11.5,
+    11.5
+   ],
+   "precip": [
+    40.0,
+    40.0,
+    40.0
+   ],
+   "months": [
+    "April"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 382,
+   "good": 452,
+   "typical": 515
+  }
+ },
+ "pass1": {
+  "score": 88,
+  "components": {
+   "price": 43.25,
+   "time": 15.43,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 6.83
+  },
+  "lodging_cad": 276.0,
+  "lodging_source": "estimate",
+  "total_cad": 1034.0,
+  "share": 0.7131,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.25,
+    "max": 45,
+    "input": "complete trip $1,034 for two, 71% of what this route normally costs (~$1,450)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.83,
+    "max": 10,
+    "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "rental",
+    "name": "Spacious Room with Ensuite Bathroom near Subway, Koreatown UofT - Superior Queen Room",
+    "link": "",
+    "total": 199.0,
+    "currency": "CAD",
+    "total_cad": 199,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 199,
+    "rating": 4.9,
+    "stars": null,
+    "km": 2.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire house, Sleeps 2",
+    "trip_score": 89,
+    "trip_total_cad": 957
+   },
+   {
+    "kind": "rental",
+    "name": "Home in Downtown - Twin Room",
+    "link": "",
+    "total": 203.0,
+    "currency": "CAD",
+    "total_cad": 203,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 203,
+    "rating": 4.71,
+    "stars": null,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire house, Sleeps 2",
+    "trip_score": 89,
+    "trip_total_cad": 961
+   },
+   {
+    "kind": "hotel",
+    "name": "TOOR Hotel - JDV by Hyatt",
+    "link": "https://www.hyatt.com/jdv-by-hyatt/en-US/torzt-jdv-toor-hotel?src=corp_lclb_google_seo_torzt&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "total": 220.0,
+    "currency": "CAD",
+    "total_cad": 220,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 183,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 0.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 89,
+    "trip_total_cad": 978
+   },
+   {
+    "kind": "hotel",
+    "name": "The Anndore House - JDV by Hyatt",
+    "link": "https://www.hyatt.com/jdv-by-hyatt/en-US/torjd-the-anndore-house?src=corp_lclb_google_seo_torjd&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "total": 231.0,
+    "currency": "CAD",
+    "total_cad": 231,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 190,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 1.7,
+    "fringe": false,
+    "deal": "34% less than usual",
+    "deal_label": "Great Deal",
+    "detail": "3:00 PM",
+    "trip_score": 89,
+    "trip_total_cad": 989
+   },
+   {
+    "kind": "hotel",
+    "name": "Novotel Toronto Centre",
+    "link": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=0931&merchantid=seo-maps-CA-0931&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+    "total": 246.0,
+    "currency": "CAD",
+    "total_cad": 246,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 202,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 89,
+    "trip_total_cad": 1004
+   },
+   {
+    "kind": "rental",
+    "name": "Awesome ICE Condos Studio Downtown Toronto",
+    "link": "https://booking.ownerrez.com/request?brand=ora7ccde0c84x&channel=GoogleVacationRentals&property=orp5b75430x",
+    "total": 254.0,
+    "currency": "CAD",
+    "total_cad": 254,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 254,
+    "rating": 4.8,
+    "stars": null,
+    "km": 1.3,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 3",
+    "trip_score": 89,
+    "trip_total_cad": 1012
+   },
+   {
+    "kind": "hotel",
+    "name": "One King West Hotel & Residence",
+    "link": "https://www.onekingwest.com/",
+    "total": 284.0,
+    "currency": "CAD",
+    "total_cad": 284,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 234,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 0.6,
+    "fringe": false,
+    "deal": "17% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 87,
+    "trip_total_cad": 1042
+   },
+   {
+    "kind": "rental",
+    "name": "Dragon Gate Inn - Superior Studio (2 Adults)",
+    "link": "https://www.bluepillow.com/search/5a84ed357c00cb0e042452b5?dest=bkng&cat=Apartment&p_id=589df5667c00cb10c8da5770&language=en",
+    "total": 287.0,
+    "currency": "CAD",
+    "total_cad": 287,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 287,
+    "rating": 4.9,
+    "stars": null,
+    "km": 2.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 6",
+    "trip_score": 87,
+    "trip_total_cad": 1045
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 45.0,
+   "time": 15.43,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 6.83
+  },
+  "score": 89,
+  "total_cad": 957,
+  "share": 0.66,
+  "lodging_cad": 199,
+  "lodging_source": "rental",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $957 for two, 66% of what this route normally costs (~$1,450)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.83,
+    "max": 10,
+    "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Spacious Room with Ensuite Bathroom near Subway, Koreatown UofT - Superior Queen Room, rental, $199 a night all-in, total $199"
+   }
+  ]
+ },
+ "pass3": null,
+ "final_score": null,
+ "score": 89,
+ "total_cad": 957,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 45.0,
+   "max": 45,
+   "input": "complete trip $957 for two, 66% of what this route normally costs (~$1,450)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 15.43,
+   "max": 20,
+   "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 10.0,
+   "max": 10,
+   "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 12.0,
+   "max": 15,
+   "input": "Toronto, rank 8/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 6.83,
+   "max": 10,
+   "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "Spacious Room with Ensuite Bathroom near Subway, Koreatown UofT - Superior Queen Room, rental, $199 a night all-in, total $199"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20YYZ%20from%20YYC%20on%202027-04-03%20through%202027-04-04",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Downtown%20Toronto%2C%20Toronto%202027-04-03%20to%202027-04-04",
+  "airbnb": "https://www.airbnb.ca/s/Downtown%20Toronto%2C%20Toronto/homes?checkin=2027-04-03&checkout=2027-04-04&adults=2"
+ }
+}
