@@ -1,0 +1,615 @@
+{
+ "id": "2026-12-25_toronto_2027-02-06_mon-off",
+ "scan_date": "2026-12-25",
+ "created": "2026-12-25T14:35:19+00:00",
+ "mode": "dry-run",
+ "stage": "hit",
+ "status": "done",
+ "drop_reason": null,
+ "is_hit": true,
+ "city": "toronto",
+ "city_name": "Toronto",
+ "window_id": "2027-02-06_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-02-06",
+  "check_out": "2027-02-07",
+  "nights": 1
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "YYZ",
+   "dep": "2027-02-06T01:45:00-06:00",
+   "arr": "2027-02-06T06:40:00-05:00",
+   "airlines": [
+    "F8"
+   ],
+   "flight_numbers": [
+    "F8 628"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 235,
+   "price_cad_2pax": 333
+  },
+  "back": {
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-02-07T21:05:00-05:00",
+   "arr": "2027-02-08T00:45:00-06:00",
+   "airlines": [
+    "F8"
+   ],
+   "flight_numbers": [
+    "F8 629"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 280,
+   "price_cad_2pax": 351
+  },
+  "cad_2pax": 684,
+  "price_pp": 342
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 382,
+  "good": 448,
+  "typical": 515,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 1289.0,
+ "transfers_cad": 52,
+ "conv_pts": 10,
+ "hours_on_ground": 23.9,
+ "airport_to_core_min": 30,
+ "weather": {
+  "score": 3.1,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 23.9,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   0
+  ],
+  "layover_min": 0,
+  "airport_to_core_min": 30,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "non-stop both ways (10)",
+   "airport 30 min from downtown",
+   "no car needed",
+   "lands 06:40"
+  ],
+  "city_name": "Toronto",
+  "rank": 8,
+  "nights": 1,
+  "weather": {
+   "score": 3.133333333333334,
+   "source": "normals",
+   "highs": [
+    0.4,
+    0.4,
+    0.4
+   ],
+   "precip": [
+    40.0,
+    40.0,
+    40.0
+   ],
+   "months": [
+    "February"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 382,
+   "good": 448,
+   "typical": 515
+  }
+ },
+ "pass1": {
+  "score": 86,
+  "components": {
+   "price": 45.0,
+   "time": 15.43,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 3.13
+  },
+  "lodging_cad": 155.25,
+  "lodging_source": "estimate",
+  "total_cad": 891.25,
+  "share": 0.6914,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $891 for two, 69% of what this route normally costs (~$1,289)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 3.13,
+    "max": 10,
+    "input": "February normals: highs 0 \u00b0C, rain on 12 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "rental",
+    "name": "Home in Downtown - Double Room",
+    "link": "",
+    "total": 166.0,
+    "currency": "CAD",
+    "total_cad": 166,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 166,
+    "rating": 5.0,
+    "stars": null,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire house, Sleeps 2",
+    "trip_score": 86,
+    "trip_total_cad": 902
+   },
+   {
+    "kind": "rental",
+    "name": "Metropolis Loft - CN Tower",
+    "link": "https://deals.vio.com?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FhotelId%3D2648643%26utm_source%3Dgha-vr%26utm_campaign%3Dstatic%26openHotelDetails%3D1",
+    "total": 194.0,
+    "currency": "CAD",
+    "total_cad": 194,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 172,
+    "rating": 5.0,
+    "stars": null,
+    "km": 1.1,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 10",
+    "trip_score": 83,
+    "trip_total_cad": 930
+   },
+   {
+    "kind": "hotel",
+    "name": "Sheraton Centre Toronto Hotel",
+    "link": "https://www.marriott.com/en-us/hotels/yyztc-sheraton-centre-toronto-hotel/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "total": 200.0,
+    "currency": "CAD",
+    "total_cad": 200,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 168,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 0.2,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 82,
+    "trip_total_cad": 936
+   },
+   {
+    "kind": "hotel",
+    "name": "TOOR Hotel - JDV by Hyatt",
+    "link": "https://www.hyatt.com/jdv-by-hyatt/en-US/torzt-jdv-toor-hotel?src=corp_lclb_google_seo_torzt&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "total": 206.0,
+    "currency": "CAD",
+    "total_cad": 206,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 172,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 0.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 81,
+    "trip_total_cad": 942
+   },
+   {
+    "kind": "hotel",
+    "name": "Novotel Toronto Centre",
+    "link": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=0931&merchantid=seo-maps-CA-0931&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+    "total": 209.0,
+    "currency": "CAD",
+    "total_cad": 209,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 172,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 81,
+    "trip_total_cad": 945
+   },
+   {
+    "kind": "rental",
+    "name": "Spacious Room with Ensuite Bathroom near Subway, Koreatown UofT - Superior Queen Room",
+    "link": "",
+    "total": 211.0,
+    "currency": "CAD",
+    "total_cad": 211,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 211,
+    "rating": 4.9,
+    "stars": null,
+    "km": 2.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire house, Sleeps 2",
+    "trip_score": 81,
+    "trip_total_cad": 947
+   },
+   {
+    "kind": "hotel",
+    "name": "The Anndore House - JDV by Hyatt",
+    "link": "https://www.hyatt.com/jdv-by-hyatt/en-US/torjd-the-anndore-house?src=corp_lclb_google_seo_torjd&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "total": 220.0,
+    "currency": "CAD",
+    "total_cad": 220,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 185,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 1.7,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 80,
+    "trip_total_cad": 956
+   },
+   {
+    "kind": "rental",
+    "name": "Sunlit Studio w Balcony Views Prime Location! | Parking Available",
+    "link": "",
+    "total": 224.0,
+    "currency": "CAD",
+    "total_cad": 224,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 204,
+    "rating": 4.65,
+    "stars": null,
+    "km": 0.9,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 80,
+    "trip_total_cad": 960
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 45.0,
+   "time": 15.43,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 3.13
+  },
+  "score": 86,
+  "total_cad": 902,
+  "share": 0.6998,
+  "lodging_cad": 166,
+  "lodging_source": "rental",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $902 for two, 70% of what this route normally costs (~$1,289)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 3.13,
+    "max": 10,
+    "input": "February normals: highs 0 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Home in Downtown - Double Room, rental, $166 a night all-in, total $166"
+   }
+  ]
+ },
+ "pass3": {
+  "events_pts": 10,
+  "items": [
+   {
+    "name": "Branford Marsalis Quartet and Dianne Reeves, Koerner Hall",
+    "url": "https://www.rcmusic.com/concert/branford-marsalis-and-dianne-reeves",
+    "uniqueness": 3,
+    "fit": 1,
+    "price_cad": 75,
+    "famous": true,
+    "reason": "Two jazz greats playing Coltrane in one of Canada's best concert halls, Sat 6 Feb 20:00; from $75, better seats cost more.",
+    "date": "2027-02-06",
+    "affordability": 0.3,
+    "points": 0.9
+   },
+   {
+    "name": "AGO: Sunday Best: The Power & The Glory of Black Style",
+    "url": "https://ago.ca/exhibitions/sunday-best",
+    "uniqueness": 3,
+    "fit": 1,
+    "price_cad": 30,
+    "famous": false,
+    "reason": "Black style and self-fashioning from the 1880s to today, curated by the AGO; on view to 28 Feb 2027 (admission estimated about $30).",
+    "affordability": 0.8,
+    "points": 2.4
+   },
+   {
+    "name": "AGO: Dawoud Bey, Material Histories, Living Landscapes",
+    "url": "https://ago.ca/press-release/dawoud-bey-returns-toronto-installation-exploring-landscapes-black-diasporic-history",
+    "uniqueness": 3,
+    "fit": 1,
+    "price_cad": 0,
+    "famous": false,
+    "reason": "Photographer's installation on landscapes of Black diasporic history, on view until spring 2027; same ticket as Sunday Best.",
+    "affordability": 1.0,
+    "points": 3.0
+   },
+   {
+    "name": "The Rex Hotel Jazz & Blues Bar",
+    "url": "https://www.therex.ca/",
+    "uniqueness": 3,
+    "fit": 1,
+    "price_cad": 15,
+    "famous": false,
+    "reason": "Toronto's legendary jazz bar on Queen West, live sets every night; that night's programme not checked, cover estimated about $15.",
+    "affordability": 0.8,
+    "points": 2.4
+   },
+   {
+    "name": "Kensington Market and Chinatown",
+    "url": "https://www.kensington-market.ca/",
+    "uniqueness": 2,
+    "fit": 0.8,
+    "price_cad": 0,
+    "famous": false,
+    "reason": "Free wander through Toronto's most famous neighbourhood market, vintage shops and food.",
+    "affordability": 1.0,
+    "points": 1.6
+   },
+   {
+    "name": "Lunar New Year weekend",
+    "url": "https://www.destinationtoronto.com/leisure-blog/post/celebrate-lunar-new-year-toronto/",
+    "uniqueness": 2,
+    "fit": 0.6,
+    "price_cad": 0,
+    "famous": false,
+    "reason": "Lunar New Year falls on Sat 6 Feb 2027; Chinatown celebrations are likely that weekend, programme not posted.",
+    "date": "2027-02-06",
+    "affordability": 1.0,
+    "points": 1.2
+   },
+   {
+    "name": "Winterlicious",
+    "url": "https://www.toronto.ca/explore-enjoy/festivals-events/winterlicious/",
+    "uniqueness": 2,
+    "fit": 0.6,
+    "price_cad": 45,
+    "famous": false,
+    "reason": "City prix-fixe restaurant festival, 29 Jan to 11 Feb 2027; set dinner about $45 a head estimated.",
+    "affordability": 0.6,
+    "points": 0.72
+   }
+  ],
+  "negatives": [
+   "Only one night (Sat 6 to Sun 7 Feb), and the outbound is a 01:45 red-eye; home 00:45 Monday.",
+   "Deep winter: highs around 0 C, snow or rain on about 12 of 30 days.",
+   "Marsalis and Reeves ticket availability not confirmed; resellers ask far more than $75.",
+   "Kuumba, Harbourfront's Black Futures festival, normally runs all February, but its 2027 dates are not announced, so it is not counted.",
+   "Event pages could not be opened from this session; finds come from search results, so confirm dates before booking.",
+   "Airbnb could not be checked from this session."
+  ],
+  "airbnb": {
+   "hint": "Airbnb not reachable"
+  },
+  "airbnb_used": false,
+  "research": "data/research/toronto-2027-02-06_mon-off.json",
+  "researched": "2026-12-25",
+  "components": {
+   "price": 45.0,
+   "time": 15.43,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 3.13
+  },
+  "score": 86,
+  "total_cad": 902,
+  "share": 0.6998,
+  "lodging_cad": 166,
+  "lodging_source": "rental",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $902 for two, 70% of what this route normally costs (~$1,289)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 3.13,
+    "max": 10,
+    "input": "February normals: highs 0 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Home in Downtown - Double Room, rental, $166 a night all-in, total $166"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 10,
+    "max": 10,
+    "input": "+10: AGO: Dawoud Bey, Material Histories, Living Landscapes (+3), AGO: Sunday Best: The Power & The Glory of Black Style (+2.4), The Rex Hotel Jazz & Blues Bar (+2.4), Kensington Market and Chinatown (+1.6), Lunar New Year weekend (+1.2), Branford Marsalis Quartet and Dianne Reeves, Koerner Hall (+0.9), Winterlicious (+0.72)"
+   }
+  ]
+ },
+ "final_score": 96,
+ "score": 96,
+ "total_cad": 902,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 45.0,
+   "max": 45,
+   "input": "complete trip $902 for two, 70% of what this route normally costs (~$1,289)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 15.43,
+   "max": 20,
+   "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 10.0,
+   "max": 10,
+   "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 12.0,
+   "max": 15,
+   "input": "Toronto, rank 8/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 3.13,
+   "max": 10,
+   "input": "February normals: highs 0 \u00b0C, rain on 12 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "Home in Downtown - Double Room, rental, $166 a night all-in, total $166"
+  },
+  {
+   "key": "whats_on",
+   "label": "What's on",
+   "points": 10,
+   "max": 10,
+   "input": "+10: AGO: Dawoud Bey, Material Histories, Living Landscapes (+3), AGO: Sunday Best: The Power & The Glory of Black Style (+2.4), The Rex Hotel Jazz & Blues Bar (+2.4), Kensington Market and Chinatown (+1.6), Lunar New Year weekend (+1.2), Branford Marsalis Quartet and Dianne Reeves, Koerner Hall (+0.9), Winterlicious (+0.72)"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20YYZ%20from%20YYC%20on%202027-02-06%20through%202027-02-07",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Downtown%20Toronto%2C%20Toronto%202027-02-06%20to%202027-02-07",
+  "airbnb": "https://www.airbnb.ca/s/Downtown%20Toronto%2C%20Toronto/homes?checkin=2027-02-06&checkout=2027-02-07&adults=2"
+ }
+}

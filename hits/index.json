@@ -1,93 +1,21 @@
 [
  {
-  "id": "2026-12-25_toronto_2027-02-06_mon-off",
-  "city": "toronto",
-  "city_name": "Toronto",
-  "window_id": "2027-02-06_mon-off",
-  "trip_class": "dayoff",
-  "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
-  "scan_date": "2026-12-25",
-  "pass": 2,
-  "score_p1": 86,
-  "score_p2": 86,
-  "events_pts": null,
-  "final_score": null,
-  "score": 86,
-  "hit_threshold": 80,
-  "flights_cad_2pax": 684,
-  "price_pp": 342,
-  "ladder": "exceptional",
-  "total_cad": 902,
-  "lodging_source": "rental",
-  "drop_reason": null,
-  "created": "2026-12-25T09:46:18+00:00",
-  "path_json": "hits/candidates/2026-12-25_toronto_2027-02-06_mon-off.json",
-  "path_md": "hits/candidates/2026-12-25_toronto_2027-02-06_mon-off.md",
-  "breakdown": [
-   {
-    "key": "price",
-    "label": "Price",
-    "points": 45.0,
-    "max": 45,
-    "input": "complete trip $902 for two, 70% of what this route normally costs (~$1,289)"
-   },
-   {
-    "key": "time",
-    "label": "Time there",
-    "points": 15.43,
-    "max": 20,
-    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-   },
-   {
-    "key": "convenience",
-    "label": "Convenience",
-    "points": 10.0,
-    "max": 10,
-    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
-   },
-   {
-    "key": "city",
-    "label": "City",
-    "points": 12.0,
-    "max": 15,
-    "input": "Toronto, rank 8/10"
-   },
-   {
-    "key": "weather",
-    "label": "Weather",
-    "points": 3.13,
-    "max": 10,
-    "input": "February normals: highs 0 \u00b0C, rain on 12 of 30 days"
-   },
-   {
-    "key": "lodging",
-    "label": "Lodging",
-    "points": null,
-    "max": null,
-    "input": "Home in Downtown - Double Room, rental, $166 a night all-in, total $166"
-   }
-  ]
- },
- {
   "id": "2026-12-25_toronto_2027-02-05_fri-off",
   "city": "toronto",
   "city_name": "Toronto",
   "window_id": "2027-02-05_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-25",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 86,
   "score_p2": 86,
-  "events_pts": null,
-  "final_score": null,
-  "score": 86,
+  "events_pts": 10,
+  "final_score": 96,
+  "score": 96,
   "hit_threshold": 80,
   "flights_cad_2pax": 684,
   "price_pp": 342,
@@ -95,9 +23,9 @@
   "total_cad": 902,
   "lodging_source": "rental",
   "drop_reason": null,
-  "created": "2026-12-25T09:45:46+00:00",
-  "path_json": "hits/candidates/2026-12-25_toronto_2027-02-05_fri-off.json",
-  "path_md": "hits/candidates/2026-12-25_toronto_2027-02-05_fri-off.md",
+  "created": "2026-12-25T14:35:19+00:00",
+  "path_json": "hits/dry-run/2026-12-25_toronto_2027-02-05_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-25_toronto_2027-02-05_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -140,6 +68,92 @@
     "points": null,
     "max": null,
     "input": "Home in Downtown - Twin Room, rental, $166 a night all-in, total $166"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 10,
+    "max": 10,
+    "input": "+10: AGO: Dawoud Bey, Material Histories, Living Landscapes (+3), AGO: Sunday Best: The Power & The Glory of Black Style (+2.4), The Rex Hotel Jazz & Blues Bar (+2.4), Kensington Market and Chinatown (+1.6), Winterlicious (+0.72)"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25_toronto_2027-02-06_mon-off",
+  "city": "toronto",
+  "city_name": "Toronto",
+  "window_id": "2027-02-06_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
+  "scan_date": "2026-12-25",
+  "pass": 3,
+  "score_p1": 86,
+  "score_p2": 86,
+  "events_pts": 10,
+  "final_score": 96,
+  "score": 96,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 684,
+  "price_pp": 342,
+  "ladder": "exceptional",
+  "total_cad": 902,
+  "lodging_source": "rental",
+  "drop_reason": null,
+  "created": "2026-12-25T14:35:19+00:00",
+  "path_json": "hits/dry-run/2026-12-25_toronto_2027-02-06_mon-off.json",
+  "path_md": "hits/dry-run/2026-12-25_toronto_2027-02-06_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $902 for two, 70% of what this route normally costs (~$1,289)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 3.13,
+    "max": 10,
+    "input": "February normals: highs 0 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Home in Downtown - Double Room, rental, $166 a night all-in, total $166"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 10,
+    "max": 10,
+    "input": "+10: AGO: Dawoud Bey, Material Histories, Living Landscapes (+3), AGO: Sunday Best: The Power & The Glory of Black Style (+2.4), The Rex Hotel Jazz & Blues Bar (+2.4), Kensington Market and Chinatown (+1.6), Lunar New Year weekend (+1.2), Branford Marsalis Quartet and Dianne Reeves, Koerner Hall (+0.9), Winterlicious (+0.72)"
    }
   ]
  },
@@ -150,16 +164,16 @@
   "window_id": "2027-04-10_mon-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-25",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 88,
   "score_p2": 91,
-  "events_pts": null,
-  "final_score": null,
-  "score": 91,
+  "events_pts": 10.0,
+  "final_score": 101,
+  "score": 101,
   "hit_threshold": 80,
   "flights_cad_2pax": 707,
   "price_pp": 354,
@@ -167,9 +181,9 @@
   "total_cad": 1108,
   "lodging_source": "rental",
   "drop_reason": null,
-  "created": "2026-12-25T09:44:44+00:00",
-  "path_json": "hits/candidates/2026-12-25_toronto_2027-04-10_mon-off.json",
-  "path_md": "hits/candidates/2026-12-25_toronto_2027-04-10_mon-off.md",
+  "created": "2026-12-25T14:35:19+00:00",
+  "path_json": "hits/dry-run/2026-12-25_toronto_2027-04-10_mon-off.json",
+  "path_md": "hits/dry-run/2026-12-25_toronto_2027-04-10_mon-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -212,6 +226,13 @@
     "points": null,
     "max": null,
     "input": "Private Downtown Studio | Quiet & Affordable, rental, $174 a night all-in, total $349"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 10.0,
+    "max": 10,
+    "input": "+10: AGO: Dawoud Bey, Material Histories, Living Landscapes (+2.4), The Rex Hotel Jazz & Blues Bar (+2.4), Kensington Market and Chinatown (+1.6), Toronto Biennial of Art at the Aga Khan Museum (+1.4), Himra at The Garrison (+1.2), AGO: Future Geographies, Art in the Century of Climate Change (+0.96)"
    }
   ]
  },
