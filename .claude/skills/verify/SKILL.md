@@ -13,14 +13,17 @@ Never run a live `scan`, a manual workflow, or `scripts/run-scan.ps1`. Never sav
 2. `OUT="$(cygpath -m "$TEMP")/radar-verify" && .venv/Scripts/python scripts/dashboard_fixtures.py "$OUT" && cp sw.js "$OUT/hits/"` runs the real pipeline on recorded fares. Expect: `empty` 0 passed, `passed` 3 passed and no hits, `hits` and `live` 8 passed with one hit per trip class.
 3. In the background, from `$OUT`: `<repo>/.venv/Scripts/python -m http.server 8765 --bind 127.0.0.1`. Ready when `curl -sI http://127.0.0.1:8765/hits/index.html` says 200. If the port is taken, use another; do not stop a server you did not start.
 4. In Playwright run `async (page) => page.clock.setFixedTime(new Date('2026-10-08T18:00:00Z'))` before the first page. Hits vanish once their trip date passes, so the real clock hides them.
+5. The app keeps an offline copy of itself, so an earlier run can serve you old code. On `/hits/index.html`, first and again before you close the browser, run:
+   `async (page) => { await page.evaluate(async () => { for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); for (const k of await caches.keys()) await caches.delete(k); }); await page.reload(); }`
+6. The Playwright browser is shared. If it is in use, wait; do not close someone else's.
 
 ## Drive (Playwright, 390 and 1440 px wide)
 
 Compare what the page prints with the files behind it. A page that loads is not a pass. Read `/hits/data/latest.json`, `/hits/hits/index.json` and `/hits/data/history/2026-10-08.csv`.
 
-- **Verdict**, all four states: headline count, top hit and prices match `is_hit` rows, highest `final_score` first. `empty` and `passed` say nothing is worth booking. Open a hit's brief: lodging, events and links match its Markdown file.
+- **Verdict**, all four states: headline count, top hit and prices match `is_hit` rows, the best of each trip class. The top hit has the highest `final_score`. `empty` and `passed` say nothing is worth booking. Open a hit's brief: lodging, events and links match its Markdown file.
 - **Scored 70 or more**: 0, 3, 8 and 8 trips across the four states. Each row's stage, score and price match its `hits/index.json` entry, and `passed` shows one near miss.
-- **City cards**: each card shows its `best_by_city` row (score, total for two, per-person fare, dates, stops, share, class). Click all four sorts and read the order each time: Score high to low, Price low to high, A to Z, My order as in `config/cities.yaml`. If two sorts agree on this data, change a price or score in `latest.json` so they cannot.
+- **City cards**: each card shows its `best_by_city` row (score, total for two, per-person fare, dates, stops, share, class). Click all four sorts and read the order each time: Score high to low, Price low to high, A to Z, My order as in `config/cities.yaml`. Score and Price agree on this data: change a price or score in `latest.json` so they differ.
 - **Open a city**: one row per `windows` entry for it, best score first; the price history matches `data/series.json` (add an earlier day to one city there, so the chart draws, and check its low and high); the Google Flights link carries that trip's airport and dates.
 - **Score**: open several breakdowns, with a tap and with the keyboard. The points add up to the score shown (rounding aside). Escape closes.
 - **Scoring table** (`table.html`): row count equals the CSV, all four sorts order correctly, the filter narrows and its count agrees.
