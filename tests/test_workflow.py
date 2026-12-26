@@ -96,5 +96,6 @@ def test_the_pc_scan_starts_again_when_the_owner_signs_in():
     """On 2026-12-26 a restart at 02:15 killed the 02:00 scan, and nothing started it again until the next night.
     Read as text: running -Install in a test registers the real Windows task."""
     script = (WORKFLOW.parents[2] / "scripts/run-scan.ps1").read_text(encoding="utf-8")
-    triggers = re.search(r"\$triggers = (.+?)\n\s*Register-ScheduledTask .*-Trigger \$triggers", script, re.S)
-    assert triggers and "-Daily -At $At" in triggers[1] and "-AtLogOn -User" in triggers[1]
+    assert re.search(r"\$atSignIn = New-ScheduledTaskTrigger -AtLogOn -User ", script)
+    assert re.search(r"\$triggers = \(New-ScheduledTaskTrigger -Daily -At \$At\), \$atSignIn\s", script)
+    assert re.search(r"Register-ScheduledTask .*-Trigger \$triggers", script)

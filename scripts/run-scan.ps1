@@ -5,7 +5,7 @@ the GitHub workflow is the fallback.
 
 .DESCRIPTION
 -Install makes a clone of its own in ~\radar-scan with its own Python environment and .env, marks it as the scan's, and
-registers the Windows task, which runs daily while the owner is signed in, and again at sign-in to finish a scan a
+registers the Windows task, which runs daily while the owner is signed in, and again two minutes after sign-in to finish a scan a
 restart cut off (it stops at once when today's scan is healthy). Run without -Install (what the task does), it
 updates that clone, scans, and publishes with radar/publish.py. A folder without the mark is refused, because publishing
 discards uncommitted work.
@@ -45,8 +45,9 @@ if ($Install) {
     $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -WakeToRun -AllowStartIfOnBatteries `
         -DontStopIfGoingOnBatteries -ExecutionTimeLimit (New-TimeSpan -Hours 3) `
         -RestartCount 3 -RestartInterval (New-TimeSpan -Minutes 15)
-    $triggers = (New-ScheduledTaskTrigger -Daily -At $At),
-        (New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME")
+    $atSignIn = New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"
+    $atSignIn.Delay = 'PT2M'
+    $triggers = (New-ScheduledTaskTrigger -Daily -At $At), $atSignIn
     Register-ScheduledTask -TaskName $TaskName -Action $action -Settings $settings -Force -Trigger $triggers
     exit 0
 }
