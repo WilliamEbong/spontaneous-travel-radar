@@ -1,5 +1,5 @@
 {
- "scan_date": "2026-12-25",
+ "scan_date": "2026-12-26",
  "scan_ts": "2026-12-25T08:00:17+00:00",
  "mode": "dry-run",
  "best_by_city": [
@@ -14453,73 +14453,126 @@
   }
  ],
  "hits": [],
- "candidates": [
-  "2026-12-25_toronto_2027-04-10_mon-off",
-  "2026-12-25_toronto_2027-02-05_fri-off",
-  "2026-12-25_toronto_2027-02-06_mon-off"
- ],
+ "candidates": [],
  "health": {
-  "queries_planned": 662,
-  "queries_answered": 660,
-  "queries_attempted": 753,
+  "queries_planned": 658,
+  "queries_answered": 0,
+  "queries_attempted": 23,
   "budget_max": 900,
   "full": true,
   "cache_hits": 0,
-  "budget_skipped": 0,
-  "fetch_error_count": 2,
+  "budget_skipped": 643,
+  "fetch_error_count": 15,
   "fetch_errors": [
    {
-    "route": "ORD-YYC",
-    "day": "2027-02-21",
-    "error": "FetchError: Google asked for a bot check instead of answering (83778 chars, title 'Verifying...')"
+    "route": "YYC-SFO",
+    "day": "2027-01-01",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
    },
    {
-    "route": "AUS-YYC",
-    "day": "2027-02-28",
-    "error": "FetchError: Google asked for a bot check instead of answering (84015 chars, title 'Verifying...')"
+    "route": "YYC-YVR",
+    "day": "2027-01-01",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-SEA",
+    "day": "2027-01-01",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-LAS",
+    "day": "2027-01-01",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-PDX",
+    "day": "2027-01-01",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-DEN",
+    "day": "2027-01-01",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-PSP",
+    "day": "2027-01-01",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-SFO",
+    "day": "2027-01-02",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "SFO-YYC",
+    "day": "2027-01-02",
+    "error": "FetchError: no data script in page (blocked, consent page or layout change): 1365363 chars, ds scripts [ds:0], title 'Google Flights'"
+   },
+   {
+    "route": "YYC-YVR",
+    "day": "2027-01-02",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YVR-YYC",
+    "day": "2027-01-02",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-SEA",
+    "day": "2027-01-02",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "SEA-YYC",
+    "day": "2027-01-02",
+    "error": "FetchError: Google asked for a bot check instead of answering (83995 chars, title 'Verifying...')"
+   },
+   {
+    "route": "YYC-LAS",
+    "day": "2027-01-02",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "LAS-YYC",
+    "day": "2027-01-02",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
    }
   ],
-  "blocked": false,
-  "no_nonstop": [
-   "portland",
-   "nashville",
-   "austin",
-   "new_orleans",
-   "quebec_city",
-   "boston",
-   "washington_dc"
-  ],
+  "blocked": true,
+  "no_nonstop": [],
   "windows": 27,
-  "city_windows_with_trips": 177,
-  "history_rows": 250,
+  "city_windows_with_trips": 0,
+  "history_rows": 0,
   "funnel": {
    "dayoff": {
-    "empty_answers": 27,
-    "legs": 3784,
-    "legs_in_window": 3163,
-    "trips": 19077,
-    "trips_worth_flying": 13372
+    "empty_answers": 0,
+    "legs": 0,
+    "legs_in_window": 0,
+    "trips": 0,
+    "trips_worth_flying": 0
    },
    "weekend": {
-    "empty_answers": 65,
-    "legs": 461,
-    "legs_in_window": 320,
-    "trips": 2249,
-    "trips_worth_flying": 1075
+    "empty_answers": 0,
+    "legs": 0,
+    "legs_in_window": 0,
+    "trips": 0,
+    "trips_worth_flying": 0
    }
   },
   "error_status_answers": 0,
   "error_pause_min": 0.0,
-  "retry_wait_min": 15.0,
+  "retry_wait_min": 4.0,
   "waits_cut_min": 0.0,
-  "candidates": 43,
-  "pass2_checks": 3,
-  "serpapi_lookups": 6,
+  "candidates": 0,
+  "pass2_checks": 0,
+  "serpapi_lookups": 0,
   "serpapi_used_this_month": 98,
   "serpapi_cap": 200,
-  "host": "local",
-  "duration_s": 6372,
-  "coverage_pct": 99.7
+  "host": "github-actions",
+  "duration_s": 357,
+  "coverage_pct": 0.0
  },
  "classes": {
   "dayoff": {
