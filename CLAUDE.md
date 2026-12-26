@@ -5,3 +5,5 @@ Spec Kit project: plan and build features with the speckit-* skills (constitutio
 Source of truth: `BUILD-PLAN.md` and `docs/superpowers/specs/`. Build decisions: `docs/notes/decisions.md`.
 
 Questions from William about the radar's numbers, scores or health: follow `docs/ASK.md` (read the data and decisions; explain in plain words; never re-scan or change config to answer).
+
+Before calling a change done, use the `verify` skill (`.claude/skills/verify/SKILL.md`). Principles: `PRODUCT.md`, `DESIGN.md`, `docs/SECURITY.md`.

@@ -1,0 +1,41 @@
+async (page) => {
+  const base = new URL('.', page.url()).href;
+  if (!base.startsWith('http://127.0.0.1:')) throw new Error('Open a local fixture state first.');
+  const configFile = async (name) => (await page.request.get(`${base}config/${name}`)).text();
+  const saved = {}, blocked = [];
+  await page.route('https://api.github.com/**', async (route) => {
+    const request = route.request();
+    const name = request.url().match(/config\/([\w.]+)/)?.[1];
+    if (request.method() === 'PUT') {
+      saved[name] = Buffer.from(request.postDataJSON().content, 'base64').toString('utf8');
+      return route.fulfill({ json: {} });
+    }
+    if (request.method() !== 'GET') { blocked.push(request.url()); return route.abort(); }
+    const text = name ? saved[name] ?? await configFile(name) : '';
+    return route.fulfill({ json: { sha: 'local', content: Buffer.from(text).toString('base64') } });
+  });
+  const save = async () => {
+    await page.locator('#save-btn').click();
+    await page.getByText('Saved. Applies').waitFor({ timeout: 10000 });
+  };
+  await page.evaluate(() => localStorage.removeItem('radar.githubToken'));
+  await page.reload();
+  await page.getByRole('button', { name: 'Settings' }).click();
+  await page.getByLabel('GitHub token').fill('test-token');
+  await page.getByRole('button', { name: 'Connect', exact: true }).click();
+  await page.getByText('Connected.').waitFor({ timeout: 10000 });
+  await page.getByRole('button', { name: 'Move Las Vegas up' }).click();
+  await page.locator('#crows [role=switch]').nth(2).click({ force: true });
+  await page.locator('#settings-body input[name=mode][value=live]').check({ force: true });
+  await save();
+  const changes = {};
+  for (const [name, text] of Object.entries(saved)) {
+    const before = (await configFile(name)).split('\n'), after = text.split('\n');
+    changes[name] = { removed: before.filter((l) => !after.includes(l)), added: after.filter((l) => !before.includes(l)),
+      lines: [before.length, after.length], cities: name === 'cities.yaml' ? after.filter((l) => l.startsWith('  - key:')).slice(0, 8) : undefined };
+  }
+  await page.getByRole('button', { name: 'Disconnect' }).click();
+  const tokenLeft = await page.evaluate(() => localStorage.getItem('radar.githubToken'));
+  await page.unroute('https://api.github.com/**');
+  return { changes, blocked, tokenLeft };
+}

@@ -1,0 +1,45 @@
+---
+name: verify
+description: Verify a Travel Radar change on the real dashboard with offline test data. Use before saying a change to the scan, scoring, hits, dashboard, scoring table, settings panel or offline copy works. Skip for docs-only changes and the daily data commits.
+---
+
+# Verify the radar
+
+Never run a live `scan`, a manual workflow, or `scripts/run-scan.ps1`. Never save settings against the real GitHub or use a real token. Those publish to the live site.
+
+## Start (repo root, Git Bash)
+
+1. No `.venv`? `uv venv --python 3.12 .venv && uv pip install --python .venv -e ".[dev]"`
+2. `OUT="$(cygpath -m "$TEMP")/radar-verify" && .venv/Scripts/python scripts/dashboard_fixtures.py "$OUT" && cp sw.js "$OUT/hits/"` runs the real pipeline on recorded fares. Expect: `empty` 0 passed, `passed` 3 passed and no hits, `hits` and `live` 8 passed with one hit per trip class.
+3. In the background, from `$OUT`: `<repo>/.venv/Scripts/python -m http.server 8765 --bind 127.0.0.1`. Ready when `curl -sI http://127.0.0.1:8765/hits/index.html` says 200. If the port is taken, use another; do not stop a server you did not start.
+4. In Playwright run `async (page) => page.clock.setFixedTime(new Date('2026-10-08T18:00:00Z'))` before the first page. Hits vanish once their trip date passes, so the real clock hides them.
+
+## Drive (Playwright, 390 and 1440 px wide)
+
+Compare what the page prints with the files behind it. A page that loads is not a pass. Read `/hits/data/latest.json`, `/hits/hits/index.json` and `/hits/data/history/2026-10-08.csv`.
+
+- **Verdict**, all four states: headline count, top hit and prices match `is_hit` rows, highest `final_score` first. `empty` and `passed` say nothing is worth booking.
+- **City cards**: each card shows its `best_by_city` row (score, total for two, per-person fare, dates, stops, share, class). Click all four sorts and read the order each time: Score high to low, Price low to high, A to Z, My order as in `config/cities.yaml`.
+- **Open a city**: one row per `windows` entry for it, best score first; the price history matches `data/series.json`; the Google Flights link carries that trip's airport and dates.
+- **Score**: open several breakdowns, with a tap and with the keyboard. The points add up to the score shown (rounding aside). Escape closes.
+- **Scoring table** (`table.html`): row count equals the CSV, all four sorts order correctly, the filter narrows and its count agrees.
+- **Health and note**: coverage, errors and requests match `latest.json` `health`; the newest daily note renders.
+- **Settings save**: on `/hits/index.html` run [settings-save.js](settings-save.js) through `browser_run_code_unsafe` with its absolute path as `filename`. It answers for GitHub, so nothing leaves the PC. Expect Las Vegas above Seattle, one added line `enabled: false` under Montreal, only the `mode:` line changed in `scoring.yaml` with its comment kept, `blocked` empty and `tokenLeft` null.
+
+## Break it (edit only files in `$OUT`; rebuild after)
+
+- Set a city's name to `<img src=x onerror=alert(1)>` in `latest.json`: it shows as plain text.
+- Set `scan_ts` two days back: the page says there are no new fares and health turns bad.
+- Delete `score` from one `windows` row: the page falls back to the saved scan with a warning, or says the scan could not be loaded. It never shows half a page.
+- Load `/hits/` twice, then `page.context().setOffline(true)` and reload: the saved scan appears, marked Saved. Go back online after.
+- Then attack whatever the change touched: empty lists, one city, a 4-day trip, a missing lodging price.
+
+## Existing tests (run the three together)
+
+- `.venv/Scripts/python -m pytest -q -p no:cacheprovider --ignore=tests/test_publish.py`
+- `.venv/Scripts/python -m pytest -q -p no:cacheprovider tests/test_publish.py -k "stranded or race or blocked"`
+- `.venv/Scripts/python -m pytest -q -p no:cacheprovider tests/test_publish.py -k "not (stranded or race or blocked)"`
+
+## Report and clean up
+
+Give a pass or fail per flow with the page value beside the file value, screenshots of `/hits/` at both widths, console errors, and test counts. A missing `sw.js` error in the states without a copy is expected. Any mismatch is a fail, even if the tests pass. Close Playwright, stop your server and leave `git status` as you found it. The live Google and SerpApi scan can only be checked in production: name it as not tested and leave it to William.
