@@ -72,7 +72,7 @@ where Perpetua, Franklin Gothic and Consolas are not installed (William's phone)
 - **02:00 daily, on William's PC** (D-91): the scan. The Windows task `SpontaneousTravelRadar` runs
   `scripts/run-scan.ps1` in its own clone, `C:\Users\Owner\radar-scan`, and pushes `data/` and `hits/`; the push
   redeploys the page. About 75 minutes. Log: `C:\Users\Owner\radar-scan.log`. A missed start runs when the PC is
-  next on. William must be signed in to Windows (a locked screen is fine). Set up or repair it with `powershell -ExecutionPolicy Bypass -File scripts\run-scan.ps1 -Install`.
+  next on, and a scan cut off by a restart carries on at the next sign-in (D-93). William must be signed in to Windows (a locked screen is fine). Set up or repair it with `powershell -ExecutionPolicy Bypass -File scripts\run-scan.ps1 -Install`.
 - **04:17 daily, the fallback**: the same scan on GitHub (`.github/workflows/scan.yml`), which skips itself when the PC
   has already scanned. Google has refused GitHub's servers since 17 Dec, so expect a blocked scan there. Every run
   ends in the job `scan-health`, red when today's scan is missing, blocked, under 80% or not of every city. The routine `radar-scan-kick`

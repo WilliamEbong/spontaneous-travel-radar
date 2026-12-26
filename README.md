@@ -137,7 +137,7 @@ The scan runs on William's PC because Google refuses GitHub's servers (D-91). Se
 powershell -ExecutionPolicy Bypass -File scripts\run-scan.ps1 -Install
 ```
 
-It makes its own clone in `~\radar-scan` and registers the daily Windows task `SpontaneousTravelRadar` (02:00). The
+It makes its own clone in `~\radar-scan` and registers the Windows task `SpontaneousTravelRadar` (daily at 02:00, and at sign-in). The
 GitHub workflow stays as the fallback and skips itself when the PC has already scanned. To go back to GitHub only:
 `Unregister-ScheduledTask SpontaneousTravelRadar`.
 
