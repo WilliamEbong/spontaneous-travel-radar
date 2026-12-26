@@ -6,11 +6,15 @@ async (page) => {
   await page.route('https://api.github.com/**', async (route) => {
     const request = route.request();
     const name = request.url().match(/config\/([\w.]+)/)?.[1];
-    if (request.method() === 'PUT') {
-      saved[name] = Buffer.from(request.postDataJSON().content, 'base64').toString('utf8');
-      return route.fulfill({ json: {} });
+    const allowed = /^https:\/\/api\.github\.com\/repos\/WilliamEbong\/spontaneous-travel-radar(\/|$)/.test(request.url());
+    if (allowed && request.method() === 'PUT' && request.headers().authorization === 'Bearer test-token') {
+      const body = request.postDataJSON();
+      if (['cities.yaml', 'scoring.yaml', 'days_off.yaml'].includes(name) && body.branch === 'main' && body.sha === 'local') {
+        saved[name] = Buffer.from(body.content, 'base64').toString('utf8');
+        return route.fulfill({ json: {} });
+      }
     }
-    if (request.method() !== 'GET') { blocked.push(request.url()); return route.abort(); }
+    if (!allowed || request.method() !== 'GET') { blocked.push(`${request.method()} ${request.url()}`); return route.abort(); }
     const text = name ? saved[name] ?? await configFile(name) : '';
     return route.fulfill({ json: { sha: 'local', content: Buffer.from(text).toString('base64') } });
   });
@@ -23,6 +27,10 @@ async (page) => {
   await page.getByRole('button', { name: 'Move Las Vegas up' }).click();
   await page.locator('#crows [role=switch]').nth(2).click({ force: true });
   await page.locator('#settings-body input[name=mode][value=live]').check({ force: true });
+  await page.getByRole('switch', { name: 'No day off needed' }).click({ force: true });
+  await page.locator('#f-dayoffHit').fill('85');
+  await page.locator('[data-iso="2026-10-14"]').click();
+  await page.locator('[data-iso="2026-10-15"]').dblclick();
   await page.locator('#save-btn').click();
   await page.getByText('Saved. Applies').waitFor({ timeout: 10000 });
   const changes = {};
@@ -36,5 +44,6 @@ async (page) => {
   await page.getByRole('button', { name: 'Disconnect' }).click();
   const tokenLeft = await page.evaluate(() => localStorage.getItem('radar.githubToken'));
   await page.unroute('https://api.github.com/**');
-  return { changes, disabled, blocked, tokenLeft };
+  const daysOff = (saved['days_off.yaml'] ?? '').split('\n').filter((l) => /^(extra|blocked):/.test(l));
+  return { changes, disabled, daysOff, blocked, tokenLeft };
 }
