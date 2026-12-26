@@ -22,10 +22,10 @@ Never run a live `scan`, a manual workflow, or `scripts/run-scan.ps1`. Never sav
 Compare what the page prints with the files behind it. A page that loads is not a pass. Read `/hits/data/latest.json`, `/hits/hits/index.json` and `/hits/data/history/2026-10-08.csv`.
 
 - **Verdict**, all four states: headline count, top hit and prices match `is_hit` rows, the best of each trip class. The top hit has the highest `final_score`. `empty` and `passed` say nothing is worth booking. Open a hit's brief: lodging, events and links match its Markdown file.
-- **Scored 70 or more**: 0, 3, 8 and 8 trips across the four states. Each row's stage, score and price match its `hits/index.json` entry, and `passed` shows one near miss.
+- **Scored 70 or more**: 0, 3, 8 and 8 trips across the four states. Each row's stage, score and price match its `hits/index.json` entry, and `passed` shows one near miss (91; this state sets that trip's own hit line to 100).
 - **City cards**: each card shows its `best_by_city` row (score, total for two, per-person fare, dates, stops, share, class). Click all four sorts and read the order each time: Score high to low, Price low to high, A to Z, My order as in `config/cities.yaml`. Score and Price agree on this data: change a price or score in `latest.json` so they differ.
 - **Open a city**: one row per `windows` entry for it, best score first; the price history matches `data/series.json` (add an earlier day to one city there, so the chart draws, and check its low and high); the Google Flights link carries that trip's airport and dates.
-- **Score**: open several breakdowns, with a tap and with the keyboard. The points add up to the score shown (rounding aside). Escape closes.
+- **Score**: open several breakdowns, with a tap and with the keyboard (focus alone opens it; Enter then closes it). The points add up to the score shown (rounding aside). Escape closes.
 - **Scoring table** (`table.html`): row count equals the CSV, all four sorts order correctly, the filter narrows and its count agrees.
 - **Health and note**: coverage, errors and requests match `latest.json` `health`; the newest daily note renders.
 - **Settings save**: on `/hits/index.html` run [settings-save.js](settings-save.js) through `browser_run_code_unsafe` with its absolute path as `filename`. It answers for GitHub, so no request reaches the real one. Expect Las Vegas above Seattle, `disabled` holding only `montreal`, one line added to `cities.yaml`, only the `mode:` line changed in `scoring.yaml` with its comment kept, `blocked` empty and `tokenLeft` null.
@@ -50,4 +50,4 @@ Compare what the page prints with the files behind it. A page that loads is not 
 
 ## Report and clean up
 
-Give a pass or fail per flow with the page value beside the file value, screenshots of `/hits/` at both widths, console errors, and test counts. A missing `sw.js` error in the states without a copy is expected. Any mismatch is a fail, even if the tests pass. Close Playwright, stop your server and leave `git status` as you found it. The live Google and SerpApi scan, and a real save to GitHub, are not tested here: say so and leave them to William.
+Give a pass or fail per flow with the page value beside the file value, screenshots of `/hits/` at both widths (scroll to the bottom first: cards stay blank until seen), console errors, and test counts. A missing `sw.js` error in the states without a copy is expected. Any mismatch not under Known faults is a fail, even if the tests pass. Close Playwright, stop your server and leave `git status` as you found it. The live Google and SerpApi scan, and a real save to GitHub, are not tested here: say so and leave them to William.
