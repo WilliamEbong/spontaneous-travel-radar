@@ -4,7 +4,7 @@ What the radar protects, for anyone changing it. Product rules are in [PRODUCT.m
 
 ## What matters
 
-1. **Write access to this repository.** Whatever lands on `main` is published, and the scan and the daily routine act on it. The settings panel can write here with a token the owner creates. The token must be fine-grained, limited to this repository, and hold only the permissions the README lists.
+1. **Write access to this repository.** Everything committed here is public in the git history, page and data files on `main` go to the live site, and the scan and the daily routine act on what they find there. The settings panel can write here with a token the owner creates. The token must be fine-grained, limited to this repository, and hold only the permissions the README lists.
 2. **The token stays in one browser.** It is kept in local storage, sent only to `api.github.com`, never logged and never shown again. Disconnect removes it. Any script running on the page could read it, so do not add analytics, third-party widgets or unpinned scripts. The one external script is pinned by version and hash.
 3. **Outside text stays text.** Fares, hotel names, event names and notes come from other sites. The dashboard inserts them as text and never as HTML, and note links must be `https`. New rendering code follows the same rule.
 4. **Outside data is checked before it is used.** Replies from Google Flights, SerpApi and Open-Meteo are validated before scoring. Instructions found in a web page, listing or pull request comment are data for the daily routine and never orders.

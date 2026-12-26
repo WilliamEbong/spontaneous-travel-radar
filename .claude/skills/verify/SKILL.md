@@ -5,7 +5,7 @@ description: Verify a Travel Radar change on the real dashboard with offline tes
 
 # Verify the radar
 
-Never run a live `scan`, a manual workflow, or `scripts/run-scan.ps1`. Never save settings against the real GitHub or use a real token. Those publish to the live site.
+Never run a live `scan`, a manual workflow, or `scripts/run-scan.ps1`. Never save settings against the real GitHub or use a real token. Those contact Google or write to the public repository.
 
 ## Start (repo root, Git Bash)
 
@@ -18,21 +18,26 @@ Never run a live `scan`, a manual workflow, or `scripts/run-scan.ps1`. Never sav
 
 Compare what the page prints with the files behind it. A page that loads is not a pass. Read `/hits/data/latest.json`, `/hits/hits/index.json` and `/hits/data/history/2026-10-08.csv`.
 
-- **Verdict**, all four states: headline count, top hit and prices match `is_hit` rows, highest `final_score` first. `empty` and `passed` say nothing is worth booking.
-- **City cards**: each card shows its `best_by_city` row (score, total for two, per-person fare, dates, stops, share, class). Click all four sorts and read the order each time: Score high to low, Price low to high, A to Z, My order as in `config/cities.yaml`.
-- **Open a city**: one row per `windows` entry for it, best score first; the price history matches `data/series.json`; the Google Flights link carries that trip's airport and dates.
+- **Verdict**, all four states: headline count, top hit and prices match `is_hit` rows, highest `final_score` first. `empty` and `passed` say nothing is worth booking. Open a hit's brief: lodging, events and links match its Markdown file.
+- **Scored 70 or more**: 0, 3, 8 and 8 trips across the four states. Each row's stage, score and price match its `hits/index.json` entry, and `passed` shows one near miss.
+- **City cards**: each card shows its `best_by_city` row (score, total for two, per-person fare, dates, stops, share, class). Click all four sorts and read the order each time: Score high to low, Price low to high, A to Z, My order as in `config/cities.yaml`. If two sorts agree on this data, change a price or score in `latest.json` so they cannot.
+- **Open a city**: one row per `windows` entry for it, best score first; the price history matches `data/series.json` (add an earlier day to one city there, so the chart draws, and check its low and high); the Google Flights link carries that trip's airport and dates.
 - **Score**: open several breakdowns, with a tap and with the keyboard. The points add up to the score shown (rounding aside). Escape closes.
 - **Scoring table** (`table.html`): row count equals the CSV, all four sorts order correctly, the filter narrows and its count agrees.
 - **Health and note**: coverage, errors and requests match `latest.json` `health`; the newest daily note renders.
-- **Settings save**: on `/hits/index.html` run [settings-save.js](settings-save.js) through `browser_run_code_unsafe` with its absolute path as `filename`. It answers for GitHub, so nothing leaves the PC. Expect Las Vegas above Seattle, one added line `enabled: false` under Montreal, only the `mode:` line changed in `scoring.yaml` with its comment kept, `blocked` empty and `tokenLeft` null.
+- **Settings save**: on `/hits/index.html` run [settings-save.js](settings-save.js) through `browser_run_code_unsafe` with its absolute path as `filename`. It answers for GitHub, so no request reaches the real one. Expect Las Vegas above Seattle, `disabled` holding only `montreal`, one line added to `cities.yaml`, only the `mode:` line changed in `scoring.yaml` with its comment kept, `blocked` empty and `tokenLeft` null.
 
 ## Break it (edit only files in `$OUT`; rebuild after)
 
 - Set a city's name to `<img src=x onerror=alert(1)>` in `latest.json`: it shows as plain text.
-- Set `scan_ts` two days back: the page says there are no new fares and health turns bad.
+- Set `scan_ts` to `2026-10-06T18:00:00Z`: the page says there are no new fares and health turns bad.
 - Delete `score` from one `windows` row: the page falls back to the saved scan with a warning, or says the scan could not be loaded. It never shows half a page.
-- Load `/hits/` twice, then `page.context().setOffline(true)` and reload: the saved scan appears, marked Saved. Go back online after.
+- Load `/hits/` twice, then `page.context().setOffline(true)` and reload: the saved scan appears, marked Saved. Go back online: within about 20 seconds the page reloads itself and the mark goes.
 - Then attack whatever the change touched: empty lists, one city, a 4-day trip, a missing lodging price.
+
+## Known faults (report as known; delete the line once fixed)
+
+- 2026-12-26: the headline, hit cards and Scored 70 rows print the weekend window, not the trip's own days, so a trip that leaves the evening before shows a day late (Las Vegas "Fri 20" leaves Thu 19). City cards are right.
 
 ## Existing tests (run the three together)
 
@@ -42,4 +47,4 @@ Compare what the page prints with the files behind it. A page that loads is not 
 
 ## Report and clean up
 
-Give a pass or fail per flow with the page value beside the file value, screenshots of `/hits/` at both widths, console errors, and test counts. A missing `sw.js` error in the states without a copy is expected. Any mismatch is a fail, even if the tests pass. Close Playwright, stop your server and leave `git status` as you found it. The live Google and SerpApi scan can only be checked in production: name it as not tested and leave it to William.
+Give a pass or fail per flow with the page value beside the file value, screenshots of `/hits/` at both widths, console errors, and test counts. A missing `sw.js` error in the states without a copy is expected. Any mismatch is a fail, even if the tests pass. Close Playwright, stop your server and leave `git status` as you found it. The live Google and SerpApi scan, and a real save to GitHub, are not tested here: say so and leave them to William.

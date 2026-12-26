@@ -14,10 +14,6 @@ async (page) => {
     const text = name ? saved[name] ?? await configFile(name) : '';
     return route.fulfill({ json: { sha: 'local', content: Buffer.from(text).toString('base64') } });
   });
-  const save = async () => {
-    await page.locator('#save-btn').click();
-    await page.getByText('Saved. Applies').waitFor({ timeout: 10000 });
-  };
   await page.evaluate(() => localStorage.removeItem('radar.githubToken'));
   await page.reload();
   await page.getByRole('button', { name: 'Settings' }).click();
@@ -27,15 +23,18 @@ async (page) => {
   await page.getByRole('button', { name: 'Move Las Vegas up' }).click();
   await page.locator('#crows [role=switch]').nth(2).click({ force: true });
   await page.locator('#settings-body input[name=mode][value=live]').check({ force: true });
-  await save();
+  await page.locator('#save-btn').click();
+  await page.getByText('Saved. Applies').waitFor({ timeout: 10000 });
   const changes = {};
   for (const [name, text] of Object.entries(saved)) {
     const before = (await configFile(name)).split('\n'), after = text.split('\n');
     changes[name] = { removed: before.filter((l) => !after.includes(l)), added: after.filter((l) => !before.includes(l)),
       lines: [before.length, after.length], cities: name === 'cities.yaml' ? after.filter((l) => l.startsWith('  - key:')).slice(0, 8) : undefined };
   }
+  const cityBlocks = (saved['cities.yaml'] ?? '').split(/^  - key: /m).slice(1);
+  const disabled = cityBlocks.filter((block) => /^    enabled: false/m.test(block)).map((block) => block.split('\n')[0].trim());
   await page.getByRole('button', { name: 'Disconnect' }).click();
   const tokenLeft = await page.evaluate(() => localStorage.getItem('radar.githubToken'));
   await page.unroute('https://api.github.com/**');
-  return { changes, blocked, tokenLeft };
+  return { changes, disabled, blocked, tokenLeft };
 }
