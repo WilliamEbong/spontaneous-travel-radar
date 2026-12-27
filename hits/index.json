@@ -6,16 +6,16 @@
   "window_id": "2027-04-17_mon-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-27",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 87,
   "score_p2": 87,
-  "events_pts": null,
-  "final_score": null,
-  "score": 87,
+  "events_pts": 4.9,
+  "final_score": 92,
+  "score": 92,
   "hit_threshold": 80,
   "flights_cad_2pax": 1112,
   "price_pp": 556,
@@ -23,9 +23,9 @@
   "total_cad": 1404.6,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-27T09:43:19+00:00",
-  "path_json": "hits/candidates/2026-12-27_denver_2027-04-17_mon-off.json",
-  "path_md": "hits/candidates/2026-12-27_denver_2027-04-17_mon-off.md",
+  "created": "2026-12-27T14:35:07+00:00",
+  "path_json": "hits/dry-run/2026-12-27_denver_2027-04-17_mon-off.json",
+  "path_md": "hits/dry-run/2026-12-27_denver_2027-04-17_mon-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -68,6 +68,13 @@
     "points": null,
     "max": null,
     "input": "Populus Denver, hotel, $237 a night all-in, total $237 (Google: 20% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 4.9,
+    "max": 10,
+    "input": "+4.9: Nocturne jazz supper club, RiNo (+1.6), RiNo Art District murals (+1.6), I Follow Rivers: Indigenous Worlds in Latin America, Denver Art Museum (+1), Intimately Bound: Gender in the Inca World, Denver Art Museum (+0.72)"
    }
   ]
  },
@@ -78,16 +85,16 @@
   "window_id": "2027-04-16_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-27",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 90,
   "score_p2": 91,
-  "events_pts": null,
-  "final_score": null,
-  "score": 91,
+  "events_pts": 4.9,
+  "final_score": 96,
+  "score": 96,
   "hit_threshold": 80,
   "flights_cad_2pax": 1112,
   "price_pp": 556,
@@ -95,9 +102,9 @@
   "total_cad": 1663.6,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-27T09:43:15+00:00",
-  "path_json": "hits/candidates/2026-12-27_denver_2027-04-16_fri-off.json",
-  "path_md": "hits/candidates/2026-12-27_denver_2027-04-16_fri-off.md",
+  "created": "2026-12-27T14:35:06+00:00",
+  "path_json": "hits/dry-run/2026-12-27_denver_2027-04-16_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-27_denver_2027-04-16_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -140,6 +147,13 @@
     "points": null,
     "max": null,
     "input": "Populus Denver, hotel, $248 a night all-in, total $496 (Google: 31% less than usual)"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 4.9,
+    "max": 10,
+    "input": "+4.9: Nocturne jazz supper club, RiNo (+1.6), RiNo Art District murals (+1.6), I Follow Rivers: Indigenous Worlds in Latin America, Denver Art Museum (+1), Intimately Bound: Gender in the Inca World, Denver Art Museum (+0.72)"
    }
   ]
  },
@@ -150,16 +164,16 @@
   "window_id": "2027-04-16_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-27",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 91,
   "score_p2": 91,
-  "events_pts": null,
-  "final_score": null,
-  "score": 91,
+  "events_pts": 6.2,
+  "final_score": 97,
+  "score": 97,
   "hit_threshold": 80,
   "flights_cad_2pax": 735,
   "price_pp": 368,
@@ -167,9 +181,9 @@
   "total_cad": 881,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2026-12-27T09:43:12+00:00",
-  "path_json": "hits/candidates/2026-12-27_montreal_2027-04-16_fri-off.json",
-  "path_md": "hits/candidates/2026-12-27_montreal_2027-04-16_fri-off.md",
+  "created": "2026-12-27T14:35:06+00:00",
+  "path_json": "hits/dry-run/2026-12-27_montreal_2027-04-16_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-27_montreal_2027-04-16_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -212,6 +226,13 @@
     "points": null,
     "max": null,
     "input": "M Montreal, hotel, $102 a night all-in, total $102"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 6.2,
+    "max": 10,
+    "input": "+6.2: Upstairs Jazz Bar & Grill, downtown (+2.4), Old Montreal and Old Port walk (+1.6), Marie Chouinard: Becoming Breath, Montreal Museum of Fine Arts (+1.44), Sovereign Stitches + Wild Weaves, McCord Stewart Museum (+0.8)"
    }
   ]
  },

@@ -1,0 +1,51 @@
+{
+ "city": "denver",
+ "window_id": "2027-04-17_mon-off",
+ "researched": "2026-12-27",
+ "items": [
+  {
+   "name": "Nocturne jazz supper club, RiNo",
+   "url": "https://www.exploretock.com/nocturnejazz/",
+   "uniqueness": 2,
+   "fit": 1,
+   "price_cad": 30,
+   "famous": false,
+   "reason": "Intimate jazz supper club in RiNo; that weekend's programme not listed yet, cover estimated about $30."
+  },
+  {
+   "name": "RiNo Art District murals",
+   "url": "https://rinoartdistrict.org/",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Free walk through Denver's street-art district, bars and breweries around it."
+  },
+  {
+   "name": "Intimately Bound: Gender in the Inca World, Denver Art Museum",
+   "url": "https://www.denverartmuseum.org/en/exhibitions",
+   "uniqueness": 2,
+   "fit": 0.6,
+   "price_cad": 35,
+   "famous": false,
+   "reason": "Art and history of the Inca world, on view to 25 Apr 2027; admission estimated about $35."
+  },
+  {
+   "name": "I Follow Rivers: Indigenous Worlds in Latin America, Denver Art Museum",
+   "url": "https://www.denverartmuseum.org/en/exhibitions",
+   "uniqueness": 2,
+   "fit": 0.5,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Large Indigenous Latin American art show, on view to July 2027; same ticket as the museum visit (counted once)."
+  }
+ ],
+ "negatives": [
+  "No hip-hop, R&B or jazz show with a fixed date found yet for 16-18 Apr 2027; the Denver Jazz Fest is the week before (6-11 Apr).",
+  "Event pages could not be opened from this session; finds come from search results, so confirm dates before booking.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}
