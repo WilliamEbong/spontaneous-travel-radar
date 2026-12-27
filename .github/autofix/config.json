@@ -2,7 +2,6 @@
   "example": "radar/score.py",
   "allowed": [
     "radar/",
-    "scripts/",
     "tests/",
     "docs/",
     "README.md",
@@ -12,11 +11,8 @@
     "tests/"
   ],
   "protected": [
-    "scripts/run-scan.ps1",
-    "scripts/tune_loop.py",
-    "scripts/watchdog.py",
-    "radar/publish.py",
-    "radar/quality.py",
+    "radar/publish",
+    "radar/quality",
     "docs/SECURITY.md"
   ]
 }

@@ -95,14 +95,13 @@ def report():
     if action == "close":
         gh("issue", "close", str(open_issue["number"]), "-R", repo, "-c", f"It works again: {url}")
     elif action == "comment":
+        gh("issue", "edit", str(open_issue["number"]), "-R", repo, "--add-label", "needs-william")
         gh("issue", "comment", str(open_issue["number"]), "-R", repo, "-b", f"It failed again: {url}")
     elif action in ("repair", "ask"):
         log = failed_log(os.environ.get("RUN_ID"), repo)
         label = "auto-fix" if action == "repair" else "needs-william"
         body = issue_body(name, url, log)
-        link = gh("issue", "create", "-R", repo, "-t", title, "-l", label, "-F", "-", stdin=body).strip()
-        print(link)
-        gh("issue", "lock", link)
+        print(gh("issue", "create", "-R", repo, "-t", title, "-l", label, "-F", "-", stdin=body))
 
 
 if __name__ == "__main__":
