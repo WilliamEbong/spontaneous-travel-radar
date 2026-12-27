@@ -13,6 +13,7 @@ jobs:
       github.event.workflow_run.event != 'pull_request' &&
       github.event.workflow_run.head_branch == 'main' &&
       contains(fromJSON('["failure","timed_out","startup_failure","success"]'), github.event.workflow_run.conclusion) &&
+      github.event.workflow_run.display_title != 'publish' &&
       (github.event.workflow_run.conclusion != 'success' ||
        github.event.workflow_run.name != 'scan' ||
        github.event.workflow_run.event != 'push' ||
@@ -33,7 +34,7 @@ jobs:
       - run: python3 .github/autofix/autofix.py report
         env:
           GH_TOKEN: ${{ github.token }}
-          NAME: ${{ github.event.workflow_run.name }}
+          NAME: ${{ github.event.workflow_run.name }}${{ github.event.workflow_run.event == 'schedule' && ' on schedule' || '' }}
           URL: ${{ github.event.workflow_run.html_url }}
           RUN_ID: ${{ github.event.workflow_run.id }}
           CONCLUSION: ${{ github.event.workflow_run.conclusion }}
@@ -71,15 +72,18 @@ jobs:
           ISSUE="${BRANCH#claude/fix-}"
           [[ "$ISSUE" =~ ^[0-9]+$ ]] || { echo "::error::$BRANCH does not name an issue"; exit 1; }
           echo "ISSUE=$ISSUE" >> "$GITHUB_ENV"
-          gh issue view "$ISSUE" --json labels --jq '.labels[].name' | grep -qx auto-fix
-          PR=$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number')
+          gh issue view "$ISSUE" --json labels,state,title > "$RUNNER_TEMP/issue.json"
+          jq -e '.state == "OPEN" and any(.labels[]; .name == "auto-fix")' "$RUNNER_TEMP/issue.json"
+          echo "PROVEN=$(jq '.title | test("(tests|ci|site deployment) failed$")' "$RUNNER_TEMP/issue.json")" >> "$GITHUB_ENV"
+          PR=$(gh pr list --head "$BRANCH" --base main --state open --json number,isCrossRepository,headRefOid \
+            --jq "[.[] | select((.isCrossRepository | not) and .headRefOid == \"$HEAD_SHA\")][0].number")
           [[ "$PR" =~ ^[0-9]+$ ]] || { echo "::error::no open pull request for $BRANCH"; exit 1; }
           echo "PR=$PR" >> "$GITHUB_ENV"
 
       - name: Check what the repair changes
         id: gate
         run: |
-          gh api --paginate --slurp "repos/$GH_REPO/pulls/$PR/files?per_page=100" | jq add > "$RUNNER_TEMP/files.json"
+          gh api --paginate --slurp "repos/$GH_REPO/pulls/$PR/files?per_page=100" > "$RUNNER_TEMP/files.json"
           python3 .github/autofix/autofix.py gate "$RUNNER_TEMP/files.json" > "$RUNNER_TEMP/hold.txt"
           if [ -n "$(tr -d '[:space:]' < "$RUNNER_TEMP/hold.txt")" ]; then
             { echo "The tests pass, but this repair waits for William:"; echo; cat "$RUNNER_TEMP/hold.txt"; } > "$RUNNER_TEMP/note.md"
@@ -94,37 +98,46 @@ jobs:
         if: steps.gate.outputs.merge == 'yes'
         run: |
           gh pr merge "$PR" --squash --match-head-commit "$HEAD_SHA"
-          echo "sha=$(gh pr view "$PR" --json mergeCommit --jq .mergeCommit.oid)" >> "$GITHUB_OUTPUT"
 
       - name: Publish and check the live page
+        id: live
         if: steps.merge.outcome == 'success'
         run: |
           START=$(date -u +%Y-%m-%dT%H:%M:%SZ)
-          gh workflow run scan.yml --ref main -f skip_if_done=true
-          for _ in $(seq 80); do
-            sleep 20
-            RUN=$(gh run list -w scan.yml -e workflow_dispatch -L 5 --json databaseId,createdAt --jq "[.[] | select(.createdAt >= \"$START\")][0].databaseId // empty")
-            [ -n "$RUN" ] || continue
-            RESULT=$(gh run view "$RUN" --json jobs --jq '.jobs[] | select(.name == "deploy") | .conclusion // empty')
-            [ -n "$RESULT" ] && break
+          gh workflow run scan.yml --ref main -f publish_only=true
+          for _ in $(seq 60); do
+            sleep 10
+            RESULT=$(gh run list -w scan.yml -e workflow_dispatch -L 10 --json displayTitle,createdAt,conclusion \
+              --jq "[.[] | select(.createdAt >= \"$START\" and .displayTitle == \"publish\")][0].conclusion // empty" || true)
+            [ -z "$RESULT" ] || break
           done
-          echo "deploy: ${RESULT:-no answer}"
+          echo "publish: ${RESULT:-no answer}"
+          [ "$RESULT" != failure ] || { echo "broken=yes" >> "$GITHUB_OUTPUT"; exit 1; }
           [ "$RESULT" = success ]
-          curl -fsS --retry 5 --retry-all-errors "https://williamebong.github.io/spontaneous-travel-radar/" | grep -q 'Travel Radar'
-          curl -fsS --retry 5 --retry-all-errors "https://williamebong.github.io/spontaneous-travel-radar/data/latest.json" | jq -e .scan_date
-          gh issue close "$ISSUE" -c "Repaired in #$PR and live."
+          SITE=https://williamebong.github.io/spontaneous-travel-radar
+          curl -fsS --retry 5 --retry-all-errors "$SITE/" -o "$RUNNER_TEMP/page.html" &&
+            grep -q 'Travel Radar' "$RUNNER_TEMP/page.html" &&
+            curl -fsS --retry 5 --retry-all-errors "$SITE/data/latest.json" -o "$RUNNER_TEMP/latest.json" &&
+            jq -e .scan_date "$RUNNER_TEMP/latest.json" ||
+            { echo "broken=yes" >> "$GITHUB_OUTPUT"; exit 1; }
+          if [ "$PROVEN" = true ]; then
+            gh issue close "$ISSUE" -c "Repaired in #$PR and live."
+          else
+            gh issue comment "$ISSUE" -b "Repaired in #$PR and live. This closes when the next run succeeds."
+          fi
 
       - name: Undo a repair that broke the live page
-        if: failure() && steps.merge.outcome == 'success'
-        env:
-          MERGED: ${{ steps.merge.outputs.sha }}
+        if: failure() && steps.live.outputs.broken == 'yes'
         run: |
+          git fetch -q origin main
+          MERGED=$(git log origin/main -20 --format='%H %s' | grep -F "(#$PR)" | head -1 | cut -d' ' -f1)
+          [ -n "$MERGED" ]
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
           git pull -q --rebase origin main
           git revert --no-edit "$MERGED"
           git push origin HEAD:main
-          gh workflow run scan.yml --ref main -f skip_if_done=true
+          gh workflow run scan.yml --ref main -f publish_only=true
 
       - name: Tell William when it did not finish
         if: failure() && env.ISSUE != ''
