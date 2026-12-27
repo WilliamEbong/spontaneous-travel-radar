@@ -1,0 +1,18 @@
+{
+  "example": "radar/score.py",
+  "allowed": [
+    "radar/",
+    "tests/",
+    "docs/",
+    "README.md",
+    "HANDOFF.md"
+  ],
+  "tests": [
+    "tests/"
+  ],
+  "protected": [
+    "radar/publish",
+    "radar/quality",
+    "docs/SECURITY.md"
+  ]
+}

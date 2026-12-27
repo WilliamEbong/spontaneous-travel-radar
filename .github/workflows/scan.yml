@@ -1,4 +1,5 @@
 name: scan
+run-name: ${{ inputs.publish_only == 'true' && 'publish' || '' }}
 # Daily collector + Pages deploy. A push that touches the dashboard or the digests only redeploys Pages (no scan).
 on:
   schedule:
@@ -17,12 +18,16 @@ on:
         description: "Skip when today's scan already exists (scan-kick.yml sets this; a manual run leaves it false and always scans)"
         required: false
         default: "false"
+      publish_only:
+        description: "Publish the page without scanning (autofix.yml sets this)"
+        required: false
+        default: "false"
   push:
     branches: [main]
     paths: ["index.html", "table.html", "sw.js", "site/**", "data/digests/**", "data/latest.json"]   # the daily routine's note and the PC's scan (run-scan.ps1) show up the same morning
 
 concurrency:   # Pages-only pushes get their own queue so they never cancel a waiting scan
-  group: ${{ github.event_name == 'push' && 'pages' || 'scan' }}
+  group: ${{ (github.event_name == 'push' || inputs.publish_only == 'true') && 'pages' || 'scan' }}
   cancel-in-progress: false
 
 jobs:
@@ -36,13 +41,13 @@ jobs:
         with:
           ref: main   # latest main, so a queued Pages-only run still ships the newest scan data
       - uses: actions/setup-python@v5
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && inputs.publish_only != 'true'
         with:
           python-version: "3.12"
           cache: pip
           cache-dependency-path: pyproject.toml
       - name: Install
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && inputs.publish_only != 'true'
         run: pip install -e .
       - name: Already scanned today?
         id: done
@@ -54,7 +59,7 @@ jobs:
           echo "today=$([ "$d" = "$(python -c "from datetime import datetime; from radar.windows import CALGARY; print(datetime.now(CALGARY).date())")" ] && echo yes || echo no)" >> "$GITHUB_OUTPUT"
           echo "latest scan_date=$d"
       - name: Scan
-        if: github.event_name != 'push' && steps.done.outputs.today != 'yes'
+        if: github.event_name != 'push' && inputs.publish_only != 'true' && steps.done.outputs.today != 'yes'
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           PYTHONTZPATH: ""   # use the pip tzdata package (Alberta/BC rule changes), not the runner's older zone files
@@ -64,7 +69,7 @@ jobs:
           python -m radar.main scan --budget "${BUDGET:-900}" ${CITIES:+--cities "$CITIES"}
           python -c "import json; h=json.load(open('data/latest.json'))['health']; h.pop('fetch_errors'); print(h)"
       - name: Commit data
-        if: always() && github.event_name != 'push'   # keep the SerpApi counter even if the scan failed
+        if: always() && github.event_name != 'push' && inputs.publish_only != 'true'   # keep the SerpApi counter even if the scan failed
         run: |
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
@@ -92,7 +97,7 @@ jobs:
 
   scan-health:
     needs: scan
-    if: "${{ !cancelled() && (github.event_name != 'push' || startsWith(github.event.head_commit.message, 'chore: data scan')) }}"
+    if: "${{ !cancelled() && inputs.publish_only != 'true' && (github.event_name != 'push' || startsWith(github.event.head_commit.message, 'chore: data scan')) }}"
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

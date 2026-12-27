@@ -1,0 +1,146 @@
+name: autofix
+# How this works: .github/autofix/PROMPT.md
+on:
+  workflow_run:
+    workflows: [scan, scan-kick, tests]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  report:
+    if: >-
+      github.event.workflow_run.event != 'pull_request' &&
+      github.event.workflow_run.head_branch == 'main' &&
+      contains(fromJSON('["failure","timed_out","startup_failure","success"]'), github.event.workflow_run.conclusion) &&
+      github.event.workflow_run.display_title != 'publish' &&
+      (github.event.workflow_run.conclusion != 'success' ||
+       github.event.workflow_run.name != 'scan' ||
+       github.event.workflow_run.event != 'push' ||
+       startsWith(github.event.workflow_run.head_commit.message, 'chore: data scan'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: read
+      issues: write
+    concurrency:
+      group: autofix-report
+      queue: max
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 .github/autofix/autofix.py report
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NAME: ${{ github.event.workflow_run.name }}${{ github.event.workflow_run.event == 'schedule' && ' on schedule' || '' }}
+          URL: ${{ github.event.workflow_run.html_url }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+
+  merge:
+    if: >-
+      github.event.workflow_run.name == 'tests' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      startsWith(github.event.workflow_run.head_branch, 'claude/fix-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      actions: write
+      contents: write
+      issues: write
+      pull-requests: write
+    concurrency:
+      group: autofix-merge
+      queue: max
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      BRANCH: ${{ github.event.workflow_run.head_branch }}
+      HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Find the pull request and its issue
+        run: |
+          ISSUE="${BRANCH#claude/fix-}"
+          [[ "$ISSUE" =~ ^[0-9]+$ ]] || { echo "::error::$BRANCH does not name an issue"; exit 1; }
+          echo "ISSUE=$ISSUE" >> "$GITHUB_ENV"
+          gh issue view "$ISSUE" --json labels,state,title > "$RUNNER_TEMP/issue.json"
+          jq -e '.state == "OPEN" and any(.labels[]; .name == "auto-fix")' "$RUNNER_TEMP/issue.json"
+          echo "PROVEN=$(jq '.title | test("(tests|ci|site deployment) failed$")' "$RUNNER_TEMP/issue.json")" >> "$GITHUB_ENV"
+          PR=$(gh pr list --head "$BRANCH" --base main --state open --json number,isCrossRepository,headRefOid \
+            --jq "[.[] | select((.isCrossRepository | not) and .headRefOid == \"$HEAD_SHA\")][0].number")
+          [[ "$PR" =~ ^[0-9]+$ ]] || { echo "::error::no open pull request for $BRANCH"; exit 1; }
+          echo "PR=$PR" >> "$GITHUB_ENV"
+
+      - name: Check what the repair changes
+        id: gate
+        run: |
+          gh api --paginate --slurp "repos/$GH_REPO/pulls/$PR/files?per_page=100" > "$RUNNER_TEMP/files.json"
+          python3 .github/autofix/autofix.py gate "$RUNNER_TEMP/files.json" > "$RUNNER_TEMP/hold.txt"
+          if [ -n "$(tr -d '[:space:]' < "$RUNNER_TEMP/hold.txt")" ]; then
+            { echo "The tests pass, but this repair waits for William:"; echo; cat "$RUNNER_TEMP/hold.txt"; } > "$RUNNER_TEMP/note.md"
+            gh pr comment "$PR" --body-file "$RUNNER_TEMP/note.md"
+            gh issue edit "$ISSUE" --add-label needs-william
+          else
+            echo "merge=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Merge
+        id: merge
+        if: steps.gate.outputs.merge == 'yes'
+        run: |
+          gh pr merge "$PR" --squash --match-head-commit "$HEAD_SHA"
+
+      - name: Publish and check the live page
+        id: live
+        if: steps.merge.outcome == 'success'
+        run: |
+          START=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+          gh workflow run scan.yml --ref main -f publish_only=true
+          for _ in $(seq 60); do
+            sleep 10
+            RESULT=$(gh run list -w scan.yml -e workflow_dispatch -L 10 --json displayTitle,createdAt,conclusion \
+              --jq "[.[] | select(.createdAt >= \"$START\" and .displayTitle == \"publish\")][0].conclusion // empty" || true)
+            [ -z "$RESULT" ] || break
+          done
+          echo "publish: ${RESULT:-no answer}"
+          [ "$RESULT" != failure ] || { echo "broken=yes" >> "$GITHUB_OUTPUT"; exit 1; }
+          [ "$RESULT" = success ]
+          SITE=https://williamebong.github.io/spontaneous-travel-radar
+          curl -fsS --retry 5 --retry-all-errors "$SITE/" -o "$RUNNER_TEMP/page.html" &&
+            grep -q 'Travel Radar' "$RUNNER_TEMP/page.html" &&
+            curl -fsS --retry 5 --retry-all-errors "$SITE/data/latest.json" -o "$RUNNER_TEMP/latest.json" &&
+            jq -e .scan_date "$RUNNER_TEMP/latest.json" ||
+            { echo "broken=yes" >> "$GITHUB_OUTPUT"; exit 1; }
+          if [ "$PROVEN" = true ]; then
+            gh issue close "$ISSUE" -c "Repaired in #$PR and live."
+          else
+            gh issue comment "$ISSUE" -b "Repaired in #$PR and live. This closes when the next run succeeds."
+          fi
+
+      - name: Undo a repair that broke the live page
+        if: failure() && steps.live.outputs.broken == 'yes'
+        run: |
+          git fetch -q origin main
+          MERGED=$(git log origin/main -20 --format='%H %s' | grep -F "(#$PR)" | head -1 | cut -d' ' -f1)
+          [ -n "$MERGED" ]
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git pull -q --rebase origin main
+          git revert --no-edit "$MERGED"
+          git push origin HEAD:main
+          gh workflow run scan.yml --ref main -f publish_only=true
+
+      - name: Tell William when it did not finish
+        if: failure() && env.ISSUE != ''
+        run: |
+          gh issue edit "$ISSUE" --add-label needs-william
+          gh issue comment "$ISSUE" -b "The repair did not go live cleanly and needs a look: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
