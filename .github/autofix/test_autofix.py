@@ -2,7 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
-from autofix import LOG_CHARS, hold_reasons, issue_body, plan_report
+from autofix import LOG_CHARS, hold_reasons, issue_body, plan_report, started_before_the_failure
 
 CONFIG = json.loads(Path(__file__).with_name("config.json").read_text(encoding="utf-8"))
 TESTS = CONFIG["tests"][0]
@@ -74,6 +74,13 @@ class Report(unittest.TestCase):
         body = issue_body("ci", "https://example.test/1", log)
         self.assertIn("the real reason", body)
         self.assertNotIn("cleanup", body)
+
+    def test_a_run_from_before_the_failure_is_no_proof_of_recovery(self):
+        body = issue_body("ci", "https://github.com/o/r/actions/runs/200", "log")
+        self.assertTrue(started_before_the_failure("199", body))
+        self.assertFalse(started_before_the_failure("200", body))
+        self.assertFalse(started_before_the_failure("201", body))
+        self.assertFalse(started_before_the_failure("", body))
 
 
 if __name__ == "__main__":

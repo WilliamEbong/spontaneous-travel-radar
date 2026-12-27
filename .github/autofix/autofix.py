@@ -6,6 +6,7 @@ FILES is GitHub's list of a pull request's files, as pages of JSON (gh api --pag
 """
 import json
 import os
+import re
 import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
@@ -50,6 +51,11 @@ def plan_report(succeeded, open_issue, repairs_today):
     return "repair" if repairs_today < MAX_REPAIRS_A_DAY else "ask"
 
 
+def started_before_the_failure(run_id, body):
+    failed = re.search(r"/actions/runs/(\d+)", body or "")
+    return bool(run_id and failed and int(run_id) < int(failed[1]))
+
+
 def issue_body(name, url, log):
     end = log.rfind("##[error]")
     if end >= 0:
@@ -91,6 +97,8 @@ def report():
     open_issue = next((i for i in issues if i["state"] == "open" and i["title"] == title), None)
     repairs = {i["number"] for i in issues if i["created_at"] >= since and "auto-fix" in [x["name"] for x in i["labels"]]}
     action = plan_report(os.environ["CONCLUSION"] == "success", open_issue, len(repairs))
+    if action == "close" and started_before_the_failure(os.environ.get("RUN_ID"), open_issue["body"]):
+        action = "nothing"
     print(action)
     if action == "close":
         gh("issue", "close", str(open_issue["number"]), "-R", repo, "-c", f"It works again: {url}")
