@@ -1,0 +1,10 @@
+{
+  "example": "radar/score.py",
+  "tests": ["tests/"],
+  "protected": [
+    ".github/", ".claude/", ".agents/", ".specify/", "claude.md", "agents.md", ".gitignore", ".env",
+    "config/", "routine/", "data/", "hits/", "pyproject.toml", "tests/conftest.py", "conftest.py", "pytest.ini", "tox.ini", "setup.cfg",
+    "scripts/run-scan.ps1", "scripts/tune_loop.py", "scripts/watchdog.py", "radar/publish.py", "radar/quality.py", "docs/security.md",
+    "site/", "index.html", "table.html", "sw.js"
+  ]
+}
