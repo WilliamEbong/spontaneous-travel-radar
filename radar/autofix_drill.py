@@ -2,4 +2,4 @@
 
 
 def nights(first_day, last_day):
-    return (last_day - first_day).days + 1
+    return (last_day - first_day).days
