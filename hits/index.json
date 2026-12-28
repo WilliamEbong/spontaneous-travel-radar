@@ -6,16 +6,16 @@
   "window_id": "2027-02-27_mon-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-28",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 86,
   "score_p2": 86,
-  "events_pts": null,
-  "final_score": null,
-  "score": 86,
+  "events_pts": 10,
+  "final_score": 96,
+  "score": 96,
   "hit_threshold": 80,
   "flights_cad_2pax": 671,
   "price_pp": 336,
@@ -23,9 +23,9 @@
   "total_cad": 868,
   "lodging_source": "rental",
   "drop_reason": null,
-  "created": "2026-12-28T09:23:52+00:00",
-  "path_json": "hits/candidates/2026-12-28_toronto_2027-02-27_mon-off.json",
-  "path_md": "hits/candidates/2026-12-28_toronto_2027-02-27_mon-off.md",
+  "created": "2026-12-28T14:35:15+00:00",
+  "path_json": "hits/dry-run/2026-12-28_toronto_2027-02-27_mon-off.json",
+  "path_md": "hits/dry-run/2026-12-28_toronto_2027-02-27_mon-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -68,6 +68,13 @@
     "points": null,
     "max": null,
     "input": "Home in Downtown - Twin Room, rental, $145 a night all-in, total $145"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 10,
+    "max": 10,
+    "input": "+10: AGO: Dawoud Bey, Material Histories, Living Landscapes (+3), AGO: Sunday Best: The Power & The Glory of Black Style (+2.4), The Rex Hotel Jazz & Blues Bar (+2.4), Kensington Market and Chinatown (+1.6), Pablo Ziegler Quintet with Roberta Gambarini, Koerner Hall (+0.84)"
    }
   ]
  },
@@ -78,16 +85,16 @@
   "window_id": "2027-02-26_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-28",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 86,
   "score_p2": 86,
-  "events_pts": null,
-  "final_score": null,
-  "score": 86,
+  "events_pts": 9.4,
+  "final_score": 95,
+  "score": 95,
   "hit_threshold": 80,
   "flights_cad_2pax": 671,
   "price_pp": 336,
@@ -95,9 +102,9 @@
   "total_cad": 868,
   "lodging_source": "rental",
   "drop_reason": null,
-  "created": "2026-12-28T09:23:49+00:00",
-  "path_json": "hits/candidates/2026-12-28_toronto_2027-02-26_fri-off.json",
-  "path_md": "hits/candidates/2026-12-28_toronto_2027-02-26_fri-off.md",
+  "created": "2026-12-28T14:35:14+00:00",
+  "path_json": "hits/dry-run/2026-12-28_toronto_2027-02-26_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-28_toronto_2027-02-26_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -140,6 +147,13 @@
     "points": null,
     "max": null,
     "input": "Home in Downtown - Twin Room, rental, $145 a night all-in, total $145"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 9.4,
+    "max": 10,
+    "input": "+9.4: AGO: Dawoud Bey, Material Histories, Living Landscapes (+3), AGO: Sunday Best: The Power & The Glory of Black Style (+2.4), The Rex Hotel Jazz & Blues Bar (+2.4), Kensington Market and Chinatown (+1.6)"
    }
   ]
  },
@@ -150,16 +164,16 @@
   "window_id": "2027-04-09_fri-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2026-12-28",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 87,
   "score_p2": 91,
-  "events_pts": null,
-  "final_score": null,
-  "score": 91,
+  "events_pts": 8.8,
+  "final_score": 100,
+  "score": 100,
   "hit_threshold": 80,
   "flights_cad_2pax": 720,
   "price_pp": 360,
@@ -167,9 +181,9 @@
   "total_cad": 1121,
   "lodging_source": "rental",
   "drop_reason": null,
-  "created": "2026-12-28T09:23:45+00:00",
-  "path_json": "hits/candidates/2026-12-28_toronto_2027-04-09_fri-off.json",
-  "path_md": "hits/candidates/2026-12-28_toronto_2027-04-09_fri-off.md",
+  "created": "2026-12-28T14:35:14+00:00",
+  "path_json": "hits/dry-run/2026-12-28_toronto_2027-04-09_fri-off.json",
+  "path_md": "hits/dry-run/2026-12-28_toronto_2027-04-09_fri-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -212,6 +226,13 @@
     "points": null,
     "max": null,
     "input": "Private Downtown Studio | Quiet & Affordable, rental, $174 a night all-in, total $349"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 8.8,
+    "max": 10,
+    "input": "+8.8: AGO: Dawoud Bey, Material Histories, Living Landscapes (+2.4), The Rex Hotel Jazz & Blues Bar (+2.4), Kensington Market and Chinatown (+1.6), Toronto Biennial of Art at the Aga Khan Museum (+1.4), AGO: Future Geographies, Art in the Century of Climate Change (+0.96)"
    }
   ]
  },
