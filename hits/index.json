@@ -1,5 +1,221 @@
 [
  {
+  "id": "2026-12-28_toronto_2027-02-27_mon-off",
+  "city": "toronto",
+  "city_name": "Toronto",
+  "window_id": "2027-02-27_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-28",
+  "pass": 2,
+  "score_p1": 86,
+  "score_p2": 86,
+  "events_pts": null,
+  "final_score": null,
+  "score": 86,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 671,
+  "price_pp": 336,
+  "ladder": "exceptional",
+  "total_cad": 868,
+  "lodging_source": "rental",
+  "drop_reason": null,
+  "created": "2026-12-28T09:23:52+00:00",
+  "path_json": "hits/candidates/2026-12-28_toronto_2027-02-27_mon-off.json",
+  "path_md": "hits/candidates/2026-12-28_toronto_2027-02-27_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $868 for two, 68% of what this route normally costs (~$1,279)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 3.56,
+    "max": 10,
+    "input": "February/March normals: highs 0\u20135 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Home in Downtown - Twin Room, rental, $145 a night all-in, total $145"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-28_toronto_2027-02-26_fri-off",
+  "city": "toronto",
+  "city_name": "Toronto",
+  "window_id": "2027-02-26_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-28",
+  "pass": 2,
+  "score_p1": 86,
+  "score_p2": 86,
+  "events_pts": null,
+  "final_score": null,
+  "score": 86,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 671,
+  "price_pp": 336,
+  "ladder": "exceptional",
+  "total_cad": 868,
+  "lodging_source": "rental",
+  "drop_reason": null,
+  "created": "2026-12-28T09:23:49+00:00",
+  "path_json": "hits/candidates/2026-12-28_toronto_2027-02-26_fri-off.json",
+  "path_md": "hits/candidates/2026-12-28_toronto_2027-02-26_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $868 for two, 68% of what this route normally costs (~$1,279)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 3.13,
+    "max": 10,
+    "input": "February normals: highs 0 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Home in Downtown - Twin Room, rental, $145 a night all-in, total $145"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-28_toronto_2027-04-09_fri-off",
+  "city": "toronto",
+  "city_name": "Toronto",
+  "window_id": "2027-04-09_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-28",
+  "pass": 2,
+  "score_p1": 87,
+  "score_p2": 91,
+  "events_pts": null,
+  "final_score": null,
+  "score": 91,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 720,
+  "price_pp": 360,
+  "ladder": "exceptional",
+  "total_cad": 1121,
+  "lodging_source": "rental",
+  "drop_reason": null,
+  "created": "2026-12-28T09:23:45+00:00",
+  "path_json": "hits/candidates/2026-12-28_toronto_2027-04-09_fri-off.json",
+  "path_md": "hits/candidates/2026-12-28_toronto_2027-04-09_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,121 for two, 62% of what this route normally costs (~$1,808)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 17.37,
+    "max": 20,
+    "input": "27 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:35 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.83,
+    "max": 10,
+    "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Private Downtown Studio | Quiet & Affordable, rental, $174 a night all-in, total $349"
+   }
+  ]
+ },
+ {
   "id": "2026-12-27_denver_2027-04-17_mon-off",
   "city": "denver",
   "city_name": "Denver",
