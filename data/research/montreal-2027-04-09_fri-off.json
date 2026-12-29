@@ -1,0 +1,53 @@
+{
+ "city": "montreal",
+ "window_id": "2027-04-09_fri-off",
+ "researched": "2026-12-29",
+ "items": [
+  {
+   "name": "Upstairs Jazz Bar & Grill, downtown",
+   "url": "https://www.mtl.org/en/nightlife/upstairs-jazz-bar-grill",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 15,
+   "famous": false,
+   "reason": "Montreal's long-running jazz club with live sets most nights, cover about $5 to $20; the act for 9 Apr was not found."
+  },
+  {
+   "name": "Marie Chouinard: Becoming Breath, Montreal Museum of Fine Arts",
+   "url": "https://www.mbam.qc.ca/en/exhibitions/marie-chouinard-becoming-breath/",
+   "uniqueness": 3,
+   "fit": 0.6,
+   "price_cad": 24,
+   "famous": false,
+   "reason": "The Montreal choreographer's first solo museum show with dancers performing daily, 20 Feb to 9 May 2027; adult ticket estimated."
+  },
+  {
+   "name": "Old Montreal and Old Port walk",
+   "url": "https://www.mtl.org/en/experience",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "17th-century streets and the waterfront, free; history he likes and nothing like it in Calgary."
+  },
+  {
+   "name": "Sovereign Stitches + Wild Weaves, McCord Stewart Museum",
+   "url": "https://museesmontreal.org/en/exhibitions-and-events",
+   "uniqueness": 2,
+   "fit": 0.5,
+   "price_cad": 20,
+   "famous": false,
+   "reason": "Exhibition on view to 18 Apr 2027; admission estimated about $20."
+  }
+ ],
+ "negatives": [
+  "The flight out leaves Calgary at 01:25 on Friday (overnight), landing 07:30; hotel check-in is from 15:00.",
+  "Singuila (French R&B) plays Club Soda on Sat 10 Apr, but the flight home leaves at 21:45 that evening, so it is not counted.",
+  "No hip-hop, R&B or jazz show with a fixed date found for Friday night, 9 Apr.",
+  "Event pages could not be opened from this session; finds come from search results, so confirm dates before booking.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}

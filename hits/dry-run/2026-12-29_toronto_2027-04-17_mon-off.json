@@ -1,0 +1,580 @@
+{
+ "id": "2026-12-29_toronto_2027-04-17_mon-off",
+ "scan_date": "2026-12-29",
+ "created": "2026-12-29T14:35:12+00:00",
+ "mode": "dry-run",
+ "stage": "hit",
+ "status": "done",
+ "drop_reason": null,
+ "is_hit": true,
+ "city": "toronto",
+ "city_name": "Toronto",
+ "window_id": "2027-04-17_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-04-17",
+  "check_out": "2027-04-19",
+  "nights": 2
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "YYZ",
+   "dep": "2027-04-17T00:45:00-06:00",
+   "arr": "2027-04-17T06:35:00-04:00",
+   "airlines": [
+    "F8"
+   ],
+   "flight_numbers": [
+    "F8 628"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 230,
+   "price_cad_2pax": 348
+  },
+  "back": {
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-04-19T10:00:00-04:00",
+   "arr": "2027-04-19T12:20:00-06:00",
+   "airlines": [
+    "F8"
+   ],
+   "flight_numbers": [
+    "F8 623"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 260,
+   "price_cad_2pax": 344
+  },
+  "cad_2pax": 692,
+  "price_pp": 346
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 360,
+  "good": 436,
+  "typical": 509,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 1806.0,
+ "transfers_cad": 52,
+ "conv_pts": 10,
+ "hours_on_ground": 26.9,
+ "airport_to_core_min": 30,
+ "weather": {
+  "score": 6.8,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 26.9,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   0
+  ],
+  "layover_min": 0,
+  "airport_to_core_min": 30,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "non-stop both ways (10)",
+   "airport 30 min from downtown",
+   "no car needed",
+   "lands 06:35"
+  ],
+  "city_name": "Toronto",
+  "rank": 8,
+  "nights": 2,
+  "weather": {
+   "score": 6.833333333333333,
+   "source": "normals",
+   "highs": [
+    11.5,
+    11.5,
+    11.5
+   ],
+   "precip": [
+    40.0,
+    40.0,
+    40.0
+   ],
+   "months": [
+    "April"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 360,
+   "good": 436,
+   "typical": 509
+  }
+ },
+ "pass1": {
+  "score": 89,
+  "components": {
+   "price": 42.65,
+   "time": 17.37,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 6.83
+  },
+  "lodging_cad": 552.0,
+  "lodging_source": "estimate",
+  "total_cad": 1296.0,
+  "share": 0.7176,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 42.65,
+    "max": 45,
+    "input": "complete trip $1,296 for two, 72% of what this route normally costs (~$1,806)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 17.37,
+    "max": 20,
+    "input": "27 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:35"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.83,
+    "max": 10,
+    "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "rental",
+    "name": "Private Downtown Studio | Quiet & Affordable",
+    "link": "https://veamanagement.holidayfuture.com/listings/482880?googleVR=1&utm_source=google&utm_medium=vacation_rentals",
+    "total": 354.0,
+    "currency": "CAD",
+    "total_cad": 354,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 177,
+    "rating": 4.6,
+    "stars": null,
+    "km": 1.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 91,
+    "trip_total_cad": 1098
+   },
+   {
+    "kind": "rental",
+    "name": "Spacious Room with Ensuite Bathroom near Subway, Koreatown UofT - Superior Queen Room",
+    "link": "",
+    "total": 383.0,
+    "currency": "CAD",
+    "total_cad": 383,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 191,
+    "rating": 4.9,
+    "stars": null,
+    "km": 2.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire house, Sleeps 2",
+    "trip_score": 91,
+    "trip_total_cad": 1127
+   },
+   {
+    "kind": "rental",
+    "name": "Home in Downtown - Twin Room",
+    "link": "",
+    "total": 404.0,
+    "currency": "CAD",
+    "total_cad": 404,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 202,
+    "rating": 4.71,
+    "stars": null,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire house, Sleeps 2",
+    "trip_score": 91,
+    "trip_total_cad": 1148
+   },
+   {
+    "kind": "rental",
+    "name": "Sunlit Downtown Toronto Retreat with Private Patio",
+    "link": "https://veamanagement.holidayfuture.com/listings/482835?googleVR=1&utm_source=google&utm_medium=vacation_rentals",
+    "total": 458.0,
+    "currency": "CAD",
+    "total_cad": 458,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 229,
+    "rating": 4.75,
+    "stars": null,
+    "km": 1.7,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 91,
+    "trip_total_cad": 1202
+   },
+   {
+    "kind": "rental",
+    "name": "Unique Studio Apartment with Free Parking",
+    "link": "https://veamanagement.holidayfuture.com/listings/482892?googleVR=1&utm_source=google&utm_medium=vacation_rentals",
+    "total": 509.0,
+    "currency": "CAD",
+    "total_cad": 509,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 254,
+    "rating": 4.4,
+    "stars": null,
+    "km": 1.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 4",
+    "trip_score": 91,
+    "trip_total_cad": 1253
+   },
+   {
+    "kind": "rental",
+    "name": "Green Condo",
+    "link": "https://travelstrove.ca/property/green-garden-condo-entertaiment-disctrict#availability",
+    "total": 514.0,
+    "currency": "CAD",
+    "total_cad": 514,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 228,
+    "rating": 4.95,
+    "stars": null,
+    "km": 1.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 4",
+    "trip_score": 91,
+    "trip_total_cad": 1258
+   },
+   {
+    "kind": "rental",
+    "name": "Stylish Central Suit |TMU & UofT",
+    "link": "https://travelstrove.ca/property/stylish-central-suit-tmu-uoft#availability",
+    "total": 580.0,
+    "currency": "CAD",
+    "total_cad": 580,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 257,
+    "rating": 4.95,
+    "stars": null,
+    "km": 1.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 87,
+    "trip_total_cad": 1324
+   },
+   {
+    "kind": "rental",
+    "name": "Modern Yorkville 1BR + Futon Sleeps 3",
+    "link": "https://lulurealestateinc.com/property/modern-yorkville-1br-futon-sleeps-3#availability",
+    "total": 696.0,
+    "currency": "CAD",
+    "total_cad": 696,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 333,
+    "rating": 4.95,
+    "stars": null,
+    "km": 2.1,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 3",
+    "trip_score": 78,
+    "trip_total_cad": 1440
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 45.0,
+   "time": 17.37,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 6.83
+  },
+  "score": 91,
+  "total_cad": 1098,
+  "share": 0.608,
+  "lodging_cad": 354,
+  "lodging_source": "rental",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,098 for two, 61% of what this route normally costs (~$1,806)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 17.37,
+    "max": 20,
+    "input": "27 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:35 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.83,
+    "max": 10,
+    "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Private Downtown Studio | Quiet & Affordable, rental, $177 a night all-in, total $354"
+   }
+  ]
+ },
+ "pass3": {
+  "events_pts": 5.9,
+  "items": [
+   {
+    "name": "Silkroad Ensemble with C\u00e9cile McLorin Salvant, Meridian Arts Centre",
+    "url": "https://www.eventworld.com/silkroad-ensemble-featuring-cecile-mclorin-salvant-toronto-tickets-04-17-2027/event/475979",
+    "uniqueness": 2,
+    "fit": 0.8,
+    "price_cad": 55,
+    "famous": false,
+    "date": "2027-04-17",
+    "reason": "Leading jazz singer with a world-music ensemble, Sat 17 Apr 19:30 in North York; ticket sites say from $25 to $75, $55 assumed.",
+    "affordability": 0.6,
+    "points": 0.96
+   },
+   {
+    "name": "The Rex Hotel Jazz & Blues Bar",
+    "url": "https://www.therex.ca/",
+    "uniqueness": 3,
+    "fit": 1,
+    "price_cad": 15,
+    "famous": false,
+    "reason": "Toronto's legendary jazz bar on Queen West, live sets every night; that night's programme not checked, cover estimated about $15.",
+    "affordability": 0.8,
+    "points": 2.4
+   },
+   {
+    "name": "Kensington Market and Chinatown",
+    "url": "https://www.kensington-market.ca/",
+    "uniqueness": 2,
+    "fit": 0.8,
+    "price_cad": 0,
+    "famous": false,
+    "reason": "Free wander through Toronto's most famous neighbourhood market, vintage shops and food.",
+    "affordability": 1.0,
+    "points": 1.6
+   },
+   {
+    "name": "AGO: Future Geographies, Art in the Century of Climate Change",
+    "url": "https://ago.ca/exhibitions/future-geographies-art-century-climate-change",
+    "uniqueness": 2,
+    "fit": 0.6,
+    "price_cad": 30,
+    "famous": false,
+    "reason": "Large contemporary art show, March to September 2027 (exact opening day not confirmed); AGO admission estimated about $30.",
+    "affordability": 0.8,
+    "points": 0.96
+   }
+  ],
+  "negatives": [
+   "The outbound is a 00:45 red-eye, and Monday is only a travel morning (flight home 10:00).",
+   "The AGO's Dawoud Bey installation is announced only until spring 2027, so it may have closed and is not counted.",
+   "No dated hip-hop, R&B or Afrobeats show found for 17 or 18 Apr.",
+   "Event pages could not be opened from this session; finds come from search results, so confirm dates before booking.",
+   "Airbnb could not be checked from this session."
+  ],
+  "airbnb": {
+   "hint": "Airbnb not reachable"
+  },
+  "airbnb_used": false,
+  "research": "data/research/toronto-2027-04-17_mon-off.json",
+  "researched": "2026-12-29",
+  "components": {
+   "price": 45.0,
+   "time": 17.37,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 6.83
+  },
+  "score": 91,
+  "total_cad": 1098,
+  "share": 0.608,
+  "lodging_cad": 354,
+  "lodging_source": "rental",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,098 for two, 61% of what this route normally costs (~$1,806)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 17.37,
+    "max": 20,
+    "input": "27 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:35 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.83,
+    "max": 10,
+    "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Private Downtown Studio | Quiet & Affordable, rental, $177 a night all-in, total $354"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 5.9,
+    "max": 10,
+    "input": "+5.9: The Rex Hotel Jazz & Blues Bar (+2.4), Kensington Market and Chinatown (+1.6), Silkroad Ensemble with C\u00e9cile McLorin Salvant, Meridian Arts Centre (+0.96), AGO: Future Geographies, Art in the Century of Climate Change (+0.96)"
+   }
+  ]
+ },
+ "final_score": 97,
+ "score": 97,
+ "total_cad": 1098,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 45.0,
+   "max": 45,
+   "input": "complete trip $1,098 for two, 61% of what this route normally costs (~$1,806)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 17.37,
+   "max": 20,
+   "input": "27 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 10.0,
+   "max": 10,
+   "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:35 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 12.0,
+   "max": 15,
+   "input": "Toronto, rank 8/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 6.83,
+   "max": 10,
+   "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "Private Downtown Studio | Quiet & Affordable, rental, $177 a night all-in, total $354"
+  },
+  {
+   "key": "whats_on",
+   "label": "What's on",
+   "points": 5.9,
+   "max": 10,
+   "input": "+5.9: The Rex Hotel Jazz & Blues Bar (+2.4), Kensington Market and Chinatown (+1.6), Silkroad Ensemble with C\u00e9cile McLorin Salvant, Meridian Arts Centre (+0.96), AGO: Future Geographies, Art in the Century of Climate Change (+0.96)"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20YYZ%20from%20YYC%20on%202027-04-17%20through%202027-04-19",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Downtown%20Toronto%2C%20Toronto%202027-04-17%20to%202027-04-19",
+  "airbnb": "https://www.airbnb.ca/s/Downtown%20Toronto%2C%20Toronto/homes?checkin=2027-04-17&checkout=2027-04-19&adults=2"
+ }
+}

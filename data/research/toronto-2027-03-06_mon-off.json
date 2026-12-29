@@ -1,0 +1,63 @@
+{
+ "city": "toronto",
+ "window_id": "2027-03-06_mon-off",
+ "researched": "2026-12-29",
+ "items": [
+  {
+   "name": "Orbert Davis plays Miles Davis, with Toronto Tenor Madness, Koerner Hall",
+   "url": "https://www.rcmusic.com/concert/orbert-davis-sextet-430801",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 50,
+   "famous": false,
+   "date": "2027-03-06",
+   "reason": "Chicago trumpeter's Miles Davis tribute, opened by Toronto saxophonists playing Coltrane and Rollins, Sat 6 Mar 20:00; from $50, better seats cost more."
+  },
+  {
+   "name": "AGO: Dawoud Bey, Material Histories, Living Landscapes",
+   "url": "https://ago.ca/press-release/dawoud-bey-returns-toronto-installation-exploring-landscapes-black-diasporic-history",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 30,
+   "famous": false,
+   "reason": "Photographer's installation on landscapes of Black diasporic history, on view until spring 2027; exact closing day not confirmed, AGO admission estimated about $30."
+  },
+  {
+   "name": "The Rex Hotel Jazz & Blues Bar",
+   "url": "https://www.therex.ca/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 15,
+   "famous": false,
+   "reason": "Toronto's legendary jazz bar on Queen West, live sets every night; that night's programme not checked, cover estimated about $15."
+  },
+  {
+   "name": "Kensington Market and Chinatown",
+   "url": "https://www.kensington-market.ca/",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Free wander through Toronto's most famous neighbourhood market, vintage shops and food."
+  },
+  {
+   "name": "Toronto Biennial of Art at the Aga Khan Museum",
+   "url": "https://agakhanmuseum.org/whats-on/toronto-biennial-of-art/",
+   "uniqueness": 2,
+   "fit": 0.7,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Free installations from the city's art biennial, on view to 11 Apr 2027; the museum is outside downtown."
+  }
+ ],
+ "negatives": [
+  "Only one night (Sat 6 to Sun 7 Mar), and the outbound is a 01:45 red-eye; home 00:45 Monday.",
+  "Still winter: highs around 5 C, rain or snow on about 13 of 30 days.",
+  "No dated hip-hop, R&B or Afrobeats show found for 6 or 7 Mar.",
+  "Event pages could not be opened from this session; finds come from search results, so confirm dates before booking.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}
