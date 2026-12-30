@@ -1,7 +1,7 @@
 {
  "city": "denver",
  "window_id": "2027-03-06_mon-off",
- "researched": "2026-12-09",
+ "researched": "2026-12-30",
  "items": [
   {
    "name": "'Round the Clock: 24 Hours of Colorado in Prints, Denver Art Museum",
@@ -45,14 +45,16 @@
    "url": "https://www.denverartmuseum.org/en/exhibitions",
    "uniqueness": 2,
    "fit": 0.5,
-   "price_cad": 35,
+   "price_cad": 0,
    "famous": false,
-   "reason": "Major show on view through July 2027, only at DAM."
+   "reason": "Major show on view through July 2027, only at DAM; same ticket as the prints show."
   }
  ],
  "negatives": [
-  "Only 1 night: home flight Sunday 14:49 with a 4.5-hour layover, landing after midnight.",
-  "No hip-hop, R&B or jazz show with a fixed date found yet for 5-7 Mar 2027.",
+  "The flight home leaves at 05:30 Monday with one stop, so Sunday is the last full day.",
+  "Oteil & Friends (jam band with jazz roots) play Cervantes' on Fri 5 and Sat 6 Mar; the only price found is about $96 to $120 US on a ticket reseller, over the concert limit, so not counted.",
+  "No hip-hop, R&B or jazz show with a fixed date in budget found for 6-7 Mar 2027.",
+  "Event pages could not be opened from this session; finds come from search results, so confirm dates before booking.",
   "Airbnb could not be checked from this session."
  ],
  "airbnb": {
