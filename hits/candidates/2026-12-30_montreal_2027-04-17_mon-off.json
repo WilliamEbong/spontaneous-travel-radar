@@ -1,0 +1,448 @@
+{
+ "id": "2026-12-30_montreal_2027-04-17_mon-off",
+ "scan_date": "2026-12-30",
+ "created": "2026-12-30T09:18:01+00:00",
+ "mode": "dry-run",
+ "stage": "candidate",
+ "status": "awaiting_pass3",
+ "drop_reason": null,
+ "is_hit": false,
+ "city": "montreal",
+ "city_name": "Montreal",
+ "window_id": "2027-04-17_mon-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-04-17",
+  "check_out": "2027-04-18",
+  "nights": 1
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "YUL",
+   "dep": "2027-04-17T00:45:00-06:00",
+   "arr": "2027-04-17T07:10:00-04:00",
+   "airlines": [
+    "AC"
+   ],
+   "flight_numbers": [
+    "AC 328"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 265,
+   "price_cad_2pax": 543
+  },
+  "back": {
+   "from": "YUL",
+   "to": "YYC",
+   "dep": "2027-04-18T21:45:00-04:00",
+   "arr": "2027-04-19T00:25:00-06:00",
+   "airlines": [
+    "F8"
+   ],
+   "flight_numbers": [
+    "F8 119"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 280,
+   "price_cad_2pax": 373
+  },
+  "cad_2pax": 916,
+  "price_pp": 458
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 541,
+  "good": 626,
+  "typical": 668,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 1788.25,
+ "transfers_cad": 44,
+ "conv_pts": 10,
+ "hours_on_ground": 24.1,
+ "airport_to_core_min": 45,
+ "weather": {
+  "score": 6.9,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 24.1,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   0
+  ],
+  "layover_min": 0,
+  "airport_to_core_min": 45,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "non-stop both ways (10)",
+   "airport 45 min from downtown",
+   "no car needed",
+   "lands 07:10"
+  ],
+  "city_name": "Montreal",
+  "rank": 9,
+  "nights": 1,
+  "weather": {
+   "score": 6.866666666666667,
+   "source": "normals",
+   "highs": [
+    11.6,
+    11.6,
+    11.6
+   ],
+   "precip": [
+    40.0,
+    40.0,
+    40.0
+   ],
+   "months": [
+    "April"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 541,
+   "good": 626,
+   "typical": 668
+  }
+ },
+ "pass1": {
+  "score": 90,
+  "components": {
+   "price": 44.03,
+   "time": 15.54,
+   "convenience": 10.0,
+   "city": 13.5,
+   "weather": 6.87
+  },
+  "lodging_cad": 304.75,
+  "lodging_source": "estimate",
+  "total_cad": 1264.75,
+  "share": 0.7073,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 44.03,
+    "max": 45,
+    "input": "complete trip $1,265 for two, 71% of what this route normally costs (~$1,788)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.54,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 07:10"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 13.5,
+    "max": 15,
+    "input": "Montreal, rank 9/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.87,
+    "max": 10,
+    "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "M Montreal",
+    "link": "http://www.m-montreal.com/",
+    "total": 103.0,
+    "currency": "CAD",
+    "total_cad": 103,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 81,
+    "rating": 4.6,
+    "stars": 4,
+    "km": 1.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 91,
+    "trip_total_cad": 1063
+   },
+   {
+    "kind": "hotel",
+    "name": "Le Square Phillips H\u00f4tel & Suites",
+    "link": "http://www.squarephillips.com/",
+    "total": 213.0,
+    "currency": "CAD",
+    "total_cad": 213,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 179,
+    "rating": 4.6,
+    "stars": 4,
+    "km": 0.2,
+    "fringe": false,
+    "deal": "16% less than usual",
+    "deal_label": "Deal",
+    "detail": "4:00 PM",
+    "trip_score": 91,
+    "trip_total_cad": 1173
+   },
+   {
+    "kind": "hotel",
+    "name": "Boxotel",
+    "link": "https://www.boxotel.com/",
+    "total": 216.0,
+    "currency": "CAD",
+    "total_cad": 216,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 181,
+    "rating": 4.6,
+    "stars": 4,
+    "km": 1.3,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 91,
+    "trip_total_cad": 1176
+   },
+   {
+    "kind": "rental",
+    "name": "The Alexander Hotel - Old Montreal",
+    "link": "",
+    "total": 227.0,
+    "currency": "CAD",
+    "total_cad": 227,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 191,
+    "rating": 4.3,
+    "stars": null,
+    "km": 0.7,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Sleeps 2, 1 bedroom",
+    "trip_score": 91,
+    "trip_total_cad": 1187
+   },
+   {
+    "kind": "hotel",
+    "name": "Maison Sainte-Th\u00e9r\u00e8se",
+    "link": "https://maisonsco.com/",
+    "total": 228.0,
+    "currency": "CAD",
+    "total_cad": 228,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 192,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 1.2,
+    "fringe": false,
+    "deal": "22% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 91,
+    "trip_total_cad": 1188
+   },
+   {
+    "kind": "hotel",
+    "name": "Maison Saint-Vincent",
+    "link": "https://www.maisonsco.com/",
+    "total": 228.0,
+    "currency": "CAD",
+    "total_cad": 228,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 192,
+    "rating": 4.7,
+    "stars": 4,
+    "km": 1.2,
+    "fringe": false,
+    "deal": "16% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 91,
+    "trip_total_cad": 1188
+   },
+   {
+    "kind": "hotel",
+    "name": "Eurostars Old Montreal Suites & Apartments",
+    "link": "https://www.eurostarshotels.com/eurostars-old-montreal-suites-&-apartments.html?referer_code=lb0gg00yx&utm_source=google&utm_medium=business&utm_campaign=lb0gg00yx",
+    "total": 236.0,
+    "currency": "CAD",
+    "total_cad": 236,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 198,
+    "rating": 4.6,
+    "stars": 4,
+    "km": 0.8,
+    "fringe": false,
+    "deal": "30% less than usual",
+    "deal_label": "Great Deal",
+    "detail": "4:00 PM",
+    "trip_score": 91,
+    "trip_total_cad": 1196
+   },
+   {
+    "kind": "hotel",
+    "name": "LHotel Montreal",
+    "link": "http://www.lhotelmontreal.com/",
+    "total": 284.0,
+    "currency": "CAD",
+    "total_cad": 284,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 239,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 0.7,
+    "fringe": false,
+    "deal": "25% less than usual",
+    "deal_label": "Great Deal",
+    "detail": "3:00 PM",
+    "trip_score": 91,
+    "trip_total_cad": 1244
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 45.0,
+   "time": 15.54,
+   "convenience": 10.0,
+   "city": 13.5,
+   "weather": 6.87
+  },
+  "score": 91,
+  "total_cad": 1063,
+  "share": 0.5944,
+  "lodging_cad": 103,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,063 for two, 59% of what this route normally costs (~$1,788)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.54,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 07:10 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 13.5,
+    "max": 15,
+    "input": "Montreal, rank 9/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.87,
+    "max": 10,
+    "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "M Montreal, hotel, $103 a night all-in, total $103"
+   }
+  ]
+ },
+ "pass3": null,
+ "final_score": null,
+ "score": 91,
+ "total_cad": 1063,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 45.0,
+   "max": 45,
+   "input": "complete trip $1,063 for two, 59% of what this route normally costs (~$1,788)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 15.54,
+   "max": 20,
+   "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 10.0,
+   "max": 10,
+   "input": "non-stop both ways (10) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 07:10 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 13.5,
+   "max": 15,
+   "input": "Montreal, rank 9/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 6.87,
+   "max": 10,
+   "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "M Montreal, hotel, $103 a night all-in, total $103"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20YUL%20from%20YYC%20on%202027-04-17%20through%202027-04-18",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Old%20Montreal%2C%20Montreal%202027-04-17%20to%202027-04-18",
+  "airbnb": "https://www.airbnb.ca/s/Old%20Montreal%2C%20Montreal/homes?checkin=2027-04-17&checkout=2027-04-18&adults=2"
+ }
+}

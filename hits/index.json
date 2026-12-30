@@ -1,5 +1,221 @@
 [
  {
+  "id": "2026-12-30_denver_2027-03-06_mon-off",
+  "city": "denver",
+  "city_name": "Denver",
+  "window_id": "2027-03-06_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-30",
+  "pass": 2,
+  "score_p1": 82,
+  "score_p2": 82,
+  "events_pts": null,
+  "final_score": null,
+  "score": 82,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 1062,
+  "price_pp": 531,
+  "ladder": "good",
+  "total_cad": 1487.6,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-30T09:18:13+00:00",
+  "path_json": "hits/candidates/2026-12-30_denver_2027-03-06_mon-off.json",
+  "path_md": "hits/candidates/2026-12-30_denver_2027-03-06_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,488 for two, 67% of what this route normally costs (~$2,205)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 13.16,
+    "max": 20,
+    "input": "20 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop, 135-min layover (5) \u00b7 airport 40 min from downtown \u00b7 no car needed \u00b7 lands 08:36 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 10.5,
+    "max": 15,
+    "input": "Denver, rank 7/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.23,
+    "max": 10,
+    "input": "March normals: highs 13 \u00b0C, rain on 6 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "The Slate Hotel Denver Downtown, Tapestry by Hilton, hotel, $185 a night all-in, total $370"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30_toronto_2027-02-20_mon-off",
+  "city": "toronto",
+  "city_name": "Toronto",
+  "window_id": "2027-02-20_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-30",
+  "pass": 2,
+  "score_p1": 85,
+  "score_p2": 79,
+  "events_pts": null,
+  "final_score": null,
+  "score": 79,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 692,
+  "price_pp": 346,
+  "ladder": "exceptional",
+  "total_cad": 957,
+  "lodging_source": "rental",
+  "drop_reason": null,
+  "created": "2026-12-30T09:18:10+00:00",
+  "path_json": "hits/candidates/2026-12-30_toronto_2027-02-20_mon-off.json",
+  "path_md": "hits/candidates/2026-12-30_toronto_2027-02-20_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 38.41,
+    "max": 45,
+    "input": "complete trip $957 for two, 75% of what this route normally costs (~$1,277)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 3.13,
+    "max": 10,
+    "input": "February normals: highs 0 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Spacious Room with Ensuite Bathroom near Subway, Koreatown UofT - Superior Queen Room, rental, $213 a night all-in, total $213"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30_montreal_2027-04-17_mon-off",
+  "city": "montreal",
+  "city_name": "Montreal",
+  "window_id": "2027-04-17_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-30",
+  "pass": 2,
+  "score_p1": 90,
+  "score_p2": 91,
+  "events_pts": null,
+  "final_score": null,
+  "score": 91,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 916,
+  "price_pp": 458,
+  "ladder": "exceptional",
+  "total_cad": 1063,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-30T09:18:01+00:00",
+  "path_json": "hits/candidates/2026-12-30_montreal_2027-04-17_mon-off.json",
+  "path_md": "hits/candidates/2026-12-30_montreal_2027-04-17_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,063 for two, 59% of what this route normally costs (~$1,788)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.54,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 07:10 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 13.5,
+    "max": 15,
+    "input": "Montreal, rank 9/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.87,
+    "max": 10,
+    "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "M Montreal, hotel, $103 a night all-in, total $103"
+   }
+  ]
+ },
+ {
   "id": "2026-12-29_montreal_2027-04-09_fri-off",
   "city": "montreal",
   "city_name": "Montreal",
