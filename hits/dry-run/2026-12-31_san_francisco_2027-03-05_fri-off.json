@@ -1,0 +1,525 @@
+{
+ "id": "2026-12-31_san_francisco_2027-03-05_fri-off",
+ "scan_date": "2026-12-31",
+ "created": "2026-12-31T14:35:34+00:00",
+ "mode": "dry-run",
+ "stage": "hit",
+ "status": "done",
+ "drop_reason": null,
+ "is_hit": true,
+ "city": "san_francisco",
+ "city_name": "San Francisco",
+ "window_id": "2027-03-05_fri-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-03-05",
+  "check_out": "2027-03-07",
+  "nights": 2
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "SFO",
+   "dep": "2027-03-05T06:30:00-06:00",
+   "arr": "2027-03-05T10:39:00-08:00",
+   "airlines": [
+    "AC"
+   ],
+   "flight_numbers": [
+    "AC 201",
+    "AC 562"
+   ],
+   "stops": 1,
+   "layover_min": 111,
+   "duration_min": 369,
+   "price_cad_2pax": 478
+  },
+  "back": {
+   "from": "SFO",
+   "to": "YYC",
+   "dep": "2027-03-07T05:30:00-08:00",
+   "arr": "2027-03-07T12:44:00-06:00",
+   "airlines": [
+    "DL"
+   ],
+   "flight_numbers": [
+    "DL 1331",
+    "DL 3705"
+   ],
+   "stops": 1,
+   "layover_min": 64,
+   "duration_min": 314,
+   "price_cad_2pax": 303
+  },
+  "cad_2pax": 781,
+  "price_pp": 390
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 396,
+  "good": 482,
+  "typical": 589,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 1855.12,
+ "transfers_cad": 60,
+ "conv_pts": 5,
+ "hours_on_ground": 18.4,
+ "airport_to_core_min": 35,
+ "weather": {
+  "score": 8.3,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 18.4,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   1,
+   1
+  ],
+  "layover_min": 111,
+  "airport_to_core_min": 35,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "one stop each way, 111-min layover (5)",
+   "airport 35 min from downtown",
+   "no car needed",
+   "lands 10:39"
+  ],
+  "city_name": "San Francisco",
+  "rank": 8,
+  "nights": 2,
+  "weather": {
+   "score": 8.333333333333334,
+   "source": "normals",
+   "highs": [
+    17.0,
+    17.0,
+    17.0
+   ],
+   "precip": [
+    33.33333333333333,
+    33.33333333333333,
+    33.33333333333333
+   ],
+   "months": [
+    "March"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 396,
+   "good": 482,
+   "typical": 589
+  }
+ },
+ "pass1": {
+  "score": 82,
+  "components": {
+   "price": 45.0,
+   "time": 11.84,
+   "convenience": 5.0,
+   "city": 12.0,
+   "weather": 8.33
+  },
+  "lodging_cad": 454.72,
+  "lodging_source": "estimate",
+  "total_cad": 1295.72,
+  "share": 0.6985,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,296 for two, 70% of what this route normally costs (~$1,855)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 11.84,
+    "max": 20,
+    "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 111-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 10:39"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.33,
+    "max": 10,
+    "input": "March normals: highs 17 \u00b0C, rain on 10 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "The Donatello",
+    "link": "https://www.extraholidays.com/san-francisco-california/the-donatello?utm_medium=listing&utm_source=google-local&utm_campaign=na_gmb_na_locallisting_na_allusers&utm_content=svcthedonatello&identifier=psearch",
+    "total": 346.0,
+    "currency": "USD",
+    "total_cad": 484.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 147,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 80,
+    "trip_total_cad": 1325.4
+   },
+   {
+    "kind": "hotel",
+    "name": "Galleria Park Hotel",
+    "link": "https://www.galleriapark.com/",
+    "total": 404.0,
+    "currency": "USD",
+    "total_cad": 565.6,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 172,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 2.2,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 74,
+    "trip_total_cad": 1406.6
+   },
+   {
+    "kind": "hotel",
+    "name": "Grand Hyatt San Francisco",
+    "link": "https://www.hyatt.com/grand-hyatt/en-US/sfous-grand-hyatt-san-francisco?src=corp_lclb_google_seo_sfous&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "total": 425.0,
+    "currency": "USD",
+    "total_cad": 595.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 180,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.9,
+    "fringe": false,
+    "deal": "20% less than usual",
+    "deal_label": "Deal",
+    "detail": "4:00 PM",
+    "trip_score": 72,
+    "trip_total_cad": 1436.0
+   },
+   {
+    "kind": "hotel",
+    "name": "Hotel Emblem San Francisco",
+    "link": "https://www.hotelemblem.com/?utm_source=google-gbp&utm_medium=organic&utm_campaign=gbp",
+    "total": 437.0,
+    "currency": "USD",
+    "total_cad": 611.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 192,
+    "rating": 4.5,
+    "stars": 4,
+    "km": 1.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 71,
+    "trip_total_cad": 1452.8
+   },
+   {
+    "kind": "rental",
+    "name": "Cozy studio in San Francisco's Union Square neighborhood with great amenities!",
+    "link": "",
+    "total": 1286.0,
+    "currency": "USD",
+    "total_cad": 1800.4,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 643,
+    "rating": 4.51,
+    "stars": null,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 4",
+    "trip_score": 23,
+    "trip_total_cad": 2641.4
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 43.07,
+   "time": 11.84,
+   "convenience": 5.0,
+   "city": 12.0,
+   "weather": 8.33
+  },
+  "score": 80,
+  "total_cad": 1325.4,
+  "share": 0.7145,
+  "lodging_cad": 484.4,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.07,
+    "max": 45,
+    "input": "complete trip $1,325 for two, 71% of what this route normally costs (~$1,855)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 11.84,
+    "max": 20,
+    "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 111-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 10:39 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.33,
+    "max": 10,
+    "input": "March normals: highs 17 \u00b0C, rain on 10 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "The Donatello, hotel, $242 a night all-in, total $484"
+   }
+  ]
+ },
+ "pass3": {
+  "events_pts": 5.3,
+  "items": [
+   {
+    "name": "Ambrose Akinmusire Quartet, SFJAZZ Center",
+    "url": "https://www.sfjazz.org/tickets/productions/26-27/ambrose-akinmusire-quartet/",
+    "uniqueness": 3,
+    "fit": 1,
+    "price_cad": 63,
+    "famous": false,
+    "date": "2027-03-05",
+    "reason": "Bay Area jazz trumpeter at the city's jazz hall, Friday 7:30 pm; the night before is priced from US$45, this night's price not confirmed (one reseller shows US$106). Over the $60 line, so it earns no points.",
+    "affordability": 0.0,
+    "points": 0.0
+   },
+   {
+    "name": "Ferry Plaza Farmers Market, Ferry Building",
+    "url": "https://www.ferrybuildingmarketplace.com/",
+    "uniqueness": 3,
+    "fit": 0.9,
+    "price_cad": 0,
+    "famous": true,
+    "date": "2027-03-06",
+    "reason": "The city's landmark Saturday farmers market on the waterfront, free to browse (Sat 6 Mar).",
+    "affordability": 1.0,
+    "points": 2.7
+   },
+   {
+    "name": "Dewey Crumpler: Sonic Lineages, Museum of the African Diaspora",
+    "url": "https://www.moadsf.org/exhibitions/dewey-crumpler-sonic-lineages",
+    "uniqueness": 3,
+    "fit": 0.8,
+    "price_cad": 20,
+    "famous": false,
+    "reason": "San Francisco painter's first major museum show, on all three floors to 30 May 2027; entry estimated about $20. Go on Friday: the museum's site mentions an install closure from 6 Mar without a year.",
+    "affordability": 0.8,
+    "points": 1.92
+   },
+   {
+    "name": "Klee Behind the Mask, SFMOMA",
+    "url": "https://www.sfmoma.org/calendar/",
+    "uniqueness": 2,
+    "fit": 0.6,
+    "price_cad": 42,
+    "famous": true,
+    "reason": "Paul Klee exhibition listed through 18 Apr 2027; adult entry about US$30 (estimated).",
+    "affordability": 0.6,
+    "points": 0.72
+   }
+  ],
+  "negatives": [
+   "One stop each way, and the flight home leaves SFO at 05:30 Sunday, so Saturday night is short.",
+   "No hip-hop or R&B show found for Friday 5 or Saturday 6 March.",
+   "Event pages could not be opened from this session; finds come from search results, so confirm dates and prices before booking.",
+   "Airbnb could not be checked from this session."
+  ],
+  "airbnb": {
+   "hint": "Airbnb not reachable"
+  },
+  "airbnb_used": false,
+  "research": "data/research/san_francisco-2027-03-05_fri-off.json",
+  "researched": "2026-12-31",
+  "components": {
+   "price": 43.07,
+   "time": 11.84,
+   "convenience": 5.0,
+   "city": 12.0,
+   "weather": 8.33
+  },
+  "score": 80,
+  "total_cad": 1325.4,
+  "share": 0.7145,
+  "lodging_cad": 484.4,
+  "lodging_source": "hotel",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.07,
+    "max": 45,
+    "input": "complete trip $1,325 for two, 71% of what this route normally costs (~$1,855)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 11.84,
+    "max": 20,
+    "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 111-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 10:39 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.33,
+    "max": 10,
+    "input": "March normals: highs 17 \u00b0C, rain on 10 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "The Donatello, hotel, $242 a night all-in, total $484"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 5.3,
+    "max": 10,
+    "input": "+5.3: Ferry Plaza Farmers Market, Ferry Building (+2.7), Dewey Crumpler: Sonic Lineages, Museum of the African Diaspora (+1.92), Klee Behind the Mask, SFMOMA (+0.72)"
+   }
+  ]
+ },
+ "final_score": 85,
+ "score": 85,
+ "total_cad": 1325.4,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 43.07,
+   "max": 45,
+   "input": "complete trip $1,325 for two, 71% of what this route normally costs (~$1,855)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 11.84,
+   "max": 20,
+   "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 5.0,
+   "max": 10,
+   "input": "one stop each way, 111-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 10:39 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 12.0,
+   "max": 15,
+   "input": "San Francisco, rank 8/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 8.33,
+   "max": 10,
+   "input": "March normals: highs 17 \u00b0C, rain on 10 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "The Donatello, hotel, $242 a night all-in, total $484"
+  },
+  {
+   "key": "whats_on",
+   "label": "What's on",
+   "points": 5.3,
+   "max": 10,
+   "input": "+5.3: Ferry Plaza Farmers Market, Ferry Building (+2.7), Dewey Crumpler: Sonic Lineages, Museum of the African Diaspora (+1.92), Klee Behind the Mask, SFMOMA (+0.72)"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20SFO%20from%20YYC%20on%202027-03-05%20through%202027-03-07",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Union%20Square%2C%20San%20Francisco%202027-03-05%20to%202027-03-07",
+  "airbnb": "https://www.airbnb.ca/s/Union%20Square%2C%20San%20Francisco/homes?checkin=2027-03-05&checkout=2027-03-07&adults=2"
+ }
+}

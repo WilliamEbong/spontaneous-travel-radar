@@ -1,0 +1,54 @@
+{
+ "city": "san_francisco",
+ "window_id": "2027-03-06_mon-off",
+ "researched": "2026-12-31",
+ "items": [
+  {
+   "name": "Danielle Ponder, The Independent",
+   "url": "https://www.ticketweb.com/event/danielle-ponder-the-independent-tickets/14372874",
+   "uniqueness": 2,
+   "fit": 1,
+   "price_cad": 48,
+   "famous": false,
+   "date": "2027-03-07",
+   "reason": "Soul and R&B singer in a 500-person club, Sunday 8 pm; from US$34 before fees. A touring act, but no Calgary date was looked up."
+  },
+  {
+   "name": "Ferry Plaza Farmers Market, Ferry Building",
+   "url": "https://www.ferrybuildingmarketplace.com/",
+   "uniqueness": 3,
+   "fit": 0.9,
+   "price_cad": 0,
+   "famous": true,
+   "date": "2027-03-06",
+   "reason": "The city's landmark Saturday farmers market on the waterfront, free to browse (Sat 6 Mar)."
+  },
+  {
+   "name": "Dewey Crumpler: Sonic Lineages, Museum of the African Diaspora",
+   "url": "https://www.moadsf.org/exhibitions/dewey-crumpler-sonic-lineages",
+   "uniqueness": 3,
+   "fit": 0.8,
+   "price_cad": 20,
+   "famous": false,
+   "reason": "San Francisco painter's first major museum show, on all three floors to 30 May 2027; entry estimated about $20. The museum's site mentions an install closure 6 Mar to 4 Apr without a year, so check it is open."
+  },
+  {
+   "name": "Klee Behind the Mask, SFMOMA",
+   "url": "https://www.sfmoma.org/calendar/",
+   "uniqueness": 2,
+   "fit": 0.6,
+   "price_cad": 42,
+   "famous": true,
+   "reason": "Paul Klee exhibition listed through 18 Apr 2027; adult entry about US$30 (estimated)."
+  }
+ ],
+ "negatives": [
+  "One stop each way, and the flight home leaves SFO at 05:30 Monday, a short night after the Sunday concert.",
+  "Most of the time there is Saturday from 10:39 and Sunday.",
+  "Event pages could not be opened from this session; finds come from search results, so confirm dates and prices before booking.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}

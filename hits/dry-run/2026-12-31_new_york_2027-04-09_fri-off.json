@@ -1,0 +1,585 @@
+{
+ "id": "2026-12-31_new_york_2027-04-09_fri-off",
+ "scan_date": "2026-12-31",
+ "created": "2026-12-31T14:35:35+00:00",
+ "mode": "dry-run",
+ "stage": "hit",
+ "status": "done",
+ "drop_reason": null,
+ "is_hit": true,
+ "city": "new_york",
+ "city_name": "New York",
+ "window_id": "2027-04-09_fri-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-04-09",
+  "check_out": "2027-04-10",
+  "nights": 1
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "EWR",
+   "dep": "2027-04-09T00:15:00-06:00",
+   "arr": "2027-04-09T09:23:00-04:00",
+   "airlines": [
+    "AC",
+    "UA"
+   ],
+   "flight_numbers": [
+    "AC 156",
+    "UA 3435"
+   ],
+   "stops": 1,
+   "layover_min": 80,
+   "duration_min": 428,
+   "price_cad_2pax": 697
+  },
+  "back": {
+   "from": "EWR",
+   "to": "YYC",
+   "dep": "2027-04-10T11:47:00-04:00",
+   "arr": "2027-04-10T20:48:00-06:00",
+   "airlines": [
+    "DL"
+   ],
+   "flight_numbers": [
+    "DL 2864",
+    "DL 2485"
+   ],
+   "stops": 1,
+   "layover_min": 299,
+   "duration_min": 661,
+   "price_cad_2pax": 567
+  },
+  "cad_2pax": 1264,
+  "price_pp": 632
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 686,
+  "good": 810,
+  "typical": 933,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 2404.6,
+ "transfers_cad": 92,
+ "conv_pts": 2,
+ "hours_on_ground": 11.9,
+ "airport_to_core_min": 45,
+ "weather": {
+  "score": 8.2,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 11.9,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   1,
+   1
+  ],
+  "layover_min": 299,
+  "airport_to_core_min": 45,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "one stop each way, 299-min layover (2)",
+   "airport 45 min from downtown",
+   "no car needed",
+   "lands 09:23"
+  ],
+  "city_name": "New York",
+  "rank": 10,
+  "nights": 1,
+  "weather": {
+   "score": 8.166666666666666,
+   "source": "normals",
+   "highs": [
+    16.4,
+    16.4,
+    16.4
+   ],
+   "precip": [
+    36.666666666666664,
+    36.666666666666664,
+    36.666666666666664
+   ],
+   "months": [
+    "April"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 686,
+   "good": 810,
+   "typical": 933
+  }
+ },
+ "pass1": {
+  "score": 78,
+  "components": {
+   "price": 44.68,
+   "time": 7.68,
+   "convenience": 2.0,
+   "city": 15.0,
+   "weather": 8.17
+  },
+  "lodging_cad": 332.92,
+  "lodging_source": "estimate",
+  "total_cad": 1688.92,
+  "share": 0.7024,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 44.68,
+    "max": 45,
+    "input": "complete trip $1,689 for two, 70% of what this route normally costs (~$2,405)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 7.68,
+    "max": 20,
+    "input": "12 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 2.0,
+    "max": 10,
+    "input": "one stop each way, 299-min layover (2) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 09:23"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 15.0,
+    "max": 15,
+    "input": "New York, rank 10/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.17,
+    "max": 10,
+    "input": "April normals: highs 16 \u00b0C, rain on 11 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "hotel",
+    "name": "Cambria Hotel New York - Chelsea",
+    "link": "https://www.choicehotels.com/new-york/new-york/cambria-hotels/ny537?mc=llgoxxpx",
+    "total": 250.0,
+    "currency": "USD",
+    "total_cad": 350.0,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 217,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.2,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "4:00 PM",
+    "trip_score": 77,
+    "trip_total_cad": 1706.0
+   },
+   {
+    "kind": "hotel",
+    "name": "Life Hotel New York",
+    "link": "https://www.lifehotelnewyork.com/",
+    "total": 252.0,
+    "currency": "USD",
+    "total_cad": 352.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 217,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.3,
+    "fringe": false,
+    "deal": "33% less than usual",
+    "deal_label": "Great Deal",
+    "detail": "3:00 PM",
+    "trip_score": 76,
+    "trip_total_cad": 1708.8
+   },
+   {
+    "kind": "hotel",
+    "name": "INNSiDE by Meli\u00e1 New York NOMAD",
+    "link": "https://www.melia.com/en/hotels/united-states/new-york/innside-new-york-nomad?utm_campaign=google&utm_content=5967&utm_medium=organic&utm_source=directories",
+    "total": 288.0,
+    "currency": "USD",
+    "total_cad": 403.2,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 248,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 1.1,
+    "fringe": false,
+    "deal": "18% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 74,
+    "trip_total_cad": 1759.2
+   },
+   {
+    "kind": "hotel",
+    "name": "Arlo Midtown",
+    "link": "https://arlohotels.com/midtown/",
+    "total": 297.0,
+    "currency": "USD",
+    "total_cad": 415.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 256,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 2.2,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 73,
+    "trip_total_cad": 1771.8
+   },
+   {
+    "kind": "hotel",
+    "name": "The Renwick Hotel",
+    "link": "https://therenwick.com/",
+    "total": 297.0,
+    "currency": "USD",
+    "total_cad": 415.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 256,
+    "rating": 4.3,
+    "stars": 4,
+    "km": 2.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "3:00 PM",
+    "trip_score": 73,
+    "trip_total_cad": 1771.8
+   },
+   {
+    "kind": "hotel",
+    "name": "The Muse New York",
+    "link": "https://www.themusehotel.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing",
+    "total": 302.0,
+    "currency": "USD",
+    "total_cad": 422.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 260,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 2.5,
+    "fringe": false,
+    "deal": "25% less than usual",
+    "deal_label": "Deal",
+    "detail": "3:00 PM",
+    "trip_score": 73,
+    "trip_total_cad": 1778.8
+   },
+   {
+    "kind": "hotel",
+    "name": "Hyatt Centric Times Square New York",
+    "link": "https://www.hyatt.com/hyatt-centric/en-US/nycts-hyatt-centric-times-square?src=corp_lclb_google_seo_nycts&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "total": 302.0,
+    "currency": "USD",
+    "total_cad": 422.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 260,
+    "rating": 4.4,
+    "stars": 4,
+    "km": 2.5,
+    "fringe": false,
+    "deal": "29% less than usual",
+    "deal_label": "Great Deal",
+    "detail": "4:00 PM",
+    "trip_score": 73,
+    "trip_total_cad": 1778.8
+   },
+   {
+    "kind": "rental",
+    "name": "Hotel and the City-Midtown",
+    "link": "https://www.vrbo.com/pdp/lo/83390043?MDPCID=VRBO-META.HPA.WEB-ORGANIC.VR",
+    "total": 377.0,
+    "currency": "USD",
+    "total_cad": 527.8,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 326,
+    "rating": 4.3,
+    "stars": null,
+    "km": 1.3,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Sleeps 4, 1 bedroom",
+    "trip_score": 67,
+    "trip_total_cad": 1883.8
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 43.74,
+   "time": 7.68,
+   "convenience": 2.0,
+   "city": 15.0,
+   "weather": 8.17
+  },
+  "score": 77,
+  "total_cad": 1706.0,
+  "share": 0.7095,
+  "lodging_cad": 350.0,
+  "lodging_source": "hotel",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.74,
+    "max": 45,
+    "input": "complete trip $1,706 for two, 71% of what this route normally costs (~$2,405)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 7.68,
+    "max": 20,
+    "input": "12 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 2.0,
+    "max": 10,
+    "input": "one stop each way, 299-min layover (2) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 09:23 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 15.0,
+    "max": 15,
+    "input": "New York, rank 10/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.17,
+    "max": 10,
+    "input": "April normals: highs 16 \u00b0C, rain on 11 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Cambria Hotel New York - Chelsea, hotel, $350 a night all-in, total $350"
+   }
+  ]
+ },
+ "pass3": {
+  "events_pts": 7.3,
+  "items": [
+   {
+    "name": "Mavis Pusey: Mobile Images, and Woody De Othello, Studio Museum in Harlem",
+    "url": "https://www.studiomuseum.org/press/studio-museum-fall-2026-presentations-spring-2027-exhibition-lineup",
+    "uniqueness": 3,
+    "fit": 0.8,
+    "price_cad": 22,
+    "famous": false,
+    "date": "2027-04-09",
+    "reason": "First major survey of the Jamaican-born painter opens that very day, beside De Othello's first New York museum solo; open to 9 pm Fridays, suggested US$16.",
+    "affordability": 0.8,
+    "points": 1.92
+   },
+   {
+    "name": "Whitney Museum Free Friday Night",
+    "url": "https://whitney.org/visit/free-admission/free-friday-nights",
+    "uniqueness": 2,
+    "fit": 0.7,
+    "price_cad": 0,
+    "famous": true,
+    "date": "2027-04-09",
+    "reason": "Free entry 5 to 10 pm with music; 9 April is on the museum's list. Book the free ticket ahead.",
+    "affordability": 1.0,
+    "points": 1.4
+   },
+   {
+    "name": "Birdland Big Band, Birdland Jazz Club",
+    "url": "https://www.iloveny.com/event/birdland-big-band/tm_rz7hnez1af8z8v/",
+    "uniqueness": 3,
+    "fit": 0.9,
+    "price_cad": 56,
+    "famous": false,
+    "date": "2027-04-09",
+    "reason": "House big band at the historic jazz club, Friday 5:30 pm; price estimated about US$40, a drink minimum may be extra.",
+    "affordability": 0.6,
+    "points": 1.62
+   },
+   {
+    "name": "Harlem walk: 125th Street and the Apollo",
+    "url": "https://www.nyctourism.com/articles/guide-to-the-studio-museum-in-harlem/",
+    "uniqueness": 3,
+    "fit": 0.8,
+    "price_cad": 0,
+    "famous": false,
+    "reason": "Black music and history on foot around the Studio Museum, free.",
+    "affordability": 1.0,
+    "points": 2.4
+   }
+  ],
+  "negatives": [
+   "One night only: leaves 00:15 Friday (overnight, one stop), lands 09:23; the flight home leaves Newark 11:47 Saturday.",
+   "The flight home has a 5-hour layover and lands at 20:48.",
+   "Hotel check-in is from 16:00, after a night on planes.",
+   "Event pages could not be opened from this session; finds come from search results, so confirm dates and prices before booking.",
+   "Airbnb could not be checked from this session."
+  ],
+  "airbnb": {
+   "hint": "Airbnb not reachable"
+  },
+  "airbnb_used": false,
+  "research": "data/research/new_york-2027-04-09_fri-off.json",
+  "researched": "2026-12-31",
+  "components": {
+   "price": 43.74,
+   "time": 7.68,
+   "convenience": 2.0,
+   "city": 15.0,
+   "weather": 8.17
+  },
+  "score": 77,
+  "total_cad": 1706.0,
+  "share": 0.7095,
+  "lodging_cad": 350.0,
+  "lodging_source": "hotel",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.74,
+    "max": 45,
+    "input": "complete trip $1,706 for two, 71% of what this route normally costs (~$2,405)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 7.68,
+    "max": 20,
+    "input": "12 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 2.0,
+    "max": 10,
+    "input": "one stop each way, 299-min layover (2) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 09:23 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 15.0,
+    "max": 15,
+    "input": "New York, rank 10/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.17,
+    "max": 10,
+    "input": "April normals: highs 16 \u00b0C, rain on 11 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Cambria Hotel New York - Chelsea, hotel, $350 a night all-in, total $350"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 7.3,
+    "max": 10,
+    "input": "+7.3: Harlem walk: 125th Street and the Apollo (+2.4), Mavis Pusey: Mobile Images, and Woody De Othello, Studio Museum in Harlem (+1.92), Birdland Big Band, Birdland Jazz Club (+1.62), Whitney Museum Free Friday Night (+1.4)"
+   }
+  ]
+ },
+ "final_score": 84,
+ "score": 84,
+ "total_cad": 1706.0,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 43.74,
+   "max": 45,
+   "input": "complete trip $1,706 for two, 71% of what this route normally costs (~$2,405)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 7.68,
+   "max": 20,
+   "input": "12 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 2.0,
+   "max": 10,
+   "input": "one stop each way, 299-min layover (2) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 09:23 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 15.0,
+   "max": 15,
+   "input": "New York, rank 10/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 8.17,
+   "max": 10,
+   "input": "April normals: highs 16 \u00b0C, rain on 11 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "Cambria Hotel New York - Chelsea, hotel, $350 a night all-in, total $350"
+  },
+  {
+   "key": "whats_on",
+   "label": "What's on",
+   "points": 7.3,
+   "max": 10,
+   "input": "+7.3: Harlem walk: 125th Street and the Apollo (+2.4), Mavis Pusey: Mobile Images, and Woody De Othello, Studio Museum in Harlem (+1.92), Birdland Big Band, Birdland Jazz Club (+1.62), Whitney Museum Free Friday Night (+1.4)"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20EWR%20from%20YYC%20on%202027-04-09%20through%202027-04-10",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Midtown%20Manhattan%2C%20New%20York%202027-04-09%20to%202027-04-10",
+  "airbnb": "https://www.airbnb.ca/s/Midtown%20Manhattan%2C%20New%20York/homes?checkin=2027-04-09&checkout=2027-04-10&adults=2"
+ }
+}

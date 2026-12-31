@@ -1,0 +1,54 @@
+{
+ "city": "san_francisco",
+ "window_id": "2027-03-05_fri-off",
+ "researched": "2026-12-31",
+ "items": [
+  {
+   "name": "Ambrose Akinmusire Quartet, SFJAZZ Center",
+   "url": "https://www.sfjazz.org/tickets/productions/26-27/ambrose-akinmusire-quartet/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 63,
+   "famous": false,
+   "date": "2027-03-05",
+   "reason": "Bay Area jazz trumpeter at the city's jazz hall, Friday 7:30 pm; the night before is priced from US$45, this night's price not confirmed (one reseller shows US$106). Over the $60 line, so it earns no points."
+  },
+  {
+   "name": "Ferry Plaza Farmers Market, Ferry Building",
+   "url": "https://www.ferrybuildingmarketplace.com/",
+   "uniqueness": 3,
+   "fit": 0.9,
+   "price_cad": 0,
+   "famous": true,
+   "date": "2027-03-06",
+   "reason": "The city's landmark Saturday farmers market on the waterfront, free to browse (Sat 6 Mar)."
+  },
+  {
+   "name": "Dewey Crumpler: Sonic Lineages, Museum of the African Diaspora",
+   "url": "https://www.moadsf.org/exhibitions/dewey-crumpler-sonic-lineages",
+   "uniqueness": 3,
+   "fit": 0.8,
+   "price_cad": 20,
+   "famous": false,
+   "reason": "San Francisco painter's first major museum show, on all three floors to 30 May 2027; entry estimated about $20. Go on Friday: the museum's site mentions an install closure from 6 Mar without a year."
+  },
+  {
+   "name": "Klee Behind the Mask, SFMOMA",
+   "url": "https://www.sfmoma.org/calendar/",
+   "uniqueness": 2,
+   "fit": 0.6,
+   "price_cad": 42,
+   "famous": true,
+   "reason": "Paul Klee exhibition listed through 18 Apr 2027; adult entry about US$30 (estimated)."
+  }
+ ],
+ "negatives": [
+  "One stop each way, and the flight home leaves SFO at 05:30 Sunday, so Saturday night is short.",
+  "No hip-hop or R&B show found for Friday 5 or Saturday 6 March.",
+  "Event pages could not be opened from this session; finds come from search results, so confirm dates and prices before booking.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}

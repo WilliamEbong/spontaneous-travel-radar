@@ -1,0 +1,56 @@
+{
+ "city": "new_york",
+ "window_id": "2027-04-09_fri-off",
+ "researched": "2026-12-31",
+ "items": [
+  {
+   "name": "Mavis Pusey: Mobile Images, and Woody De Othello, Studio Museum in Harlem",
+   "url": "https://www.studiomuseum.org/press/studio-museum-fall-2026-presentations-spring-2027-exhibition-lineup",
+   "uniqueness": 3,
+   "fit": 0.8,
+   "price_cad": 22,
+   "famous": false,
+   "date": "2027-04-09",
+   "reason": "First major survey of the Jamaican-born painter opens that very day, beside De Othello's first New York museum solo; open to 9 pm Fridays, suggested US$16."
+  },
+  {
+   "name": "Whitney Museum Free Friday Night",
+   "url": "https://whitney.org/visit/free-admission/free-friday-nights",
+   "uniqueness": 2,
+   "fit": 0.7,
+   "price_cad": 0,
+   "famous": true,
+   "date": "2027-04-09",
+   "reason": "Free entry 5 to 10 pm with music; 9 April is on the museum's list. Book the free ticket ahead."
+  },
+  {
+   "name": "Birdland Big Band, Birdland Jazz Club",
+   "url": "https://www.iloveny.com/event/birdland-big-band/tm_rz7hnez1af8z8v/",
+   "uniqueness": 3,
+   "fit": 0.9,
+   "price_cad": 56,
+   "famous": false,
+   "date": "2027-04-09",
+   "reason": "House big band at the historic jazz club, Friday 5:30 pm; price estimated about US$40, a drink minimum may be extra."
+  },
+  {
+   "name": "Harlem walk: 125th Street and the Apollo",
+   "url": "https://www.nyctourism.com/articles/guide-to-the-studio-museum-in-harlem/",
+   "uniqueness": 3,
+   "fit": 0.8,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Black music and history on foot around the Studio Museum, free."
+  }
+ ],
+ "negatives": [
+  "One night only: leaves 00:15 Friday (overnight, one stop), lands 09:23; the flight home leaves Newark 11:47 Saturday.",
+  "The flight home has a 5-hour layover and lands at 20:48.",
+  "Hotel check-in is from 16:00, after a night on planes.",
+  "Event pages could not be opened from this session; finds come from search results, so confirm dates and prices before booking.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}
