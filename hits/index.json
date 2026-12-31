@@ -1,5 +1,221 @@
 [
  {
+  "id": "2026-12-31_new_york_2027-04-09_fri-off",
+  "city": "new_york",
+  "city_name": "New York",
+  "window_id": "2027-04-09_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-31",
+  "pass": 2,
+  "score_p1": 78,
+  "score_p2": 77,
+  "events_pts": null,
+  "final_score": null,
+  "score": 77,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 1264,
+  "price_pp": 632,
+  "ladder": "exceptional",
+  "total_cad": 1706.0,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-31T09:17:32+00:00",
+  "path_json": "hits/candidates/2026-12-31_new_york_2027-04-09_fri-off.json",
+  "path_md": "hits/candidates/2026-12-31_new_york_2027-04-09_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.74,
+    "max": 45,
+    "input": "complete trip $1,706 for two, 71% of what this route normally costs (~$2,405)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 7.68,
+    "max": 20,
+    "input": "12 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 2.0,
+    "max": 10,
+    "input": "one stop each way, 299-min layover (2) \u00b7 airport 45 min from downtown \u00b7 no car needed \u00b7 lands 09:23 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 15.0,
+    "max": 15,
+    "input": "New York, rank 10/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.17,
+    "max": 10,
+    "input": "April normals: highs 16 \u00b0C, rain on 11 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Cambria Hotel New York - Chelsea, hotel, $350 a night all-in, total $350"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31_san_francisco_2027-03-06_mon-off",
+  "city": "san_francisco",
+  "city_name": "San Francisco",
+  "window_id": "2027-03-06_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-31",
+  "pass": 2,
+  "score_p1": 82,
+  "score_p2": 80,
+  "events_pts": null,
+  "final_score": null,
+  "score": 80,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 781,
+  "price_pp": 390,
+  "ladder": "exceptional",
+  "total_cad": 1325.4,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-31T09:17:27+00:00",
+  "path_json": "hits/candidates/2026-12-31_san_francisco_2027-03-06_mon-off.json",
+  "path_md": "hits/candidates/2026-12-31_san_francisco_2027-03-06_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.07,
+    "max": 45,
+    "input": "complete trip $1,325 for two, 71% of what this route normally costs (~$1,855)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 11.84,
+    "max": 20,
+    "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 111-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 10:39 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.33,
+    "max": 10,
+    "input": "March normals: highs 17 \u00b0C, rain on 10 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "citizenM San Francisco Union Square, hotel, $242 a night all-in, total $484 (Google: 22% less than usual)"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31_san_francisco_2027-03-05_fri-off",
+  "city": "san_francisco",
+  "city_name": "San Francisco",
+  "window_id": "2027-03-05_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "candidate",
+  "status": "awaiting_pass3",
+  "is_hit": false,
+  "scan_date": "2026-12-31",
+  "pass": 2,
+  "score_p1": 82,
+  "score_p2": 80,
+  "events_pts": null,
+  "final_score": null,
+  "score": 80,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 781,
+  "price_pp": 390,
+  "ladder": "exceptional",
+  "total_cad": 1325.4,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2026-12-31T09:17:24+00:00",
+  "path_json": "hits/candidates/2026-12-31_san_francisco_2027-03-05_fri-off.json",
+  "path_md": "hits/candidates/2026-12-31_san_francisco_2027-03-05_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 43.07,
+    "max": 45,
+    "input": "complete trip $1,325 for two, 71% of what this route normally costs (~$1,855)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 11.84,
+    "max": 20,
+    "input": "18 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 5.0,
+    "max": 10,
+    "input": "one stop each way, 111-min layover (5) \u00b7 airport 35 min from downtown \u00b7 no car needed \u00b7 lands 10:39 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "San Francisco, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 8.33,
+    "max": 10,
+    "input": "March normals: highs 17 \u00b0C, rain on 10 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "The Donatello, hotel, $242 a night all-in, total $484"
+   }
+  ]
+ },
+ {
   "id": "2026-12-30_denver_2027-03-06_mon-off",
   "city": "denver",
   "city_name": "Denver",
