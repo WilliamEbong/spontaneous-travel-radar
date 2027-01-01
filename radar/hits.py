@@ -46,12 +46,19 @@ def fare_dropped(flights_cad: float, previous: dict, drop_pct: int) -> bool:
     return flights_cad <= previous["flights"]["cad_2pax"] * (1 - drop_pct / 100)
 
 
+def tax_note(opt: dict, nights: int) -> str:
+    """"all-in", unless Google's after-tax total is no more than its pre-tax rate: then no tax was listed and some may be added."""
+    pre = opt.get("nightly_pre_tax")
+    no_tax = pre is not None and not opt.get("taxes_estimated") and opt["total"] <= (pre + 1) * nights   # 1 a night: rounding
+    return "with no tax listed (may be extra)" if no_tax else "all-in"
+
+
 def lodging_line(opt: dict | None, nights: int, estimate_cad: float) -> str:
     """The breakdown's lodging row: the option chosen in pass 2, or the estimate that still stands in."""
     if opt is None:
         return f"nothing acceptable within 6 km; the route's good room rate stands in ({_money(estimate_cad)} for {nights} nights)"
     deal = f" (Google: {_plain(opt['deal'])})" if opt.get("deal") else ""
-    return f"{_plain(opt['name'])}, {opt['kind']}, {_money(opt['total_cad'] / nights)} a night all-in, total {_money(opt['total_cad'])}{deal}"
+    return f"{_plain(opt['name'])}, {opt['kind']}, {_money(opt['total_cad'] / nights)} a night {tax_note(opt, nights)}, total {_money(opt['total_cad'])}{deal}"
 
 
 def pass2(x: Scored, city: City, check: LodgingCheck, s: Scoring) -> dict:
@@ -255,6 +262,7 @@ def render_brief(h: dict) -> str:
                "airbnb": "Airbnb listing below"}.get(best["lodging_source"])
     if lodging is None and chosen:
         lodging = f"{_plain(chosen['name'])}, {chosen['kind']}, {chosen['km']} km from the centre" + (" (fringe)" if chosen["fringe"] else "")
+    tax = tax_note(chosen, h["dates"]["nights"]) if chosen and best["lodging_source"] not in ("estimate", "airbnb") else "all-in"
     stage = {"hit": "Hit", "near_miss": "Near miss", "candidate": "Awaiting the what's-on research"}[h["stage"]]
     lines = [
         f"# {h['city_name']}: {h['dates']['check_in']} to {h['dates']['check_out']} ({h['score']})",
@@ -266,7 +274,7 @@ def render_brief(h: dict) -> str:
         f"- **Back:** {_fmt_leg(h['flights']['back'])}",
         f"- **Flights for two:** {_money(h['flights']['cad_2pax'])} with a carry-on each ({_money(h['flights']['price_pp'])} per person, "
         f"{lad['label']}: this route is typically {_money(lad['typical'])}, good {_money(lad['good'])}, exceptional {_money(lad['exceptional'])})",
-        f"- **Lodging, {h['dates']['nights']} nights:** {_money(best['lodging_cad'])} all-in ({lodging})",
+        f"- **Lodging, {h['dates']['nights']} nights:** {_money(best['lodging_cad'])} {tax} ({lodging})",
         f"- **Airport transfers:** {_money(h['transfers_cad'])}; airport to core about {h['airport_to_core_min']} min",
         f"- **Complete trip for two:** {_money(best['total_cad'])}, {best['share'] * 100:.0f}% of what this trip typically costs ({_money(h['typical_cad'])})",
         f"- **Awake there:** {h['hours_on_ground']} h",
@@ -286,7 +294,7 @@ def render_brief(h: dict) -> str:
         stars = f"{o['stars']}-star, " if o.get("stars") else ""
         deal = f", Google: {_plain(o['deal'])}" if o.get("deal") else ""
         lines.append(f"- {_link(o['name'], o['link'])} {o['kind']}, {stars}rated {o['rating']}, {o['km']} km"
-                     f"{' (fringe)' if o['fringe'] else ''}: {_money(o['total'])} {o['currency']} all-in{deal}. Trip score {o['trip_score']}")
+                     f"{' (fringe)' if o['fringe'] else ''}: {_money(o['total'])} {o['currency']} {tax_note(o, h['dates']['nights'])}{deal}. Trip score {o['trip_score']}")
     if not p2["options"]:
         lines.append(f"- None found: {p2.get('skipped') or 'no 4-5 star place rated 4.3+ within 6 km'}")
     if p3:
