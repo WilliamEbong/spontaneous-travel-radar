@@ -1,0 +1,448 @@
+{
+ "id": "2027-01-01_toronto_2027-04-16_fri-off",
+ "scan_date": "2027-01-01",
+ "created": "2027-01-01T09:33:35+00:00",
+ "mode": "dry-run",
+ "stage": "candidate",
+ "status": "awaiting_pass3",
+ "drop_reason": null,
+ "is_hit": false,
+ "city": "toronto",
+ "city_name": "Toronto",
+ "window_id": "2027-04-16_fri-off",
+ "trip_class": "dayoff",
+ "class_label": "Needs a day off",
+ "hit_threshold": 80,
+ "dates": {
+  "check_in": "2027-04-16",
+  "check_out": "2027-04-18",
+  "nights": 2
+ },
+ "flights": {
+  "out": {
+   "from": "YYC",
+   "to": "YYZ",
+   "dep": "2027-04-16T07:00:00-06:00",
+   "arr": "2027-04-16T12:55:00-04:00",
+   "airlines": [
+    "F8"
+   ],
+   "flight_numbers": [
+    "F8 626"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 235,
+   "price_cad_2pax": 327
+  },
+  "back": {
+   "from": "YYZ",
+   "to": "YYC",
+   "dep": "2027-04-18T10:00:00-04:00",
+   "arr": "2027-04-18T12:20:00-06:00",
+   "airlines": [
+    "F8"
+   ],
+   "flight_numbers": [
+    "F8 623"
+   ],
+   "stops": 0,
+   "layover_min": 0,
+   "duration_min": 260,
+   "price_cad_2pax": 365
+  },
+  "cad_2pax": 692,
+  "price_pp": 346
+ },
+ "ladder": {
+  "label": "exceptional",
+  "exceptional": 346,
+  "good": 431,
+  "typical": 508,
+  "confidence": "high",
+  "nonstop": "year-round"
+ },
+ "typical_cad": 1804.0,
+ "transfers_cad": 52,
+ "conv_pts": 10,
+ "hours_on_ground": 20.6,
+ "airport_to_core_min": 30,
+ "weather": {
+  "score": 6.8,
+  "source": "normals"
+ },
+ "inputs": {
+  "weights": {
+   "price": 45,
+   "time": 20,
+   "convenience": 10,
+   "city": 15,
+   "weather": 10
+  },
+  "hours": 20.6,
+  "max_hours": 31,
+  "sleep_h": 10,
+  "overhead_h": 4.5,
+  "stops": [
+   0,
+   0
+  ],
+  "layover_min": 0,
+  "airport_to_core_min": 30,
+  "car_needed": false,
+  "night_arrival": false,
+  "convenience_parts": [
+   "non-stop both ways (10)",
+   "airport 30 min from downtown",
+   "no car needed",
+   "lands 12:55"
+  ],
+  "city_name": "Toronto",
+  "rank": 8,
+  "nights": 2,
+  "weather": {
+   "score": 6.833333333333333,
+   "source": "normals",
+   "highs": [
+    11.5,
+    11.5,
+    11.5
+   ],
+   "precip": [
+    40.0,
+    40.0,
+    40.0
+   ],
+   "months": [
+    "April"
+   ],
+   "days": [],
+   "codes": []
+  },
+  "flights_ladder": {
+   "exceptional": 346,
+   "good": 431,
+   "typical": 508
+  }
+ },
+ "pass1": {
+  "score": 85,
+  "components": {
+   "price": 42.55,
+   "time": 13.28,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 6.83
+  },
+  "lodging_cad": 552.0,
+  "lodging_source": "estimate",
+  "total_cad": 1296.0,
+  "share": 0.7184,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 42.55,
+    "max": 45,
+    "input": "complete trip $1,296 for two, 72% of what this route normally costs (~$1,804)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 13.28,
+    "max": 20,
+    "input": "21 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 12:55"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.83,
+    "max": 10,
+    "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+   }
+  ]
+ },
+ "pass2": {
+  "searches": 2,
+  "skipped": null,
+  "options": [
+   {
+    "kind": "rental",
+    "name": "Private Downtown Studio | Quiet & Affordable",
+    "link": "https://veamanagement.holidayfuture.com/listings/482880?googleVR=1&utm_source=google&utm_medium=vacation_rentals",
+    "total": 354.0,
+    "currency": "CAD",
+    "total_cad": 354,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 177,
+    "rating": 4.6,
+    "stars": null,
+    "km": 1.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 87,
+    "trip_total_cad": 1098
+   },
+   {
+    "kind": "rental",
+    "name": "Spacious Room with Ensuite Bathroom near Subway, Koreatown UofT - Superior Queen Room",
+    "link": "",
+    "total": 379.0,
+    "currency": "CAD",
+    "total_cad": 379,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 190,
+    "rating": 4.9,
+    "stars": null,
+    "km": 2.8,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire house, Sleeps 2",
+    "trip_score": 87,
+    "trip_total_cad": 1123
+   },
+   {
+    "kind": "rental",
+    "name": "Home in Downtown - Twin Room",
+    "link": "",
+    "total": 405.0,
+    "currency": "CAD",
+    "total_cad": 405,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 202,
+    "rating": 4.71,
+    "stars": null,
+    "km": 1.6,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire house, Sleeps 2",
+    "trip_score": 87,
+    "trip_total_cad": 1149
+   },
+   {
+    "kind": "rental",
+    "name": "Awesome ICE Condos Studio Downtown Toronto",
+    "link": "https://booking.ownerrez.com/request?brand=ora7ccde0c84x&channel=GoogleVacationRentals&property=orp5b75430x",
+    "total": 409.0,
+    "currency": "CAD",
+    "total_cad": 409,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 205,
+    "rating": 4.8,
+    "stars": null,
+    "km": 1.3,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 3",
+    "trip_score": 87,
+    "trip_total_cad": 1153
+   },
+   {
+    "kind": "rental",
+    "name": "Sunlit Downtown Toronto Retreat with Private Patio",
+    "link": "https://veamanagement.holidayfuture.com/listings/482835?googleVR=1&utm_source=google&utm_medium=vacation_rentals",
+    "total": 458.0,
+    "currency": "CAD",
+    "total_cad": 458,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 229,
+    "rating": 4.75,
+    "stars": null,
+    "km": 1.7,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 2",
+    "trip_score": 87,
+    "trip_total_cad": 1202
+   },
+   {
+    "kind": "rental",
+    "name": "Unique Studio Apartment with Free Parking",
+    "link": "https://veamanagement.holidayfuture.com/listings/482892?googleVR=1&utm_source=google&utm_medium=vacation_rentals",
+    "total": 524.0,
+    "currency": "CAD",
+    "total_cad": 524,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 262,
+    "rating": 4.4,
+    "stars": null,
+    "km": 1.5,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 4",
+    "trip_score": 87,
+    "trip_total_cad": 1268
+   },
+   {
+    "kind": "rental",
+    "name": "Downtown Toronto Condo",
+    "link": "https://www.booking.com/hotel/ca/downtown-toronto-condo-toronto10.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-16487529&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-16487529_grp-1_gendate-20261227",
+    "total": 560.0,
+    "currency": "CAD",
+    "total_cad": 560,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 235,
+    "rating": 4.3,
+    "stars": null,
+    "km": 1.1,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 3",
+    "trip_score": 84,
+    "trip_total_cad": 1304
+   },
+   {
+    "kind": "rental",
+    "name": "Dragon Gate Inn - Superior Studio (2 Adults)",
+    "link": "https://www.bluepillow.com/search/5a84ed357c00cb0e042452b5?dest=bkng&cat=Apartment&p_id=589df5667c00cb10c8da5770&language=en",
+    "total": 576.0,
+    "currency": "CAD",
+    "total_cad": 576,
+    "taxes_estimated": false,
+    "nightly_pre_tax": 288,
+    "rating": 4.9,
+    "stars": null,
+    "km": 2.0,
+    "fringe": false,
+    "deal": null,
+    "deal_label": null,
+    "detail": "Entire apartment, Sleeps 6",
+    "trip_score": 83,
+    "trip_total_cad": 1320
+   }
+  ],
+  "chosen": 0,
+  "components": {
+   "price": 45.0,
+   "time": 13.28,
+   "convenience": 10.0,
+   "city": 12.0,
+   "weather": 6.83
+  },
+  "score": 87,
+  "total_cad": 1098,
+  "share": 0.6086,
+  "lodging_cad": 354,
+  "lodging_source": "rental",
+  "fringe": false,
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,098 for two, 61% of what this route normally costs (~$1,804)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 13.28,
+    "max": 20,
+    "input": "21 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 12:55 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.83,
+    "max": 10,
+    "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Private Downtown Studio | Quiet & Affordable, rental, $177 a night all-in, total $354"
+   }
+  ]
+ },
+ "pass3": null,
+ "final_score": null,
+ "score": 87,
+ "total_cad": 1098,
+ "breakdown": [
+  {
+   "key": "price",
+   "label": "Price",
+   "points": 45.0,
+   "max": 45,
+   "input": "complete trip $1,098 for two, 61% of what this route normally costs (~$1,804)"
+  },
+  {
+   "key": "time",
+   "label": "Time there",
+   "points": 13.28,
+   "max": 20,
+   "input": "21 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+  },
+  {
+   "key": "convenience",
+   "label": "Convenience",
+   "points": 10.0,
+   "max": 10,
+   "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 12:55 \u00b7 central room"
+  },
+  {
+   "key": "city",
+   "label": "City",
+   "points": 12.0,
+   "max": 15,
+   "input": "Toronto, rank 8/10"
+  },
+  {
+   "key": "weather",
+   "label": "Weather",
+   "points": 6.83,
+   "max": 10,
+   "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+  },
+  {
+   "key": "lodging",
+   "label": "Lodging",
+   "points": null,
+   "max": null,
+   "input": "Private Downtown Studio | Quiet & Affordable, rental, $177 a night all-in, total $354"
+  }
+ ],
+ "links": {
+  "google_flights": "https://www.google.com/travel/flights?q=Flights%20to%20YYZ%20from%20YYC%20on%202027-04-16%20through%202027-04-18",
+  "google_hotels": "https://www.google.com/travel/search?q=hotels%20in%20Downtown%20Toronto%2C%20Toronto%202027-04-16%20to%202027-04-18",
+  "airbnb": "https://www.airbnb.ca/s/Downtown%20Toronto%2C%20Toronto/homes?checkin=2027-04-16&checkout=2027-04-18&adults=2"
+ }
+}

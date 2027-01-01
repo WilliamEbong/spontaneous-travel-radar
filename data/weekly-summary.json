@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T09:17:48+00:00",
+ "generated": "2027-01-01T09:34:07+00:00",
  "period": [
-  "2026-12-24",
-  "2026-12-31"
+  "2026-12-25",
+  "2027-01-01"
  ],
  "scan_days": 8,
- "history_days_total": 47,
+ "history_days_total": 48,
  "passes": {
   "candidates": 24,
   "awaiting_pass3": 6,
@@ -14,24 +14,6 @@
   "pass2_lookups": 48
  },
  "hits": [
-  {
-   "id": "2026-12-24_toronto_2027-02-19_fri-off",
-   "final_score": 96,
-   "total_cad": 902,
-   "trip_class": "dayoff"
-  },
-  {
-   "id": "2026-12-24_toronto_2027-04-02_fri-off",
-   "final_score": 98,
-   "total_cad": 933,
-   "trip_class": "dayoff"
-  },
-  {
-   "id": "2026-12-24_toronto_2027-04-03_mon-off",
-   "final_score": 99,
-   "total_cad": 957,
-   "trip_class": "dayoff"
-  },
   {
    "id": "2026-12-25_toronto_2027-02-05_fri-off",
    "final_score": 96,
@@ -121,399 +103,417 @@
    "final_score": 88,
    "total_cad": 957,
    "trip_class": "dayoff"
+  },
+  {
+   "id": "2026-12-31_new_york_2027-04-09_fri-off",
+   "final_score": 84,
+   "total_cad": 1706.0,
+   "trip_class": "dayoff"
+  },
+  {
+   "id": "2026-12-31_san_francisco_2027-03-05_fri-off",
+   "final_score": 85,
+   "total_cad": 1325.4,
+   "trip_class": "dayoff"
+  },
+  {
+   "id": "2026-12-31_san_francisco_2027-03-06_mon-off",
+   "final_score": 86,
+   "total_cad": 1325.4,
+   "trip_class": "dayoff"
   }
  ],
  "near_misses": [],
  "ladder_distribution": {
   "austin": {
-   "exceptional": 8,
-   "above": 25,
-   "typical": 17,
-   "good": 4
+   "good": 6,
+   "exceptional": 6,
+   "typical": 18,
+   "above": 26
   },
   "boston": {
-   "above": 15,
-   "good": 14,
-   "exceptional": 17,
-   "typical": 7
+   "exceptional": 18,
+   "above": 13,
+   "good": 16,
+   "typical": 6
   },
   "chicago": {
-   "above": 35,
+   "typical": 17,
+   "above": 33,
    "good": 12,
-   "exceptional": 8,
-   "typical": 16
+   "exceptional": 9
   },
   "denver": {
    "good": 27,
-   "exceptional": 16,
+   "exceptional": 12,
    "above": 39,
-   "typical": 16
+   "typical": 21
   },
   "las_vegas": {
-   "good": 21,
-   "exceptional": 2,
+   "above": 66,
+   "good": 20,
    "typical": 13,
-   "above": 64
+   "exceptional": 1
   },
   "los_angeles": {
-   "exceptional": 18,
-   "above": 31,
-   "good": 10,
-   "typical": 14
+   "typical": 16,
+   "above": 30,
+   "exceptional": 14,
+   "good": 12
   },
   "mexico_city": {
-   "above": 31,
-   "good": 11,
-   "typical": 13
+   "typical": 15,
+   "above": 29,
+   "good": 10
   },
   "montreal": {
-   "above": 26,
-   "typical": 12,
    "good": 7,
-   "exceptional": 8
+   "above": 26,
+   "typical": 10,
+   "exceptional": 10
   },
   "nashville": {
-   "exceptional": 13,
+   "exceptional": 11,
    "above": 21,
    "good": 19,
-   "typical": 1
+   "typical": 5
   },
   "new_orleans": {
-   "exceptional": 12,
-   "above": 24,
-   "typical": 10,
-   "good": 8
+   "typical": 7,
+   "good": 11,
+   "above": 26,
+   "exceptional": 12
   },
   "new_york": {
-   "exceptional": 35,
-   "above": 10,
-   "typical": 11,
-   "good": 34
+   "exceptional": 31,
+   "good": 36,
+   "typical": 16,
+   "above": 10
   },
   "palm_springs": {
-   "above": 15,
-   "typical": 21,
-   "exceptional": 4,
-   "good": 14
+   "exceptional": 5,
+   "good": 15,
+   "typical": 19,
+   "above": 17
   },
   "portland": {
-   "good": 22,
-   "exceptional": 10,
-   "above": 20,
-   "typical": 3
+   "exceptional": 8,
+   "good": 24,
+   "above": 18,
+   "typical": 4
   },
   "quebec_city": {
-   "above": 29,
-   "good": 11,
-   "typical": 11,
+   "good": 13,
+   "above": 30,
+   "typical": 10,
    "exceptional": 3
   },
   "san_diego": {
-   "good": 15,
-   "typical": 8,
-   "above": 27,
-   "exceptional": 4
+   "exceptional": 3,
+   "good": 14,
+   "typical": 10,
+   "above": 29
   },
   "san_francisco": {
-   "exceptional": 9,
-   "good": 20,
-   "above": 33,
-   "typical": 11
+   "good": 21,
+   "typical": 13,
+   "exceptional": 5,
+   "above": 33
   },
   "seattle": {
+   "exceptional": 2,
    "good": 35,
-   "above": 3,
-   "typical": 14,
-   "exceptional": 2
+   "typical": 15,
+   "above": 4
   },
   "toronto": {
-   "exceptional": 42,
+   "exceptional": 40,
    "typical": 3,
-   "good": 9
+   "good": 13
   },
   "vancouver": {
-   "exceptional": 18,
-   "good": 32,
-   "typical": 30,
-   "above": 19
+   "exceptional": 15,
+   "good": 35,
+   "above": 22,
+   "typical": 30
   },
   "washington_dc": {
-   "good": 23,
-   "typical": 22,
-   "above": 23,
-   "exceptional": 4
+   "good": 21,
+   "exceptional": 3,
+   "typical": 23,
+   "above": 27
   }
  },
  "share_of_typical": {
   "austin": {
    "min": 0.6978,
-   "p25": 0.8624,
-   "p50": 0.9357
+   "p25": 0.8654,
+   "p50": 0.9464
   },
   "boston": {
-   "min": 0.6741,
-   "p25": 0.7811,
-   "p50": 0.8578
+   "min": 0.7056,
+   "p25": 0.7802,
+   "p50": 0.8548
   },
   "chicago": {
    "min": 0.6781,
-   "p25": 0.828,
-   "p50": 0.9664
+   "p25": 0.8225,
+   "p50": 0.9421
   },
   "denver": {
-   "min": 0.5865,
-   "p25": 0.7054,
-   "p50": 0.8968
+   "min": 0.5872,
+   "p25": 0.7123,
+   "p50": 0.9362
   },
   "las_vegas": {
-   "min": 0.7503,
-   "p25": 0.8591,
-   "p50": 0.9368
+   "min": 0.7715,
+   "p25": 0.8766,
+   "p50": 0.9569
   },
   "los_angeles": {
-   "min": 0.6468,
-   "p25": 0.777,
+   "min": 0.688,
+   "p25": 0.7974,
    "p50": 0.8971
   },
   "mexico_city": {
    "min": 0.8556,
-   "p25": 0.9235,
-   "p50": 1.0334
+   "p25": 0.9288,
+   "p50": 0.9803
   },
   "montreal": {
    "min": 0.606,
-   "p25": 0.894,
-   "p50": 0.953
+   "p25": 0.8797,
+   "p50": 0.9454
   },
   "nashville": {
    "min": 0.6378,
-   "p25": 0.7706,
-   "p50": 0.8507
+   "p25": 0.7997,
+   "p50": 0.8565
   },
   "new_orleans": {
-   "min": 0.7787,
+   "min": 0.7742,
    "p25": 0.8738,
    "p50": 0.942
   },
   "new_york": {
    "min": 0.6523,
-   "p25": 0.7371,
-   "p50": 0.7871
+   "p25": 0.742,
+   "p50": 0.7937
   },
   "palm_springs": {
    "min": 0.6822,
-   "p25": 0.817,
-   "p50": 0.8698
+   "p25": 0.8118,
+   "p50": 0.8602
   },
   "portland": {
-   "min": 0.8087,
-   "p25": 0.8532,
-   "p50": 0.8893
+   "min": 0.812,
+   "p25": 0.8666,
+   "p50": 0.893
   },
   "quebec_city": {
    "min": 0.7642,
-   "p25": 0.9048,
+   "p25": 0.9015,
    "p50": 0.9783
   },
   "san_diego": {
-   "min": 0.7084,
-   "p25": 0.8138,
-   "p50": 0.9529
+   "min": 0.731,
+   "p25": 0.8289,
+   "p50": 0.9546
   },
   "san_francisco": {
    "min": 0.6392,
-   "p25": 0.7466,
-   "p50": 0.8634
+   "p25": 0.7701,
+   "p50": 0.8639
   },
   "seattle": {
    "min": 0.7698,
-   "p25": 0.8549,
-   "p50": 0.8602
+   "p25": 0.8555,
+   "p50": 0.8808
   },
   "toronto": {
    "min": 0.6867,
-   "p25": 0.6979,
-   "p50": 0.7093
+   "p25": 0.7031,
+   "p50": 0.7173
   },
   "vancouver": {
    "min": 0.761,
-   "p25": 0.7881,
-   "p50": 0.8364
+   "p25": 0.8014,
+   "p50": 0.8375
   },
   "washington_dc": {
    "min": 0.698,
-   "p25": 0.8313,
-   "p50": 0.912
+   "p25": 0.8334,
+   "p50": 0.9152
   }
  },
  "price_pp": {
   "austin": {
    "min": 475,
-   "p10": 528,
-   "p25": 629,
+   "p10": 550,
+   "p25": 632,
    "p50": 734,
-   "p90": 910
+   "p90": 932
   },
   "boston": {
-   "min": 547,
+   "min": 562,
    "p10": 604,
-   "p25": 658,
-   "p50": 758,
-   "p90": 984
+   "p25": 651,
+   "p50": 734,
+   "p90": 982
   },
   "chicago": {
-   "min": 426,
+   "min": 402,
    "p10": 496,
    "p25": 568,
-   "p50": 665,
-   "p90": 1603
+   "p50": 654,
+   "p90": 1589
   },
   "denver": {
    "min": 423,
    "p10": 454,
-   "p25": 543,
-   "p50": 658,
-   "p90": 964
+   "p25": 550,
+   "p50": 740,
+   "p90": 977
   },
   "las_vegas": {
-   "min": 446,
-   "p10": 508,
-   "p25": 564,
-   "p50": 637,
-   "p90": 1049
+   "min": 452,
+   "p10": 511,
+   "p25": 580,
+   "p50": 652,
+   "p90": 1051
   },
   "los_angeles": {
-   "min": 356,
+   "min": 411,
    "p10": 416,
-   "p25": 496,
-   "p50": 634,
+   "p25": 504,
+   "p50": 616,
    "p90": 886
   },
   "mexico_city": {
-   "min": 1002,
-   "p10": 1032,
+   "min": 982,
+   "p10": 1036,
    "p25": 1094,
    "p50": 1209,
-   "p90": 1578
+   "p90": 1565
   },
   "montreal": {
    "min": 368,
-   "p10": 498,
-   "p25": 630,
-   "p50": 666,
-   "p90": 830
+   "p10": 488,
+   "p25": 620,
+   "p50": 659,
+   "p90": 826
   },
   "nashville": {
    "min": 394,
-   "p10": 434,
-   "p25": 534,
+   "p10": 477,
+   "p25": 570,
    "p50": 670,
-   "p90": 1032
+   "p90": 978
   },
   "new_orleans": {
-   "min": 840,
-   "p10": 915,
+   "min": 824,
+   "p10": 898,
    "p25": 976,
-   "p50": 1068,
-   "p90": 1234
+   "p50": 1070,
+   "p90": 1220
   },
   "new_york": {
    "min": 578,
-   "p10": 639,
-   "p25": 680,
-   "p50": 739,
-   "p90": 1031
+   "p10": 640,
+   "p25": 682,
+   "p50": 741,
+   "p90": 1007
   },
   "palm_springs": {
    "min": 444,
    "p10": 546,
-   "p25": 616,
-   "p50": 682,
+   "p25": 608,
+   "p50": 678,
    "p90": 900
   },
   "portland": {
    "min": 535,
    "p10": 536,
    "p25": 582,
-   "p50": 612,
-   "p90": 888
+   "p50": 608,
+   "p90": 882
   },
   "quebec_city": {
    "min": 657,
    "p10": 768,
    "p25": 794,
    "p50": 870,
-   "p90": 968
+   "p90": 962
   },
   "san_diego": {
    "min": 410,
    "p10": 561,
-   "p25": 618,
-   "p50": 756,
-   "p90": 1046
+   "p25": 634,
+   "p50": 766,
+   "p90": 1096
   },
   "san_francisco": {
    "min": 336,
-   "p10": 353,
-   "p25": 406,
-   "p50": 520,
-   "p90": 1118
+   "p10": 390,
+   "p25": 436,
+   "p50": 542,
+   "p90": 1120
   },
   "seattle": {
    "min": 494,
    "p10": 556,
    "p25": 556,
-   "p50": 569,
-   "p90": 632
+   "p50": 574,
+   "p90": 638
   },
   "toronto": {
    "min": 336,
    "p10": 336,
    "p25": 346,
-   "p50": 382,
-   "p90": 708
+   "p50": 384,
+   "p90": 710
   },
   "vancouver": {
    "min": 234,
    "p10": 234,
    "p25": 250,
-   "p50": 267,
-   "p90": 322
+   "p50": 271,
+   "p90": 306
   },
   "washington_dc": {
    "min": 544,
-   "p10": 634,
-   "p25": 678,
-   "p50": 765,
-   "p90": 1008
+   "p10": 635,
+   "p25": 696,
+   "p50": 767,
+   "p90": 1031
   }
  },
  "nonstop_share": {
   "austin": 0.0,
   "boston": 0.0,
-  "chicago": 0.09,
-  "denver": 0.4,
-  "las_vegas": 0.47,
-  "los_angeles": 0.05,
+  "chicago": 0.07,
+  "denver": 0.42,
+  "las_vegas": 0.49,
+  "los_angeles": 0.06,
   "mexico_city": 0.0,
-  "montreal": 0.27,
+  "montreal": 0.29,
   "nashville": 0.0,
   "new_orleans": 0.0,
   "new_york": 0.01,
-  "palm_springs": 0.04,
+  "palm_springs": 0.05,
   "portland": 0.0,
   "quebec_city": 0.0,
   "san_diego": 0.14,
   "san_francisco": 0.17,
-  "seattle": 0.95,
-  "toronto": 0.55,
+  "seattle": 0.92,
+  "toronto": 0.57,
   "vancouver": 1.0,
   "washington_dc": 0.0
  },
  "request_health": {
-  "queries_planned": 584,
-  "queries_answered": 584,
-  "queries_attempted": 652,
+  "queries_planned": 666,
+  "queries_answered": 666,
+  "queries_attempted": 764,
   "budget_max": 900,
   "full": true,
   "cache_hits": 0,
@@ -530,36 +530,36 @@
    "boston",
    "washington_dc"
   ],
-  "windows": 25,
-  "city_windows_with_trips": 159,
-  "history_rows": 246,
+  "windows": 27,
+  "city_windows_with_trips": 178,
+  "history_rows": 260,
   "funnel": {
    "dayoff": {
-    "empty_answers": 24,
-    "legs": 3353,
-    "legs_in_window": 2804,
-    "trips": 16542,
-    "trips_worth_flying": 11296
+    "empty_answers": 27,
+    "legs": 3886,
+    "legs_in_window": 3214,
+    "trips": 19415,
+    "trips_worth_flying": 13370
    },
    "weekend": {
-    "empty_answers": 55,
-    "legs": 381,
-    "legs_in_window": 264,
-    "trips": 1823,
-    "trips_worth_flying": 860
+    "empty_answers": 66,
+    "legs": 459,
+    "legs_in_window": 318,
+    "trips": 2209,
+    "trips_worth_flying": 1045
    }
   },
   "error_status_answers": 0,
   "error_pause_min": 0.0,
   "retry_wait_min": 15.0,
   "waits_cut_min": 0.0,
-  "candidates": 20,
+  "candidates": 22,
   "pass2_checks": 3,
   "serpapi_lookups": 6,
-  "serpapi_used_this_month": 134,
+  "serpapi_used_this_month": 6,
   "serpapi_cap": 200,
   "host": "local",
-  "duration_s": 4630,
+  "duration_s": 5509,
   "coverage_pct": 100.0
  }
 }
