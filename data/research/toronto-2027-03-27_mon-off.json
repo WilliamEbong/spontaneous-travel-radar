@@ -1,0 +1,63 @@
+{
+ "city": "toronto",
+ "window_id": "2027-03-27_mon-off",
+ "researched": "2027-01-01",
+ "items": [
+  {
+   "name": "AGO: Dawoud Bey, Material Histories, Living Landscapes",
+   "url": "https://ago.ca/press-release/dawoud-bey-returns-toronto-installation-exploring-landscapes-black-diasporic-history",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 30,
+   "famous": false,
+   "reason": "Photographer's installation on landscapes of Black diasporic history, on view to 4 Jul 2027 according to search results for the gallery's page; admission estimated about $30."
+  },
+  {
+   "name": "The Rex Hotel Jazz & Blues Bar",
+   "url": "https://www.therex.ca/",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 15,
+   "famous": false,
+   "reason": "Toronto's legendary jazz bar on Queen West, live sets every night; that night's programme not checked, cover estimated about $15."
+  },
+  {
+   "name": "Kensington Market and Chinatown",
+   "url": "https://www.kensington-market.ca/",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Free wander through Toronto's most famous neighbourhood market, vintage shops and food."
+  },
+  {
+   "name": "Toronto Biennial of Art at the Aga Khan Museum",
+   "url": "https://agakhanmuseum.org/whats-on/toronto-biennial-of-art/",
+   "uniqueness": 2,
+   "fit": 0.7,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "Free installations from the city's art biennial, on view to 11 Apr 2027; the museum is outside downtown."
+  },
+  {
+   "name": "AGO: Future Geographies, Art in the Century of Climate Change",
+   "url": "https://ago.ca/exhibitions/future-geographies-art-century-climate-change",
+   "uniqueness": 2,
+   "fit": 0.6,
+   "price_cad": 30,
+   "famous": false,
+   "reason": "Large contemporary art show, early March to September 2027; same AGO admission, estimated about $30."
+  }
+ ],
+ "negatives": [
+  "This is Easter weekend (Easter Sunday is 28 Mar): some shops and city facilities close or keep short hours on Sunday; check museum hours.",
+  "One night only, and the outbound is a 00:45 red-eye landing 06:40; home 23:45 Sunday.",
+  "Still cold: highs around 5 C, rain or snow on about 13 of 30 days.",
+  "No dated jazz, hip-hop or Afrobeats show found for 27 Mar; Ruby Waters plays History that night, price not found, not counted.",
+  "Event pages could not be opened from this session; finds come from search results, so confirm dates before booking.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}

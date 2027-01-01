@@ -1,0 +1,72 @@
+{
+ "city": "montreal",
+ "window_id": "2027-04-10_mon-off",
+ "researched": "2027-01-01",
+ "items": [
+  {
+   "name": "Singuila at Club Soda",
+   "url": "https://www.songkick.com/artists/30850-singuila",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 55,
+   "famous": false,
+   "reason": "French R&B singer in a mid-size downtown club, Sat 10 Apr 19:00, on two listing sites; no price shown, $55 assumed.",
+   "date": "2027-04-10"
+  },
+  {
+   "name": "Plural contemporary art fair, Grand Quay, Old Port",
+   "url": "https://www.plural.art/en",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 25,
+   "famous": false,
+   "reason": "Canadian contemporary art galleries under one roof, 9 to 11 Apr 2027; tickets go on sale in February, $25 assumed.",
+   "date": "2027-04-10"
+  },
+  {
+   "name": "Upstairs Jazz Bar & Grill, downtown",
+   "url": "https://www.mtl.org/en/nightlife/upstairs-jazz-bar-grill",
+   "uniqueness": 3,
+   "fit": 1,
+   "price_cad": 15,
+   "famous": false,
+   "reason": "Montreal's long-running jazz club with live sets most nights, cover about $5 to $20; the act for 10 Apr was not found."
+  },
+  {
+   "name": "Marie Chouinard: Becoming Breath, Montreal Museum of Fine Arts",
+   "url": "https://www.mbam.qc.ca/en/exhibitions/marie-chouinard-becoming-breath/",
+   "uniqueness": 3,
+   "fit": 0.6,
+   "price_cad": 24,
+   "famous": false,
+   "reason": "The Montreal choreographer's first solo museum show with dancers performing daily, 20 Feb to 9 May 2027; adult ticket estimated."
+  },
+  {
+   "name": "Old Montreal and Old Port walk",
+   "url": "https://www.mtl.org/en/experience",
+   "uniqueness": 2,
+   "fit": 0.8,
+   "price_cad": 0,
+   "famous": false,
+   "reason": "17th-century streets and the waterfront, free; history he likes and nothing like it in Calgary."
+  },
+  {
+   "name": "Sovereign Stitches + Wild Weaves, McCord Stewart Museum",
+   "url": "https://museesmontreal.org/en/exhibitions-and-events",
+   "uniqueness": 2,
+   "fit": 0.5,
+   "price_cad": 20,
+   "famous": false,
+   "reason": "Exhibition on view to 18 Apr 2027; admission estimated about $20."
+  }
+ ],
+ "negatives": [
+  "One night only (Sat 10 to Sun 11 Apr); the flight out leaves at 00:45 Saturday (overnight), landing 07:10; home 00:25 Monday.",
+  "Singuila's ticket price is not published yet; over $60 he would add no points.",
+  "Event pages could not be opened from this session; finds come from search results, so confirm dates before booking.",
+  "Airbnb could not be checked from this session."
+ ],
+ "airbnb": {
+  "hint": "Airbnb not reachable"
+ }
+}

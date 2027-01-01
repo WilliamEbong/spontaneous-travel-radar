@@ -1,165 +1,21 @@
 [
  {
-  "id": "2027-01-01_toronto_2027-04-16_fri-off",
-  "city": "toronto",
-  "city_name": "Toronto",
-  "window_id": "2027-04-16_fri-off",
-  "trip_class": "dayoff",
-  "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
-  "scan_date": "2027-01-01",
-  "pass": 2,
-  "score_p1": 85,
-  "score_p2": 87,
-  "events_pts": null,
-  "final_score": null,
-  "score": 87,
-  "hit_threshold": 80,
-  "flights_cad_2pax": 692,
-  "price_pp": 346,
-  "ladder": "exceptional",
-  "total_cad": 1098,
-  "lodging_source": "rental",
-  "drop_reason": null,
-  "created": "2027-01-01T09:33:35+00:00",
-  "path_json": "hits/candidates/2027-01-01_toronto_2027-04-16_fri-off.json",
-  "path_md": "hits/candidates/2027-01-01_toronto_2027-04-16_fri-off.md",
-  "breakdown": [
-   {
-    "key": "price",
-    "label": "Price",
-    "points": 45.0,
-    "max": 45,
-    "input": "complete trip $1,098 for two, 61% of what this route normally costs (~$1,804)"
-   },
-   {
-    "key": "time",
-    "label": "Time there",
-    "points": 13.28,
-    "max": 20,
-    "input": "21 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-   },
-   {
-    "key": "convenience",
-    "label": "Convenience",
-    "points": 10.0,
-    "max": 10,
-    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 12:55 \u00b7 central room"
-   },
-   {
-    "key": "city",
-    "label": "City",
-    "points": 12.0,
-    "max": 15,
-    "input": "Toronto, rank 8/10"
-   },
-   {
-    "key": "weather",
-    "label": "Weather",
-    "points": 6.83,
-    "max": 10,
-    "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
-   },
-   {
-    "key": "lodging",
-    "label": "Lodging",
-    "points": null,
-    "max": null,
-    "input": "Private Downtown Studio | Quiet & Affordable, rental, $177 a night all-in, total $354"
-   }
-  ]
- },
- {
-  "id": "2027-01-01_toronto_2027-03-27_mon-off",
-  "city": "toronto",
-  "city_name": "Toronto",
-  "window_id": "2027-03-27_mon-off",
-  "trip_class": "dayoff",
-  "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
-  "scan_date": "2027-01-01",
-  "pass": 2,
-  "score_p1": 86,
-  "score_p2": 84,
-  "events_pts": null,
-  "final_score": null,
-  "score": 84,
-  "hit_threshold": 80,
-  "flights_cad_2pax": 692,
-  "price_pp": 346,
-  "ladder": "exceptional",
-  "total_cad": 922,
-  "lodging_source": "hotel",
-  "drop_reason": null,
-  "created": "2027-01-01T09:33:32+00:00",
-  "path_json": "hits/candidates/2027-01-01_toronto_2027-03-27_mon-off.json",
-  "path_md": "hits/candidates/2027-01-01_toronto_2027-03-27_mon-off.md",
-  "breakdown": [
-   {
-    "key": "price",
-    "label": "Price",
-    "points": 41.92,
-    "max": 45,
-    "input": "complete trip $922 for two, 72% of what this route normally costs (~$1,275)"
-   },
-   {
-    "key": "time",
-    "label": "Time there",
-    "points": 15.43,
-    "max": 20,
-    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
-   },
-   {
-    "key": "convenience",
-    "label": "Convenience",
-    "points": 10.0,
-    "max": 10,
-    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
-   },
-   {
-    "key": "city",
-    "label": "City",
-    "points": 12.0,
-    "max": 15,
-    "input": "Toronto, rank 8/10"
-   },
-   {
-    "key": "weather",
-    "label": "Weather",
-    "points": 4.4,
-    "max": 10,
-    "input": "March normals: highs 5 \u00b0C, rain on 13 of 30 days"
-   },
-   {
-    "key": "lodging",
-    "label": "Lodging",
-    "points": null,
-    "max": null,
-    "input": "TOOR Hotel - JDV by Hyatt, hotel, $178 a night all-in, total $178"
-   }
-  ]
- },
- {
   "id": "2027-01-01_montreal_2027-04-10_mon-off",
   "city": "montreal",
   "city_name": "Montreal",
   "window_id": "2027-04-10_mon-off",
   "trip_class": "dayoff",
   "mode": "dry-run",
-  "stage": "candidate",
-  "status": "awaiting_pass3",
-  "is_hit": false,
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
   "scan_date": "2027-01-01",
-  "pass": 2,
+  "pass": 3,
   "score_p1": 88,
   "score_p2": 91,
-  "events_pts": null,
-  "final_score": null,
-  "score": 91,
+  "events_pts": 9.3,
+  "final_score": 100,
+  "score": 100,
   "hit_threshold": 80,
   "flights_cad_2pax": 937,
   "price_pp": 468,
@@ -167,9 +23,9 @@
   "total_cad": 1083,
   "lodging_source": "hotel",
   "drop_reason": null,
-  "created": "2027-01-01T09:33:29+00:00",
-  "path_json": "hits/candidates/2027-01-01_montreal_2027-04-10_mon-off.json",
-  "path_md": "hits/candidates/2027-01-01_montreal_2027-04-10_mon-off.md",
+  "created": "2027-01-01T14:35:15+00:00",
+  "path_json": "hits/dry-run/2027-01-01_montreal_2027-04-10_mon-off.json",
+  "path_md": "hits/dry-run/2027-01-01_montreal_2027-04-10_mon-off.md",
   "breakdown": [
    {
     "key": "price",
@@ -212,6 +68,171 @@
     "points": null,
     "max": null,
     "input": "M Montreal, hotel, $102 a night all-in, total $102"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 9.3,
+    "max": 10,
+    "input": "+9.3: Upstairs Jazz Bar & Grill, downtown (+2.4), Singuila at Club Soda (+1.8), Old Montreal and Old Port walk (+1.6), Marie Chouinard: Becoming Breath, Montreal Museum of Fine Arts (+1.44), Plural contemporary art fair, Grand Quay, Old Port (+1.28), Sovereign Stitches + Wild Weaves, McCord Stewart Museum (+0.8)"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01_toronto_2027-03-27_mon-off",
+  "city": "toronto",
+  "city_name": "Toronto",
+  "window_id": "2027-03-27_mon-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
+  "scan_date": "2027-01-01",
+  "pass": 3,
+  "score_p1": 86,
+  "score_p2": 84,
+  "events_pts": 8.8,
+  "final_score": 93,
+  "score": 93,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 692,
+  "price_pp": 346,
+  "ladder": "exceptional",
+  "total_cad": 922,
+  "lodging_source": "hotel",
+  "drop_reason": null,
+  "created": "2027-01-01T14:35:15+00:00",
+  "path_json": "hits/dry-run/2027-01-01_toronto_2027-03-27_mon-off.json",
+  "path_md": "hits/dry-run/2027-01-01_toronto_2027-03-27_mon-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 41.92,
+    "max": 45,
+    "input": "complete trip $922 for two, 72% of what this route normally costs (~$1,275)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 15.43,
+    "max": 20,
+    "input": "24 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 06:40 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 4.4,
+    "max": 10,
+    "input": "March normals: highs 5 \u00b0C, rain on 13 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "TOOR Hotel - JDV by Hyatt, hotel, $178 a night all-in, total $178"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 8.8,
+    "max": 10,
+    "input": "+8.8: AGO: Dawoud Bey, Material Histories, Living Landscapes (+2.4), The Rex Hotel Jazz & Blues Bar (+2.4), Kensington Market and Chinatown (+1.6), Toronto Biennial of Art at the Aga Khan Museum (+1.4), AGO: Future Geographies, Art in the Century of Climate Change (+0.96)"
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01_toronto_2027-04-16_fri-off",
+  "city": "toronto",
+  "city_name": "Toronto",
+  "window_id": "2027-04-16_fri-off",
+  "trip_class": "dayoff",
+  "mode": "dry-run",
+  "stage": "hit",
+  "status": "done",
+  "is_hit": true,
+  "scan_date": "2027-01-01",
+  "pass": 3,
+  "score_p1": 85,
+  "score_p2": 87,
+  "events_pts": 8.3,
+  "final_score": 95,
+  "score": 95,
+  "hit_threshold": 80,
+  "flights_cad_2pax": 692,
+  "price_pp": 346,
+  "ladder": "exceptional",
+  "total_cad": 1098,
+  "lodging_source": "rental",
+  "drop_reason": null,
+  "created": "2027-01-01T14:35:15+00:00",
+  "path_json": "hits/dry-run/2027-01-01_toronto_2027-04-16_fri-off.json",
+  "path_md": "hits/dry-run/2027-01-01_toronto_2027-04-16_fri-off.md",
+  "breakdown": [
+   {
+    "key": "price",
+    "label": "Price",
+    "points": 45.0,
+    "max": 45,
+    "input": "complete trip $1,098 for two, 61% of what this route normally costs (~$1,804)"
+   },
+   {
+    "key": "time",
+    "label": "Time there",
+    "points": 13.28,
+    "max": 20,
+    "input": "21 h awake there, of the 31 a 3-day weekend can give (10 h a night for sleep, 4.5 h for airports)"
+   },
+   {
+    "key": "convenience",
+    "label": "Convenience",
+    "points": 10.0,
+    "max": 10,
+    "input": "non-stop both ways (10) \u00b7 airport 30 min from downtown \u00b7 no car needed \u00b7 lands 12:55 \u00b7 central room"
+   },
+   {
+    "key": "city",
+    "label": "City",
+    "points": 12.0,
+    "max": 15,
+    "input": "Toronto, rank 8/10"
+   },
+   {
+    "key": "weather",
+    "label": "Weather",
+    "points": 6.83,
+    "max": 10,
+    "input": "April normals: highs 12 \u00b0C, rain on 12 of 30 days"
+   },
+   {
+    "key": "lodging",
+    "label": "Lodging",
+    "points": null,
+    "max": null,
+    "input": "Private Downtown Studio | Quiet & Affordable, rental, $177 a night all-in, total $354"
+   },
+   {
+    "key": "whats_on",
+    "label": "What's on",
+    "points": 8.3,
+    "max": 10,
+    "input": "+8.3: AGO: Dawoud Bey, Material Histories, Living Landscapes (+2.4), The Rex Hotel Jazz & Blues Bar (+2.4), Kensington Market and Chinatown (+1.6), Silkroad Ensemble with C\u00e9cile McLorin Salvant, Meridian Arts Centre (+0.96), AGO: Future Geographies, Art in the Century of Climate Change (+0.96)"
    }
   ]
  },
