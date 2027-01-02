@@ -247,3 +247,14 @@ def test_a_day_trip_spends_no_lookups_and_cannot_crash_pass_two(tmp_path, monkey
     monkeypatch.setattr("radar.hotels.httpx.get", lambda *a, **k: pytest.fail("no SerpApi call for a day trip"))
     check = check_lodging(city("vancouver"), JAN15, JAN15, S, api_key="x", cache_dir=tmp_path)
     assert check == LodgingCheck((), "day trip", 0)
+
+
+def test_a_total_with_no_tax_listed_is_not_called_all_in():
+    """Google repeats the pre-tax price as the after-tax total for many rentals (108 of 149 Toronto ones): say so."""
+    from radar.hits import tax_note
+    opts = parse_options(load_fixture("serpapi_rentals_vancouver.json"), city("vancouver"), "rental", S)
+    notes = {o.total: tax_note({"total": o.total, "nightly_pre_tax": o.nightly_pre_tax, "taxes_estimated": o.taxes_estimated}, 2) for o in opts}
+    assert notes[561] == "with no tax listed (may be extra)" and notes[636] == "all-in"   # $561 before and after; $534 then $636
+    assert tax_note({"total": 400, "nightly_pre_tax": None}, 2) == "all-in"                # no pre-tax rate to compare with
+    for odd in ("$200", [200], {}):                                                        # a wrong-typed rate never stops the scan
+        assert tax_note({"total": 400, "nightly_pre_tax": odd}, 2) == "all-in"
