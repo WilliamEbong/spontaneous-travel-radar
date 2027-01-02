@@ -49,7 +49,7 @@ def fare_dropped(flights_cad: float, previous: dict, drop_pct: int) -> bool:
 def tax_note(opt: dict, nights: int) -> str:
     """"all-in", unless Google's after-tax total is no more than its pre-tax rate: then no tax was listed and some may be added."""
     pre = opt.get("nightly_pre_tax")
-    no_tax = pre is not None and not opt.get("taxes_estimated") and opt["total"] <= (pre + 1) * nights   # 1 a night: rounding
+    no_tax = is_number(pre) and not opt.get("taxes_estimated") and opt["total"] <= (pre + 1) * nights   # 1 a night: rounding
     return "with no tax listed (may be extra)" if no_tax else "all-in"
 
 
