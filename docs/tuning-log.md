@@ -598,3 +598,17 @@ judged trips called good or better and sent for a closer look. Undo a kept chang
 | 2027-01-01 | 12 | rolling_ladder.typical 55 → 60 | 62.17 → 63.53 | 67.17 → 69.07 | deal 0.58, ladder 0.69, good 38%, closer look 15.7%, n 2329 | reverted: guardrail: trips sent for a closer look 15.7%, band 0.5% to 3.0% |
 | 2027-01-01 | 13 | rolling_window_days 60 → 45 | 62.17 → 62.22 | 67.17 → 67.52 | deal 0.56, ladder 0.69, good 38%, closer look 13.1%, n 2329 | reverted: not better by 1 |
 | 2027-01-01 | night | 13 trials, 0 kept: no change | 62.17 → 62.17 | 67.17 → 67.17 | hindsight, 48 scan days 2026-11-09 to 2027-01-01 | |
+| 2027-01-02 | 1 | dayoff.candidate_threshold 70 → 72 | 62.17 → 61.18 | 67.17 → 66.04 | deal 0.54, ladder 0.69, good 38%, closer look 11.0%, n 2329 | reverted: not better by 1 |
+| 2027-01-02 | 2 | rolling_ladder.typical 55 → 60 | 62.17 → 63.53 | 67.17 → 69.07 | deal 0.58, ladder 0.69, good 38%, closer look 15.7%, n 2329 | reverted: guardrail: trips sent for a closer look 15.7%, band 0.5% to 3.0% |
+| 2027-01-02 | 3 | price_curve.share_0 0.70 → 0.65 | 62.17 → 59.17 | 67.17 → 64.84 | deal 0.50, ladder 0.69, good 38%, closer look 10.0%, n 2329 | reverted: not better by 1 |
+| 2027-01-02 | 4 | weekend.candidate_threshold 70 → 72 | 62.17 → 62.10 | 67.17 → 67.17 | deal 0.56, ladder 0.69, good 38%, closer look 13.1%, n 2329 | reverted: not better by 1 |
+| 2027-01-02 | 5 | price_curve.share_1 0.85 → 0.80 | 62.17 → 58.93 | 67.17 → 65.98 | deal 0.49, ladder 0.69, good 38%, closer look 8.9%, n 2329 | reverted: not better by 1 |
+| 2027-01-02 | 6 | price_curve.share_2 1.00 → 0.95 | 62.17 → 62.17 | 67.17 → 67.17 | deal 0.56, ladder 0.69, good 38%, closer look 13.1%, n 2329 | reverted: changes no decision up to its bound |
+| 2027-01-02 | 7 | rolling_ladder.good 35 → 30 | 62.17 → 62.55 | 67.17 → 67.59 | deal 0.56, ladder 0.69, good 34%, closer look 12.7%, n 2329 | reverted: not better by 1 |
+| 2027-01-02 | 8 | rolling_window_days 60 → 90 | 62.17 → 62.17 | 67.17 → 67.17 | deal 0.56, ladder 0.69, good 38%, closer look 13.1%, n 2329 | reverted: changes no decision up to its bound |
+| 2027-01-02 | 9 | dayoff.candidate_threshold 70 → 68 | 62.17 → 63.18 | 67.17 → 68.14 | deal 0.58, ladder 0.69, good 38%, closer look 15.9%, n 2329 | reverted: guardrail: trips sent for a closer look 15.9%, band 0.5% to 3.0% |
+| 2027-01-02 | 10 | weekend.candidate_threshold 70 → 68 | 62.17 → 62.56 | 67.17 → 67.81 | deal 0.56, ladder 0.69, good 38%, closer look 13.4%, n 2329 | reverted: guardrail: trips sent for a closer look 13.4%, band 0.5% to 3.0% |
+| 2027-01-02 | 11 | rolling_ladder.typical 55 → 50 | 62.17 → 60.72 | 67.17 → 66.25 | deal 0.53, ladder 0.69, good 38%, closer look 11.0%, n 2329 | reverted: not better by 1 |
+| 2027-01-02 | 12 | price_curve.share_2 1.00 → 1.05 | 62.17 → 62.17 | 67.17 → 67.17 | deal 0.56, ladder 0.69, good 38%, closer look 13.1%, n 2329 | reverted: changes no decision up to its bound |
+| 2027-01-02 | 13 | rolling_window_days 60 → 45 | 62.17 → 62.22 | 67.17 → 67.52 | deal 0.56, ladder 0.69, good 38%, closer look 13.1%, n 2329 | reverted: not better by 1 |
+| 2027-01-02 | night | 13 trials, 0 kept: no change | 62.17 → 62.17 | 67.17 → 67.17 | hindsight, 48 scan days 2026-11-09 to 2027-01-01 | |
