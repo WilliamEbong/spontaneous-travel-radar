@@ -1,5 +1,5 @@
 {
- "scan_date": "2027-01-01",
+ "scan_date": "2027-01-02",
  "scan_ts": "2027-01-01T08:01:47+00:00",
  "mode": "dry-run",
  "best_by_city": [
@@ -14525,62 +14525,126 @@
   }
  ],
  "hits": [],
- "candidates": [
-  "2027-01-01_montreal_2027-04-10_mon-off",
-  "2027-01-01_toronto_2027-03-27_mon-off",
-  "2027-01-01_toronto_2027-04-16_fri-off"
- ],
+ "candidates": [],
  "health": {
-  "queries_planned": 666,
-  "queries_answered": 666,
-  "queries_attempted": 764,
+  "queries_planned": 662,
+  "queries_answered": 0,
+  "queries_attempted": 17,
   "budget_max": 900,
   "full": true,
   "cache_hits": 0,
-  "budget_skipped": 0,
-  "fetch_error_count": 0,
-  "fetch_errors": [],
-  "blocked": false,
-  "no_nonstop": [
-   "portland",
-   "nashville",
-   "austin",
-   "new_orleans",
-   "quebec_city",
-   "boston",
-   "washington_dc"
+  "budget_skipped": 647,
+  "fetch_error_count": 15,
+  "fetch_errors": [
+   {
+    "route": "YYC-SFO",
+    "day": "2027-01-08",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-YVR",
+    "day": "2027-01-08",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-SEA",
+    "day": "2027-01-08",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-LAS",
+    "day": "2027-01-08",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-PDX",
+    "day": "2027-01-08",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-DEN",
+    "day": "2027-01-08",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-PSP",
+    "day": "2027-01-08",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-SFO",
+    "day": "2027-01-09",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "SFO-YYC",
+    "day": "2027-01-09",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-YVR",
+    "day": "2027-01-09",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YVR-YYC",
+    "day": "2027-01-09",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-SEA",
+    "day": "2027-01-09",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "SEA-YYC",
+    "day": "2027-01-09",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "YYC-LAS",
+    "day": "2027-01-09",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   },
+   {
+    "route": "LAS-YYC",
+    "day": "2027-01-09",
+    "error": "Google refused the search: it sent its generic landing page, with no flights"
+   }
   ],
+  "blocked": true,
+  "no_nonstop": [],
   "windows": 27,
-  "city_windows_with_trips": 178,
-  "history_rows": 260,
+  "city_windows_with_trips": 0,
+  "history_rows": 0,
   "funnel": {
    "dayoff": {
-    "empty_answers": 27,
-    "legs": 3886,
-    "legs_in_window": 3214,
-    "trips": 19415,
-    "trips_worth_flying": 13370
+    "empty_answers": 0,
+    "legs": 0,
+    "legs_in_window": 0,
+    "trips": 0,
+    "trips_worth_flying": 0
    },
    "weekend": {
-    "empty_answers": 66,
-    "legs": 459,
-    "legs_in_window": 318,
-    "trips": 2209,
-    "trips_worth_flying": 1045
+    "empty_answers": 0,
+    "legs": 0,
+    "legs_in_window": 0,
+    "trips": 0,
+    "trips_worth_flying": 0
    }
   },
   "error_status_answers": 0,
   "error_pause_min": 0.0,
-  "retry_wait_min": 15.0,
+  "retry_wait_min": 1.0,
   "waits_cut_min": 0.0,
-  "candidates": 22,
-  "pass2_checks": 3,
-  "serpapi_lookups": 6,
+  "candidates": 0,
+  "pass2_checks": 0,
+  "serpapi_lookups": 0,
   "serpapi_used_this_month": 6,
   "serpapi_cap": 200,
-  "host": "local",
-  "duration_s": 5509,
-  "coverage_pct": 100.0
+  "host": "github-actions",
+  "duration_s": 154,
+  "coverage_pct": 0.0
  },
  "classes": {
   "dayoff": {
